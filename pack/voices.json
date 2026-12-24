@@ -1,0 +1,58 @@
+{
+  "ids": {
+    "_infiltrat": [
+      "stormtroopers"
+    ],
+    "_intercessor": [
+      "gk_knight"
+    ],
+    "_infernus": [
+      "gk_knight"
+    ],
+    "_eradic": [
+      "gk_knight"
+    ],
+    "_bladeguard": [
+      "gk_knight"
+    ],
+    "_asintercessor": [
+      "death_cultist"
+    ],
+    "_terminator": [
+      "gk_terminator"
+    ],
+    "_dreadnoughtrdm": [
+      "gk_dreadnought"
+    ],
+    "_invictor": [
+      "gk_dreadnought"
+    ],
+    "_gladiator": [
+      "rhino",
+      "chimera"
+    ],
+    "_repulsorexec": [
+      "gk_landraider",
+      "landraider"
+    ],
+    "_termcptuniq": [
+      "gk_commander"
+    ],
+    "_phoboscptuniq": [
+      "inquisitor_lord"
+    ],
+    "_chflibruniq": [
+      "archivist"
+    ],
+    "_chaplainuniq": [
+      "scholars_priest"
+    ]
+  },
+  "default": [
+    "gk_knight"
+  ],
+  "buildings": {
+    "voice": "buildings",
+    "events": []
+  }
+}
