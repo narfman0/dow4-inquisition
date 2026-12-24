@@ -5,5 +5,41 @@
     "unit_inq_librarian_name": "Grey Knight Librarian",
     "unit_inq_chaplain_name": "Brother-Captain"
   },
-  "words": []
+  "prefixes": {
+    "unit_inq_infiltrat": "Inquisitorial Storm Troopers",
+    "unit_inq_intercessor": "Grey Knight Squad",
+    "unit_inq_infernus": "Incinerator Squad",
+    "unit_inq_asintercessor": "Death Cult Assassins",
+    "unit_inq_asintjumppack": "Interceptor Squad",
+    "unit_inq_bladeguard": "Purifier Squad",
+    "unit_inq_eliminator": "Vindicare Assassins",
+    "unit_inq_eradic": "Purgation Squad",
+    "unit_inq_terminator": "Grey Knight Terminators",
+    "unit_inq_outrider": "Storm Trooper Outriders",
+    "unit_inq_dreadnoughtrdm": "Grey Knight Dreadnought",
+    "unit_inq_invictor": "Dreadknight",
+    "unit_inq_gladiator_reaper": "Razorback",
+    "unit_inq_gladiator_valiant": "Predator",
+    "unit_inq_repulsorexec": "Land Raider",
+    "unit_inq_primarch": "Supreme Grand Master",
+    "unit_inq_termcptuniq": "Grand Master",
+    "unit_inq_phoboscptuniq": "Inquisitor Lord",
+    "unit_inq_chflibruniq": "Grey Knight Librarian",
+    "unit_inq_chaplainuniq": "Brother-Captain",
+    "bdg_inq_hq": "Inquisitorial Stronghold",
+    "bdg_inq_production1": "Grey Knight Barracks",
+    "bdg_inq_production2": "Machine Shrine",
+    "bdg_inq_production3": "Hall of Champions",
+    "bdg_inq_researchcenter": "Librarium",
+    "bdg_inq_redeployment": "Teleportarium",
+    "bdg_inq_listeningpost": "Listening Post",
+    "bdg_inq_powergenerator": "Plasma Generator",
+    "bdg_inq_powernode": "Power Node",
+    "bdg_inq_turretsmall": "Heavy Bolter Turret",
+    "bdg_inq_turretlarge": "Psycannon Turret"
+  },
+  "words": [
+    ["Space Marines", "Grey Knights"],
+    ["Space Marine", "Grey Knight"]
+  ]
 }
