@@ -1,0 +1,28 @@
+{
+  "race": "inquisition_daemonhunt",
+  "teamcolour": "inquisition_daemonhunt_race/lodge_destructio.teamcolour",
+  "models": {
+    "storm_trooper": { "source": "inquisition_shocktroop", "donor": ["infiltrat"] },
+    "grey_knight": { "source": "grey_knight_codex", "donor": ["intercessor"] },
+    "purgation": { "source": "id_grey_knight", "donor": ["infernus", "eradic"] },
+    "death_cultist": { "source": "death_cultist", "donor": ["asintercessor"] },
+    "purifier": { "source": "gknight_champion", "donor": ["bladeguard"] },
+    "terminator": { "source": "grey_knight_terminator_codex", "donor": ["terminator"] },
+    "dreadnought": { "source": "grey_knights_dreadnought", "donor": ["dreadnoughtrdm"] },
+    "dreadknight": { "source": "dreadknight", "donor": ["invictor"] },
+    "razorback": { "source": "inquisition_razorback_scorpion", "donor": ["gladiator_reaper"] },
+    "predator": { "source": "predator_codex", "donor": ["gladiator_valiant"] },
+    "land_raider": { "source": "land_raidgk_codex", "donor": ["repulsorexec"] },
+    "grand_master": { "source": "grey_knight_hero", "donor": ["termcptuniq"] },
+    "inquisitor": { "source": "inquisitor_lord", "donor": ["phoboscptuniq"] },
+    "librarian": { "source": "archivist", "donor": ["chflibruniq"] },
+    "bld_hq": { "source": "inquisition_tower", "donor": ["hq"], "building": true },
+    "bld_barracks": { "source": "inquisition_watch", "donor": ["production1"], "building": true },
+    "bld_machine_shrine": { "source": "domus_astra_telepatica", "donor": ["production2"], "building": true },
+    "bld_hall": { "source": "idh_titan_assembly_tower", "donor": ["production3"], "building": true },
+    "bld_librarium": { "source": "librarium", "donor": ["researchcenter"], "building": true },
+    "bld_teleporter": { "source": "gk_teleporter", "donor": ["redeployment"], "building": true },
+    "bld_generator": { "source": "generator_small", "donor": ["powergenerator"], "building": true },
+    "bld_turret": { "source": "dehun_turret_heavy_bolter", "donor": ["turretsmall"], "building": true }
+  }
+}

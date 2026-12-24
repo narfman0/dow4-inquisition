@@ -39,7 +39,121 @@
     "bdg_inq_turretlarge": "Psycannon Turret"
   },
   "words": [
-    ["Space Marines", "Grey Knights"],
-    ["Space Marine", "Grey Knight"]
+    [
+      "Invictor Tactical Warsuit Squad",
+      "Dreadknight"
+    ],
+    [
+      "Redemptor Dreadnought Squad",
+      "Grey Knight Dreadnought"
+    ],
+    [
+      "Assault Intercessor Squad",
+      "Death Cult Assassins"
+    ],
+    [
+      "Invictor Tactical Warsuit",
+      "Dreadknight"
+    ],
+    [
+      "Bladeguard Veteran Squad",
+      "Purifier Squad"
+    ],
+    [
+      "Redemptor Dreadnought",
+      "Grey Knight Dreadnought"
+    ],
+    [
+      "Assault Intercessor",
+      "Death Cult Assassins"
+    ],
+    [
+      "Bladeguard Veteran",
+      "Purifier Squad"
+    ],
+    [
+      "Infiltrator Squad",
+      "Inquisitorial Storm Troopers"
+    ],
+    [
+      "Intercessor Squad",
+      "Grey Knight Squad"
+    ],
+    [
+      "Thunderhawk Relay",
+      "Teleportarium"
+    ],
+    [
+      "Hammerfall Bunker",
+      "Psycannon Turret"
+    ],
+    [
+      "Eliminator Squad",
+      "Vindicare Assassins"
+    ],
+    [
+      "Eradicator Squad",
+      "Purgation Squad"
+    ],
+    [
+      "Terminator Squad",
+      "Grey Knight Terminators"
+    ],
+    [
+      "Tarantula Turret",
+      "Heavy Bolter Turret"
+    ],
+    [
+      "Chapel Barracks",
+      "Grey Knight Barracks"
+    ],
+    [
+      "Space Marines",
+      "Grey Knights"
+    ],
+    [
+      "Auspex Shrine",
+      "Listening Post"
+    ],
+    [
+      "Space Marine",
+      "Grey Knight"
+    ],
+    [
+      "Chapter Keep",
+      "Inquisitorial Stronghold"
+    ],
+    [
+      "Infiltrator",
+      "Inquisitorial Storm Troopers"
+    ],
+    [
+      "Intercessor",
+      "Grey Knight Squad"
+    ],
+    [
+      "Eliminator",
+      "Vindicare Assassins"
+    ],
+    [
+      "Eradicator",
+      "Purgation Squad"
+    ],
+    [
+      "Terminator",
+      "Grey Knight Terminators"
+    ],
+    [
+      "Strategium",
+      "Librarium"
+    ],
+    [
+      "Armoury",
+      "Machine Shrine"
+    ],
+    [
+      "Sanctum",
+      "Hall of Champions"
+    ]
   ]
 }

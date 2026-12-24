@@ -16,5 +16,18 @@
       "id": "unit_inq_chaplain",
       "donor": "unit_spm_chaplainuniq_default"
     }
-  ]
+  ],
+  "stats": {
+    "unit_spm_infiltrat": { "squad": 1.4, "hp": 0.55, "damage": 0.7, "cost": 0.7 },
+    "unit_spm_intercessor": { "hp": 1.15, "damage": 1.15, "cost": 1.25 },
+    "unit_spm_infernus": { "hp": 1.15, "damage": 1.1, "cost": 1.25 },
+    "unit_spm_asintercessor": { "hp": 0.6, "speed": 1.2, "damage": 1.2 },
+    "unit_spm_asintjumppack": { "hp": 1.1, "cost": 1.2 },
+    "unit_spm_bladeguard": { "hp": 1.1, "damage": 1.1, "cost": 1.2 },
+    "unit_spm_eradic": { "hp": 1.1, "cost": 1.2 },
+    "unit_spm_terminator": { "hp": 1.1, "damage": 1.1, "cost": 1.2 },
+    "unit_spm_outrider": { "hp": 0.7, "cost": 0.8 },
+    "unit_spm_dreadnoughtrdm": { "hp": 1.1, "cost": 1.15 },
+    "unit_spm_invictor": { "hp": 1.2, "damage": 1.15, "cost": 1.3 }
+  }
 }
