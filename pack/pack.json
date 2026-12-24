@@ -1,0 +1,36 @@
+{
+  "id": "inq",
+  "name": "Inquisition",
+  "value": 12,
+  "donor": "SpaceMarine",
+  "heroes": [
+    {
+      "id": "unit_inq_grandmaster",
+      "donor": "unit_spm_termcptuniq_default",
+      "name": "Grand Master",
+      "card": "grandmaster",
+      "blurb": "Terminator-armoured lord of the Grey Knights (Terminator Captain rules)."
+    },
+    {
+      "id": "unit_inq_inquisitor",
+      "donor": "unit_spm_phoboscptuniq_default",
+      "name": "Inquisitor Lord",
+      "card": "inquisitor",
+      "blurb": "Daemonhunter with a retinue (Phobos Captain rules)."
+    },
+    {
+      "id": "unit_inq_librarian",
+      "donor": "unit_spm_chflibruniq_default",
+      "name": "Grey Knight Librarian",
+      "card": "librarian",
+      "blurb": "Battle psyker (Chief Librarian rules)."
+    },
+    {
+      "id": "unit_inq_chaplain",
+      "donor": "unit_spm_chaplainuniq_default",
+      "name": "Brother-Captain",
+      "card": "chaplain",
+      "blurb": "Leads the strike force from the front (Chaplain rules)."
+    }
+  ]
+}

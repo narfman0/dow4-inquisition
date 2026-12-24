@@ -1,0 +1,20 @@
+{
+  "units": [
+    {
+      "id": "unit_inq_grandmaster",
+      "donor": "unit_spm_termcptuniq_default"
+    },
+    {
+      "id": "unit_inq_inquisitor",
+      "donor": "unit_spm_phoboscptuniq_default"
+    },
+    {
+      "id": "unit_inq_librarian",
+      "donor": "unit_spm_chflibruniq_default"
+    },
+    {
+      "id": "unit_inq_chaplain",
+      "donor": "unit_spm_chaplainuniq_default"
+    }
+  ]
+}
