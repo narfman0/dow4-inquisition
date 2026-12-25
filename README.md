@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Inquisition** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** Tables drafted for every unit, commander and building (36 models with loadouts and clip lists, drop pods keep the donor look); no art has been built or seen in the game yet, so sizes, loadouts and clips are untested and the faction still looks and sounds like its donor.
+**Status:** Art was built once from these tables and one showcase run was reviewed: 27 of 36 models were photographed in the game and most look right; the listening post showed four placement markers, the small turret's base converts black, the Dreadknight stood too tall and the Inquisitor Lord was hidden behind a building. Not yet seen in the game: the four Terminator models, barracks, dreadnought, interceptors, land raider, razorback. The corrections made since (six building part lists, three sizes, three names) are not rebuilt or run yet; drop pods keep the donor look; voices are built but not judged by ear.
 
 ## Commanders
 
@@ -24,10 +24,10 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Death Cult Assassins | `unit_spm_asintercessor*` |
 | Interceptor Squad | `unit_spm_asintjumppack*` |
 | Purifier Squad | `unit_spm_bladeguard*` |
-| Vindicare Assassins | `unit_spm_eliminator*` |
+| Acolyte Marksmen | `unit_spm_eliminator*` |
 | Purgation Squad | `unit_spm_eradic*` |
 | Grey Knight Terminators | `unit_spm_terminator*` |
-| Storm Trooper Outriders | `unit_spm_outrider*` |
+| Land Speeder Tempests | `unit_spm_outrider*` |
 | Grey Knight Dreadnought | `unit_spm_dreadnoughtrdm*` |
 | Dreadknight | `unit_spm_invictor*` |
 | Razorback | `unit_spm_gladiator_reaper*` |
@@ -53,7 +53,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Plasma Generator | `bdg_spm_powergenerator*` |
 | Power Node | `bdg_spm_powernode*` |
 | Heavy Bolter Turret | `bdg_spm_turretsmall*` |
-| Psycannon Turret | `bdg_spm_turretlarge*` |
+| Inquisitorial Bunker | `bdg_spm_turretlarge*` |
 
 ## Install
 

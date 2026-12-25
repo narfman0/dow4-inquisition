@@ -2,7 +2,6 @@
   "models": {
     "storm_trooper": {
       "source": "storm_trooper",
-      "height": 2.25,
       "idle": [
         "idle_1",
         "idle_2",
@@ -24,11 +23,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.25
     },
     "storm_sergeant": {
       "source": "storm_sergeant",
-      "height": 3.0,
       "idle": [
         "idle_1",
         "idle_2",
@@ -50,11 +49,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 3.0
     },
     "grey_knight": {
       "source": "grey_knight",
-      "height": 2.85,
       "idle": [
         "idle_1",
         "idle_2",
@@ -77,11 +76,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.85
     },
     "justicar": {
       "source": "justicar",
-      "height": 2.7,
       "idle": [
         "idle_justicar_1",
         "idle_justicar_2",
@@ -103,11 +102,11 @@
         "die_1",
         "die_2",
         "die_4"
-      ]
+      ],
+      "height": 2.7
     },
     "incinerator": {
       "source": "incinerator",
-      "height": 2.55,
       "idle": [
         "incinerator_idle_1",
         "incinerator_idle_2",
@@ -129,11 +128,11 @@
         "die_1",
         "die_2",
         "die_3"
-      ]
+      ],
+      "height": 2.55
     },
     "interceptor": {
       "source": "interceptor",
-      "height": 2.9,
       "idle": [
         "idle_1_sword",
         "idle_2_sword",
@@ -153,11 +152,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 2.9
     },
     "purgation": {
       "source": "purgation",
-      "height": 2.5,
       "idle": [
         "idle_1_psycannon",
         "idle_2_psycannon"
@@ -174,11 +173,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 2.5
     },
     "death_cultist": {
       "source": "death_cultist",
-      "height": 2.45,
       "idle": [
         "idle_1",
         "idle_2",
@@ -195,11 +194,11 @@
       "die": [
         "die_1"
       ],
+      "height": 2.45,
       "fire": []
     },
     "purifier": {
       "source": "purifier",
-      "height": 3.15,
       "idle": [
         "idle_1",
         "idle_2",
@@ -219,11 +218,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 3.15
     },
     "marksman": {
       "source": "marksman",
-      "height": 2.2,
       "idle": [
         "idle_1",
         "idle_2",
@@ -243,11 +242,11 @@
       "die": [
         "die_normal_1",
         "die_normal_2"
-      ]
+      ],
+      "height": 2.2
     },
     "terminator": {
       "source": "terminator",
-      "height": 2.8,
       "idle": [
         "idle_01",
         "idle_02",
@@ -268,11 +267,11 @@
       "die": [
         "die_02",
         "die_1"
-      ]
+      ],
+      "height": 2.8
     },
     "terminator_psycannon": {
       "source": "terminator_psycannon",
-      "height": 2.8,
       "idle": [
         "idle_01",
         "idle_02",
@@ -293,11 +292,11 @@
       "die": [
         "die_02",
         "die_1"
-      ]
+      ],
+      "height": 2.8
     },
     "terminator_incinerator": {
       "source": "terminator_incinerator",
-      "height": 2.8,
       "idle": [
         "idle_01",
         "idle_02",
@@ -318,11 +317,11 @@
       "die": [
         "die_02",
         "die_1"
-      ]
+      ],
+      "height": 2.8
     },
     "terminator_justicar": {
       "source": "terminator_justicar",
-      "height": 2.8,
       "idle": [
         "idle_01",
         "idle_02",
@@ -341,11 +340,11 @@
       ],
       "die": [
         "die_02"
-      ]
+      ],
+      "height": 2.8
     },
     "dreadnought": {
       "source": "dreadnought",
-      "height": 5.9,
       "idle": [
         "idle_1"
       ],
@@ -362,11 +361,11 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 5.9
     },
     "dreadknight": {
       "source": "dreadknight",
-      "height": 10.7,
       "idle": [
         "idle_body",
         "idle_body02",
@@ -385,11 +384,11 @@
       ],
       "die": [
         "die"
-      ]
+      ],
+      "height": 8.6
     },
     "razorback": {
       "source": "razorback",
-      "height": 5.8,
       "idle": [
         "idle_1",
         "turret_idle_1"
@@ -401,13 +400,13 @@
         "death_1",
         "death_2"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "height": 5.1,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "predator": {
       "source": "predator",
-      "height": 4.95,
       "idle": [
         "idle_1",
         "turret_idle_1"
@@ -419,13 +418,13 @@
         "die_1",
         "death_2"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "height": 4.95,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "land_raider": {
       "source": "land_raider",
-      "height": 5.05,
       "idle": [
         "idle_main_1"
       ],
@@ -436,13 +435,13 @@
         "death_1",
         "death_2"
       ],
-      "_note": "no move clip by name (fine for tanks and skimmers)",
+      "height": 5.05,
       "move": [],
-      "melee": []
+      "melee": [],
+      "_note": "no move clip by name (fine for tanks and skimmers)"
     },
     "land_speeder": {
       "source": "land_speeder",
-      "height": 2.25,
       "idle": [
         "idle_1",
         "idle_2",
@@ -451,6 +450,7 @@
       "move": [
         "move"
       ],
+      "height": 2.25,
       "melee": [],
       "fire": [
         "aim_fire_autocannon"
@@ -460,7 +460,6 @@
     },
     "grandmaster": {
       "source": "grandmaster",
-      "height": 3.35,
       "idle": [
         "idle_01",
         "idle_02",
@@ -479,11 +478,11 @@
       ],
       "die": [
         "die_02"
-      ]
+      ],
+      "height": 3.35
     },
     "inquisitor": {
       "source": "inquisitor",
-      "height": 3.05,
       "idle": [
         "idle_1",
         "idle_2",
@@ -502,11 +501,11 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 2.8
     },
     "librarian": {
       "source": "librarian",
-      "height": 3.65,
       "idle": [
         "gk_idle_1",
         "gk_idle_2",
@@ -525,11 +524,11 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 3.65
     },
     "chaplain": {
       "source": "chaplain",
-      "height": 3.55,
       "idle": [
         "idle_1_sword",
         "idle_2_sword",
@@ -549,11 +548,11 @@
       "die": [
         "die_1",
         "die_2"
-      ]
+      ],
+      "height": 3.55
     },
     "supreme_grand_master": {
       "source": "supreme_grand_master",
-      "height": 3.55,
       "idle": [
         "th_idle_1",
         "th_idle_2",
@@ -571,84 +570,85 @@
       ],
       "die": [
         "die_1"
-      ]
+      ],
+      "height": 3.55
     },
     "bld_hq": {
       "source": "bld_hq",
-      "height": 23.8,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 23.8
     },
     "bld_barracks": {
       "source": "bld_barracks",
-      "height": 11.05,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 6.85
     },
     "bld_machine_shrine": {
       "source": "bld_machine_shrine",
-      "height": 20.75,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 20.75
     },
     "bld_hall": {
       "source": "bld_hall",
-      "height": 14.0,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 14.0
     },
     "bld_librarium": {
       "source": "bld_librarium",
-      "height": 21.9,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 20.5
     },
     "bld_teleporter": {
       "source": "bld_teleporter",
-      "height": 17.85,
       "idle": [
-        "idle_addon"
-      ]
+        "idle"
+      ],
+      "height": 16.4
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "height": 8.5,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 6.5
     },
     "bld_generator": {
       "source": "bld_generator",
-      "height": 8.35,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 8.35
     },
     "bld_powernode": {
       "source": "bld_powernode",
-      "height": 11.55,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 11.55
     },
     "bld_turret": {
       "source": "bld_turret",
-      "height": 2.9,
       "idle": [
         "idle_1"
-      ]
+      ],
+      "height": 2.9
     },
     "bld_bunker": {
       "source": "bld_bunker",
-      "height": 10.3,
       "idle": [
         "idle"
-      ]
+      ],
+      "height": 10.3
     }
   },
   "units": {
@@ -667,8 +667,6 @@
     "spm_intercessor_pyreblaster*": "incinerator",
     "mod_spm_intercessor_pyreblaster*": "incinerator",
     "inq_intercessor_pyreblaster*": "incinerator",
-    "spm_infernus*": "incinerator",
-    "mod_spm_infernus*": "incinerator",
     "inq_infernus*": "incinerator",
     "spm_asintjumppack*": "interceptor",
     "mod_spm_asintjumppack*": "interceptor",

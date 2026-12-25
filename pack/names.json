@@ -12,10 +12,10 @@
     "unit_inq_asintercessor": "Death Cult Assassins",
     "unit_inq_asintjumppack": "Interceptor Squad",
     "unit_inq_bladeguard": "Purifier Squad",
-    "unit_inq_eliminator": "Vindicare Assassins",
+    "unit_inq_eliminator": "Acolyte Marksmen",
     "unit_inq_eradic": "Purgation Squad",
     "unit_inq_terminator": "Grey Knight Terminators",
-    "unit_inq_outrider": "Storm Trooper Outriders",
+    "unit_inq_outrider": "Land Speeder Tempests",
     "unit_inq_dreadnoughtrdm": "Grey Knight Dreadnought",
     "unit_inq_invictor": "Dreadknight",
     "unit_inq_gladiator_reaper": "Razorback",
@@ -36,7 +36,7 @@
     "bdg_inq_powergenerator": "Plasma Generator",
     "bdg_inq_powernode": "Power Node",
     "bdg_inq_turretsmall": "Heavy Bolter Turret",
-    "bdg_inq_turretlarge": "Psycannon Turret",
+    "bdg_inq_turretlarge": "Inquisitorial Bunker",
     "strat_inq_attack_bombingrun": "Stormraven Strike",
     "strat_inq_attack_orbitalbeam": "Orbital Bombardment",
     "strat_inq_buff_veterancy": "Rites of Purity",
@@ -58,8 +58,8 @@
     "abi_inq_termcptuniq_active_defence": "Aegis",
     "abi_inq_lion_battlecry": "Prognostication",
     "abi_inq_lion_charge": "Titan's Charge",
-    "strat_inq_reinforce_eliminator": "Vindicare Assassins Reinforcements",
-    "strat_inq_reinforce_outrider": "Storm Trooper Outriders Reinforcements",
+    "strat_inq_reinforce_eliminator": "Acolyte Marksmen Reinforcements",
+    "strat_inq_reinforce_outrider": "Land Speeder Tempests Reinforcements",
     "strat_inq_reinforce_terminator": "Grey Knight Terminators Reinforcements",
     "tls_upg_inq_asintjumppack_sgthammer": "Justicar: Daemon Hammer",
     "tls_upg_inq_asintjumppack_sgtpowerswd": "Justicar: Force Sword",
@@ -245,11 +245,11 @@
     ],
     [
       "Hammerfall Bunker",
-      "Psycannon Turret"
+      "Inquisitorial Bunker"
     ],
     [
       "Eliminator Squad",
-      "Vindicare Assassins"
+      "Acolyte Marksmen"
     ],
     [
       "Eradicator Squad",
@@ -266,6 +266,10 @@
     [
       "Chapel Barracks",
       "Grey Knight Barracks"
+    ],
+    [
+      "Outrider Squad",
+      "Land Speeder Tempests"
     ],
     [
       "Space Marines",
@@ -293,7 +297,7 @@
     ],
     [
       "Eliminator",
-      "Vindicare Assassins"
+      "Acolyte Marksmen"
     ],
     [
       "Eradicator",
@@ -306,6 +310,10 @@
     [
       "Strategium",
       "Librarium"
+    ],
+    [
+      "Outrider",
+      "Land Speeder Tempests"
     ],
     [
       "Armoury",

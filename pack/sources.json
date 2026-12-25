@@ -134,8 +134,10 @@
   "incinerator": {
    "source": "id_grey_knight",
    "donor": [
-    "intercessor_pyreblaster",
-    "infernus"
+    "intercessor_pyreblaster"
+   ],
+   "keys": [
+    "inq_infernus*"
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_incinerator,sceau_torso_l,sceau_hip_r --clips incinerator_idle_1,incinerator_idle_2,incinerator_idle_4,run_incinerator_1,run_incinerator_2,melee_1_weapons,melee_2_weapons,melee_3_weapons,incinerator_fire_2,die_1,die_2,die_3",
    "mapping": {
@@ -464,7 +466,7 @@
    ],
    "args": "--hide objflamer --clips idle_body,idle_body02,idle_body03,move,melee_attack01,melee_attack02,melee_attack03,fire_gatling_psi_cannon,die",
    "mapping": {
-    "height": 10.7,
+    "height": 8.6,
     "idle": [
      "idle_body",
      "idle_body02",
@@ -493,7 +495,7 @@
    ],
    "args": "--show predator_r_wheels,predator_l_wheels,wargear_smoke_launchers,hatch,turret_pivot,turret_mount,rhino_door,predator_chassis,predator_track_l,predator_track_r,weapon_main_assault_cannon,assault_cannon_chamber_1,assault_cannon_chamber_2,hull_weapon_pintle,storm_bolter --clips idle_1,turret_idle_1,weapon_main_fire_assault_cannon,death_1,death_2",
    "mapping": {
-    "height": 5.8,
+    "height": 5.1,
     "idle": [
      "idle_1",
      "turret_idle_1"
@@ -614,7 +616,7 @@
    ],
    "args": "--show inquisitor_neck,inquisitor_hood,inquisitor_scriptures,inquisitor_cloak,inquisitor_loincloth,inquisitor_leg_l,inquisitor_leg_r,inquisitor_torso01,inquisitor_arm_l,inquisitor_arm_r,inquisitor_head,inquisitor_shoulder_r,inquisitor_shoulder_l,inquisitor_cloak_fur,inquisitor_cloak_inside,inquisitor_hood_inside,inquisitor_boltpistol,inquisitor_sword,sceau4,sceau1,inquisitor_trinkets --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,idle_fire,die_1",
    "mapping": {
-    "height": 3.05,
+    "height": 2.8,
     "idle": [
      "idle_1",
      "idle_2",
@@ -729,7 +731,45 @@
     "hq"
    ],
    "building": true,
-   "args": "--hide rocket_01,rocket_02,rocket_03,rocket_04,rocket_05,rocket_levier_01,rocket_levier_02,rocket_levier_03,rocket_levier_04,rocket_levier_05,rocket_attache_01,rocket_attache_02,rocket_attache_03,rocket_attache_04,rocket_attache_05,rocket_shadow_01,rocket_shadow_02,rocket_shadow_03,rocket_shadow_04,rocket_shadow_05,inquisitorial_sword --clips idle",
+   "show": [
+    "inquisitor_tower_base",
+    "inquisitor_tower_base_no_shadows",
+    "inquisitor_tower_elevator",
+    "foundation",
+    "door_left",
+    "door_right",
+    "door_top_1",
+    "door_top_2",
+    "cage01",
+    "cage02",
+    "cage03",
+    "cage04",
+    "cage05",
+    "cage06",
+    "chain01",
+    "chain02",
+    "chain03",
+    "chain04",
+    "chain05",
+    "chain06",
+    "inquisitor_tower_banner_l",
+    "inquisitor_tower_banner_r",
+    "inquisitor_tower_ flag_01",
+    "inquisitor_tower_ flag_02",
+    "inquisitor_tower_ flag_03",
+    "inquisitor_tower_ flag_04",
+    "inquisitor_tower_ flag_05",
+    "inquisitor_tower_ flag_06",
+    "support_no_shadow_01",
+    "support_no_shadow_02",
+    "support_no_shadow_03",
+    "support_no_shadow_04",
+    "support_no_shadow_05",
+    "support_no_shadow_06"
+   ],
+   "clips": [
+    "idle"
+   ],
    "mapping": {
     "height": 23.8,
     "idle": [
@@ -743,9 +783,21 @@
     "production1"
    ],
    "building": true,
-   "args": "--show main_building,door_secondary_r,door_big_l,door_small_r,door_small_l,door_big_r,door_secondary_l,hatch_top,secondary_elements,shield,ancre_01,ancre_02,ancre_03,ancre_04,ancre_05,ancre_06,ancre_07,ancre_08,attache_ancre_01,attache_ancre_02,attache_ancre_03,attache_ancre_04,attache_ancre_05,attache_ancre_06,attache_ancre_07,attache_ancre_08 --clips idle",
+   "show": [
+    "main_building",
+    "door_big_l",
+    "door_big_r",
+    "door_small_l",
+    "door_small_r",
+    "door_secondary_l",
+    "door_secondary_r",
+    "hatch_top"
+   ],
+   "clips": [
+    "idle"
+   ],
    "mapping": {
-    "height": 11.05,
+    "height": 6.85,
     "idle": [
      "idle"
     ]
@@ -771,7 +823,25 @@
     "production3"
    ],
    "building": true,
-   "args": "--show inquisitor_tower_base,inquisitor_tower_base_no_shadows,inquisitor_tower_elevator,door_left,door_right,door_top_1,door_top_2,foundation,support_no_shadow_01,support_no_shadow_02,support_no_shadow_03,support_no_shadow_04,support_no_shadow_05,support_no_shadow_06,support_shadow_01,support_shadow_02,support_shadow_03,support_shadow_04,support_shadow_05,support_shadow_06,ancre_01,ancre_02,ancre_03,ancre_04,ancre_05,ancre_06,ancre_attache_01,ancre_attache_02,ancre_attache_03,ancre_attache_04,ancre_attache_05,ancre_attache_06 --clips idle",
+   "show": [
+    "inquisitor_tower_base",
+    "inquisitor_tower_base_no_shadows",
+    "inquisitor_tower_elevator",
+    "foundation",
+    "door_left",
+    "door_right",
+    "door_top_1",
+    "door_top_2",
+    "support_no_shadow_01",
+    "support_no_shadow_02",
+    "support_no_shadow_03",
+    "support_no_shadow_04",
+    "support_no_shadow_05",
+    "support_no_shadow_06"
+   ],
+   "clips": [
+    "idle"
+   ],
    "mapping": {
     "height": 14.0,
     "idle": [
@@ -785,9 +855,24 @@
     "researchcenter"
    ],
    "building": true,
-   "args": "--show librarium,door_right,door_left,balcon,upper_door_left,upper_door_right,passerelle_1,shield,armature_1,armature_2,armature_3,armature_4,ancre_01,ancre_02,ancre_03,ancre_04,ancre_05,ancre_attache_01,ancre_attache_02,ancre_attache_03,ancre_attache_04,ancre_attache_05 --clips idle",
+   "show": [
+    "librarium",
+    "door_left",
+    "door_right",
+    "upper_door_left",
+    "upper_door_right",
+    "balcon",
+    "passerelle_1",
+    "armature_1",
+    "armature_2",
+    "armature_3",
+    "armature_4"
+   ],
+   "clips": [
+    "idle"
+   ],
    "mapping": {
-    "height": 21.9,
+    "height": 20.5,
     "idle": [
      "idle"
     ]
@@ -799,11 +884,23 @@
     "redeployment"
    ],
    "building": true,
-   "args": "--hide inquisitorial_sword,turret_lascannon_l,turret_lascannon_r --clips idle_addon",
+   "show": [
+    "walls",
+    "battlement",
+    "details",
+    "big_chamber",
+    "door_l",
+    "door_r",
+    "roof",
+    "roof's support"
+   ],
+   "clips": [
+    "idle"
+   ],
    "mapping": {
-    "height": 17.85,
+    "height": 16.4,
     "idle": [
-     "idle_addon"
+     "idle"
     ]
    }
   },
@@ -813,9 +910,15 @@
     "listeningpost"
    ],
    "building": true,
-   "args": "--show imperial_icon,non_shadow,inquisitorial_sword,inquisitorial_sword01,inquisitorial_sword02,inquisitorial_sword03 --clips idle",
+   "show": [
+    "imperial_icon",
+    "non_shadow"
+   ],
+   "clips": [
+    "idle"
+   ],
    "mapping": {
-    "height": 8.5,
+    "height": 6.5,
     "idle": [
      "idle"
     ]
