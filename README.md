@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Inquisition** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** Names and commanders only so far: units and buildings still look and play like the donor's.
+**Status:** Tables drafted for every unit, commander and building (36 models with loadouts and clip lists, drop pods keep the donor look); no art has been built or seen in the game yet, so sizes, loadouts and clips are untested and the faction still looks and sounds like its donor.
 
 ## Commanders
 

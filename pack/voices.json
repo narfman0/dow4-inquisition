@@ -42,10 +42,22 @@
       "inquisitor_lord"
     ],
     "_chflibruniq": [
-      "archivist"
+      "gk_commander"
     ],
     "_chaplainuniq": [
-      "scholars_priest"
+      "gk_commander"
+    ],
+    "_eliminator": [
+      "bodyguards"
+    ],
+    "_asintjumppack": [
+      "gk_knight"
+    ],
+    "_outrider": [
+      "gk_knight"
+    ],
+    "_primarch": [
+      "gk_commander"
     ]
   },
   "default": [

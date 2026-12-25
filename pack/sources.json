@@ -1,28 +1,881 @@
 {
-  "race": "inquisition_daemonhunt",
-  "teamcolour": "inquisition_daemonhunt_race/lodge_destructio.teamcolour",
-  "models": {
-    "storm_trooper": { "source": "inquisition_shocktroop", "donor": ["infiltrat"] },
-    "grey_knight": { "source": "grey_knight_codex", "donor": ["intercessor"] },
-    "purgation": { "source": "id_grey_knight", "donor": ["infernus", "eradic"] },
-    "death_cultist": { "source": "death_cultist", "donor": ["asintercessor"] },
-    "purifier": { "source": "gknight_champion", "donor": ["bladeguard"] },
-    "terminator": { "source": "grey_knight_terminator_codex", "donor": ["terminator"] },
-    "dreadnought": { "source": "grey_knights_dreadnought", "donor": ["dreadnoughtrdm"] },
-    "dreadknight": { "source": "dreadknight", "donor": ["invictor"] },
-    "razorback": { "source": "inquisition_razorback_scorpion", "donor": ["gladiator_reaper"] },
-    "predator": { "source": "predator_codex", "donor": ["gladiator_valiant"] },
-    "land_raider": { "source": "land_raidgk_codex", "donor": ["repulsorexec"] },
-    "grand_master": { "source": "grey_knight_hero", "donor": ["termcptuniq"] },
-    "inquisitor": { "source": "inquisitor_lord", "donor": ["phoboscptuniq"] },
-    "librarian": { "source": "archivist", "donor": ["chflibruniq"] },
-    "bld_hq": { "source": "inquisition_tower", "donor": ["hq"], "building": true },
-    "bld_barracks": { "source": "inquisition_watch", "donor": ["production1"], "building": true },
-    "bld_machine_shrine": { "source": "domus_astra_telepatica", "donor": ["production2"], "building": true },
-    "bld_hall": { "source": "idh_titan_assembly_tower", "donor": ["production3"], "building": true },
-    "bld_librarium": { "source": "librarium", "donor": ["researchcenter"], "building": true },
-    "bld_teleporter": { "source": "gk_teleporter", "donor": ["redeployment"], "building": true },
-    "bld_generator": { "source": "generator_small", "donor": ["powergenerator"], "building": true },
-    "bld_turret": { "source": "dehun_turret_heavy_bolter", "donor": ["turretsmall"], "building": true }
+ "race": "inquisition_daemonhunt",
+ "teamcolour": "inquisition_daemonhunt_race/lodge_destructio.teamcolour",
+ "models": {
+  "storm_trooper": {
+   "source": "inquisition_shocktroop",
+   "donor": [
+    "infiltrat"
+   ],
+   "args": "--show storm_trooper_unit,storm_trooper_hellgun,sceau_sacados,sceau_hellgun --clips idle_1,idle_2,idle_3,run_2,run_3,melee_1,melee_2,melee_3,idle_fire_hellgun,die_1,die_2,die_3",
+   "mapping": {
+    "height": 2.25,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_2",
+     "run_3"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "idle_fire_hellgun"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   }
+  },
+  "storm_sergeant": {
+   "source": "inquisition_shocktroop_sergeant",
+   "donor": [
+    "infiltratsgt"
+   ],
+   "args": "--show storm_trooper_sergeant_torso,storm_trooper_bolter_pistol,storm_trooper_power_sword,bionic_eye,sceau_boltpistol --clips idle_1,idle_2,idle_5,run_1,run_2,melee_1,melee_2,melee_3,fire_1,die_1,die_2,die_3",
+   "mapping": {
+    "height": 3.0,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_5"
+    ],
+    "move": [
+     "run_1",
+     "run_2"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   }
+  },
+  "grey_knight": {
+   "source": "id_grey_knight",
+   "donor": [
+    "intercessor"
+   ],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_hallebarde2,sceau_halberd,sceau_torso_r,sceau_leg_l --clips idle_1,idle_2,idle_3,run_stormbolter_1,run_stormbolter_2,melee_1_halberd,melee_2_halberd,melee_3_halberd,stormbolter_fire_idle,stormbolter_fire_idle_2,die_1,die_2,die_3",
+   "mapping": {
+    "height": 2.85,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_stormbolter_1",
+     "run_stormbolter_2"
+    ],
+    "melee": [
+     "melee_1_halberd",
+     "melee_2_halberd",
+     "melee_3_halberd"
+    ],
+    "fire": [
+     "stormbolter_fire_idle",
+     "stormbolter_fire_idle_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   }
+  },
+  "justicar": {
+   "source": "id_grey_knight",
+   "donor": [
+    "intercessorsgt"
+   ],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_power_sword2,sceau_sword_hilt,grey_knights_encensoir,grey_knights_pagne,grey_knight_armories --clips idle_justicar_1,idle_justicar_2,idle_justicar_3,run_justicar_1,run_justicar_2,melee_1,melee_2,melee_3,stormbolter_fire_idle,die_1,die_2,die_4",
+   "mapping": {
+    "height": 2.7,
+    "idle": [
+     "idle_justicar_1",
+     "idle_justicar_2",
+     "idle_justicar_3"
+    ],
+    "move": [
+     "run_justicar_1",
+     "run_justicar_2"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "stormbolter_fire_idle"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_4"
+    ]
+   }
+  },
+  "incinerator": {
+   "source": "id_grey_knight",
+   "donor": [
+    "intercessor_pyreblaster",
+    "infernus"
+   ],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_incinerator,sceau_torso_l,sceau_hip_r --clips incinerator_idle_1,incinerator_idle_2,incinerator_idle_4,run_incinerator_1,run_incinerator_2,melee_1_weapons,melee_2_weapons,melee_3_weapons,incinerator_fire_2,die_1,die_2,die_3",
+   "mapping": {
+    "height": 2.55,
+    "idle": [
+     "incinerator_idle_1",
+     "incinerator_idle_2",
+     "incinerator_idle_4"
+    ],
+    "move": [
+     "run_incinerator_1",
+     "run_incinerator_2"
+    ],
+    "melee": [
+     "melee_1_weapons",
+     "melee_2_weapons",
+     "melee_3_weapons"
+    ],
+    "fire": [
+     "incinerator_fire_2"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ]
+   }
+  },
+  "interceptor": {
+   "source": "grey_knight_codex",
+   "donor": [
+    "asintjumppack"
+   ],
+   "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_plain,left_calf_script,teleport_pack,nemesis_force_falchion,nemesis_force_falchion01,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,move_run_sword,melee_attack_1_falchion,melee_attack_3_falchion,melee_attack_4_falchion,idle_firing_sword,die_1,die_2",
+   "mapping": {
+    "height": 2.9,
+    "idle": [
+     "idle_1_sword",
+     "idle_2_sword",
+     "idle_3_sword"
+    ],
+    "move": [
+     "move_run_sword"
+    ],
+    "melee": [
+     "melee_attack_1_falchion",
+     "melee_attack_3_falchion",
+     "melee_attack_4_falchion"
+    ],
+    "fire": [
+     "idle_firing_sword"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   }
+  },
+  "purgation": {
+   "source": "grey_knight_codex",
+   "donor": [
+    "eradic"
+   ],
+   "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_script,left_calf_plain,weapon_pyscannon,purity_seal_4,purity_seal_1 --clips idle_1_psycannon,idle_2_psycannon,run_1_psycannon,melee_attack_2,idle_firing_psycannon,die_1,die_2",
+   "mapping": {
+    "height": 2.5,
+    "idle": [
+     "idle_1_psycannon",
+     "idle_2_psycannon"
+    ],
+    "move": [
+     "run_1_psycannon"
+    ],
+    "melee": [
+     "melee_attack_2"
+    ],
+    "fire": [
+     "idle_firing_psycannon"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   }
+  },
+  "death_cultist": {
+   "source": "death_cultist",
+   "donor": [
+    "asintercessor"
+   ],
+   "args": "--show dc_spine_arm_l,dc_spine_arm_r,dc_head_spikes_r,dc_skull,dc_head_spikes_l,dc_leg_greave,dc_loincloth,dc_assassine_body2,dc_ponytail,dca_add_02,dca_add_01,dc_sword_r,dc_sword_l,dc_bionic_eye_r --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,die_1",
+   "mapping": {
+    "height": 2.45,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "purifier": {
+   "source": "gknight_champion",
+   "donor": [
+    "bladeguard"
+   ],
+   "args": "--show company_champion,champion_shield,icon,object02,power_sword --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_1,die_2",
+   "mapping": {
+    "height": 3.15,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "move_run_1"
+    ],
+    "melee": [
+     "melee_attack_1",
+     "melee_attack_2",
+     "melee_attack_3"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   }
+  },
+  "marksman": {
+   "source": "inquisition_bodyguard",
+   "donor": [
+    "eliminator"
+   ],
+   "args": "--show karskin_body,karskin_grenade_belt,head_1,capuche_fermee,robes,karskin_hellgun,sceau_wp_hellgun_1,sceau_wp_hellgun_2,sceau_breast_l,sceau_backpack --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_normal_1,die_normal_2",
+   "mapping": {
+    "height": 2.2,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "move_run_1"
+    ],
+    "melee": [
+     "melee_attack_1",
+     "melee_attack_2",
+     "melee_attack_3"
+    ],
+    "fire": [
+     "idle_firing"
+    ],
+    "die": [
+     "die_normal_1",
+     "die_normal_2"
+    ]
+   }
+  },
+  "terminator": {
+   "source": "grey_knight_terminator",
+   "donor": [
+    "terminator"
+   ],
+   "args": "--show gk_neck,gk_joints,gk_belt_random_01,gk_hip_r,gk_hip_l,gk_chain,gk_panty,gk_thigh_r,gk_knee_armor_r,gk_leg_r,gk_foot_r,gk_toe_r,gk_belt,gk_thigh_l,gk_leg_l,gk_knee_armor_l,gk_foot_l,gk_toe_l,gk_shoulder_l,gk_shoulder_innerarmor_l,gk_shoulder_innerarmor_r,gk_shoulder_r,gk_torso,gk_upperarm_r,gk_elbowarmor,gk_frontarm_r,gk_hand_r,gk_upperarm_l,gk_elbowarmor_l,gk_frontarm_l,gk_hand_l,gk_head,gk_random_shield_squared,gk_random_torso_icon_01,gk_random_book,gk_stormbolter,gk_hallebarde --clips idle_01,idle_02,idle_04,run_1,run_2,melee_006,melee_007,melee_008,fire_stormbolter,die_02,die_1",
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_04"
+    ],
+    "move": [
+     "run_1",
+     "run_2"
+    ],
+    "melee": [
+     "melee_006",
+     "melee_007",
+     "melee_008"
+    ],
+    "fire": [
+     "fire_stormbolter"
+    ],
+    "die": [
+     "die_02",
+     "die_1"
+    ]
+   }
+  },
+  "terminator_psycannon": {
+   "source": "grey_knight_terminator",
+   "donor": [
+    "terminator_assaultcannon"
+   ],
+   "args": "--show gk_neck,gk_joints,gk_belt_random_01,gk_hip_r,gk_hip_l,gk_chain,gk_panty,gk_thigh_r,gk_knee_armor_r,gk_leg_r,gk_foot_r,gk_toe_r,gk_belt,gk_thigh_l,gk_leg_l,gk_knee_armor_l,gk_foot_l,gk_toe_l,gk_shoulder_l,gk_shoulder_innerarmor_l,gk_shoulder_innerarmor_r,gk_shoulder_r,gk_torso,gk_upperarm_r,gk_elbowarmor,gk_frontarm_r,gk_hand_r,gk_upperarm_l,gk_elbowarmor_l,gk_frontarm_l,gk_hand_l,gk_head,gk_random_shield_squared,gk_random_torso_icon_01,gk_random_book,gk_psycanon,gk_hallebarde --clips idle_01,idle_02,idle_04,run_1,run_2,melee_006,melee_007,melee_008,fire_psycanon,die_02,die_1",
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_04"
+    ],
+    "move": [
+     "run_1",
+     "run_2"
+    ],
+    "melee": [
+     "melee_006",
+     "melee_007",
+     "melee_008"
+    ],
+    "fire": [
+     "fire_psycanon"
+    ],
+    "die": [
+     "die_02",
+     "die_1"
+    ]
+   }
+  },
+  "terminator_incinerator": {
+   "source": "grey_knight_terminator",
+   "donor": [
+    "terminator_hvyflamer"
+   ],
+   "args": "--show gk_neck,gk_joints,gk_belt_random_01,gk_hip_r,gk_hip_l,gk_chain,gk_panty,gk_thigh_r,gk_knee_armor_r,gk_leg_r,gk_foot_r,gk_toe_r,gk_belt,gk_thigh_l,gk_leg_l,gk_knee_armor_l,gk_foot_l,gk_toe_l,gk_shoulder_l,gk_shoulder_innerarmor_l,gk_shoulder_innerarmor_r,gk_shoulder_r,gk_torso,gk_upperarm_r,gk_elbowarmor,gk_frontarm_r,gk_hand_r,gk_upperarm_l,gk_elbowarmor_l,gk_frontarm_l,gk_hand_l,gk_head,gk_random_shield_squared,gk_random_torso_icon_01,gk_random_book,gk_flamer,gk_hallebarde --clips idle_01,idle_02,idle_04,run_1,run_2,melee_006,melee_007,melee_008,fire_flamer,die_02,die_1",
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_04"
+    ],
+    "move": [
+     "run_1",
+     "run_2"
+    ],
+    "melee": [
+     "melee_006",
+     "melee_007",
+     "melee_008"
+    ],
+    "fire": [
+     "fire_flamer"
+    ],
+    "die": [
+     "die_02",
+     "die_1"
+    ]
+   }
+  },
+  "terminator_justicar": {
+   "source": "grey_knight_termi_justicar",
+   "donor": [
+    "terminatorsgt"
+   ],
+   "args": "--hide inquisition_id_banner,inquisition_id_banner_l,inquisition_id_banner_r,inquisition_id_banner_pole,gk_random_shield_rounded,gk_gm_shield,gk_random_magazine,gk_random_book2 --clips idle_01,idle_02,idle_03,run_1,melee_01,melee_02,melee_03,fire,die_02",
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_03"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_01",
+     "melee_02",
+     "melee_03"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_02"
+    ]
+   }
+  },
+  "dreadnought": {
+   "source": "grey_knights_dreadnought",
+   "donor": [
+    "dreadnoughtrdm"
+   ],
+   "args": "--show dreadnought_torso,sarcophigus_1,decoration_set_1,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_glove_l,dreadnaught_melee_palm_l,dreadnaught_fingerfront_l,dreadnaught_fingerinner_l,dreadnaught_fingeroutter_l,dreadnaught_fingerback_l,dreadnaught_melee_l_panel,decoration_ccw_seal_1,incinerator,assault_cannon_r,assault_cannon_chamber_r,decoration_spotlight_1,smoke_launcher --clips idle_1,run_1,melee_1,melee_2,melee_3,assault_cannon_fire_overlay,die_1",
+   "mapping": {
+    "height": 5.9,
+    "idle": [
+     "idle_1"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "assault_cannon_fire_overlay"
+    ],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "dreadknight": {
+   "source": "dreadknight",
+   "donor": [
+    "invictor"
+   ],
+   "args": "--hide objflamer --clips idle_body,idle_body02,idle_body03,move,melee_attack01,melee_attack02,melee_attack03,fire_gatling_psi_cannon,die",
+   "mapping": {
+    "height": 10.7,
+    "idle": [
+     "idle_body",
+     "idle_body02",
+     "idle_body03"
+    ],
+    "move": [
+     "move"
+    ],
+    "melee": [
+     "melee_attack01",
+     "melee_attack02",
+     "melee_attack03"
+    ],
+    "fire": [
+     "fire_gatling_psi_cannon"
+    ],
+    "die": [
+     "die"
+    ]
+   }
+  },
+  "razorback": {
+   "source": "inquisition_razorback_scorpion",
+   "donor": [
+    "gladiator_reaper"
+   ],
+   "args": "--show predator_r_wheels,predator_l_wheels,wargear_smoke_launchers,hatch,turret_pivot,turret_mount,rhino_door,predator_chassis,predator_track_l,predator_track_r,weapon_main_assault_cannon,assault_cannon_chamber_1,assault_cannon_chamber_2,hull_weapon_pintle,storm_bolter --clips idle_1,turret_idle_1,weapon_main_fire_assault_cannon,death_1,death_2",
+   "mapping": {
+    "height": 5.8,
+    "idle": [
+     "idle_1",
+     "turret_idle_1"
+    ],
+    "move": [],
+    "melee": [],
+    "fire": [
+     "weapon_main_fire_assault_cannon"
+    ],
+    "die": [
+     "death_1",
+     "death_2"
+    ]
+   }
+  },
+  "predator": {
+   "source": "predator_codex",
+   "donor": [
+    "gladiator_valiant"
+   ],
+   "args": "--show predator_r_wheels,predator_l_wheels,predator_track_l,predator_track_r,predator_rsidegunmount,predator_lsidegunmount,hatch,hatch_closed,predator_turretbase,predator_chassis,lascannon_power,predator_twin_linked,predator_lascannon_l,predator_lascannon_r --clips idle_1,turret_idle_1,fire_main_lascannon,die_1,death_2",
+   "mapping": {
+    "height": 4.95,
+    "idle": [
+     "idle_1",
+     "turret_idle_1"
+    ],
+    "move": [],
+    "melee": [],
+    "fire": [
+     "fire_main_lascannon"
+    ],
+    "die": [
+     "die_1",
+     "death_2"
+    ]
+   }
+  },
+  "land_raider": {
+   "source": "land_raidgk_codex",
+   "donor": [
+    "repulsorexec"
+   ],
+   "args": "--show land_raider_periscope_r,land_raider_periscope_l,predator_track_l,predator_track_r,wargear_smoke_launchers,hatch,hatch_closed,land_raider_heavybolters,land_raider_lascannons_r,land_raider_lascannons_l,predator_chassis --clips idle_main_1,fire_main,death_1,death_2",
+   "mapping": {
+    "height": 5.05,
+    "idle": [
+     "idle_main_1"
+    ],
+    "move": [],
+    "melee": [],
+    "fire": [
+     "fire_main"
+    ],
+    "die": [
+     "death_1",
+     "death_2"
+    ]
+   }
+  },
+  "land_speeder": {
+   "source": "tempest",
+   "donor": [
+    "outrider"
+   ],
+   "args": "--show tempest_obj_hull,tempest_obj_autocannon,tempest_obj_rockets_1_l,tempest_obj_rockets_2_l,tempest_obj_rockets_3_l,tempest_obj_rockets_4_l,tempest_obj_rockets_1_r,tempest_obj_rockets_2_r,tempest_obj_rockets_3_r,tempest_obj_rockets_4_r --clips idle_1,idle_2,idle_3,move,aim_fire_autocannon",
+   "mapping": {
+    "height": 2.25,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "move"
+    ],
+    "melee": [],
+    "fire": [
+     "aim_fire_autocannon"
+    ],
+    "die": [],
+    "lift": 0.5
+   }
+  },
+  "grandmaster": {
+   "source": "grey_knight_hero",
+   "donor": [
+    "termcptuniq"
+   ],
+   "args": "--hide inquisition_id_banner,inquisition_id_banner_l,inquisition_id_banner_r,inquisition_id_banner_pole,gk_sword_blade_regular,gk_random_book2 --clips idle_01,idle_02,idle_05,run_1,melee_01,melee_02,melee_03,fire,die_02",
+   "mapping": {
+    "height": 3.35,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_05"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_01",
+     "melee_02",
+     "melee_03"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_02"
+    ]
+   }
+  },
+  "inquisitor": {
+   "source": "inquisitor_lord",
+   "donor": [
+    "phoboscptuniq"
+   ],
+   "args": "--show inquisitor_neck,inquisitor_hood,inquisitor_scriptures,inquisitor_cloak,inquisitor_loincloth,inquisitor_leg_l,inquisitor_leg_r,inquisitor_torso01,inquisitor_arm_l,inquisitor_arm_r,inquisitor_head,inquisitor_shoulder_r,inquisitor_shoulder_l,inquisitor_cloak_fur,inquisitor_cloak_inside,inquisitor_hood_inside,inquisitor_boltpistol,inquisitor_sword,sceau4,sceau1,inquisitor_trinkets --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,idle_fire,die_1",
+   "mapping": {
+    "height": 3.05,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "idle_fire"
+    ],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "librarian": {
+   "source": "grey_knight_terminator_codex",
+   "donor": [
+    "chflibruniq"
+   ],
+   "args": "--show terminator_upperarm_l,gk_shoulder_pad_l,terminator_joints,terminator_hand_r,terminator_arm_pipe_l,terminator_arm_pipe_r,terminator_elbowarmor_l,terminator_elbowarmor,terminator_hand_l,terminator_joints01,terminator_leg_bracing,terminator_torso,terminator_legs,terminator_legs_2,gk_kneearmor_r,gk_kneearmor_l,terminator_forearm_l,terminator_upperarm_r,gk_shoulder_pad_r,terminator_forearm_r,gk_elbowarmor,head_librarian,terminator_neck,weapon_librarian_force_weapon_01,weapon_storm_bolter,visual_librarian_book,visual_librarian_book_sword_1,visual_librarian_chest_brace,loin_cloth_gk,terminator_shins_04,gk_chaincrux,visual_seal_06,gk_shoulder_shield_1 --clips gk_idle_1,gk_idle_2,gk_idle_3,gk_run_1,gk_sword_melee_1,gk_sword_melee_2,gk_sword_melee_3,gk_idle_firing_1,die_1",
+   "mapping": {
+    "height": 3.65,
+    "idle": [
+     "gk_idle_1",
+     "gk_idle_2",
+     "gk_idle_3"
+    ],
+    "move": [
+     "gk_run_1"
+    ],
+    "melee": [
+     "gk_sword_melee_1",
+     "gk_sword_melee_2",
+     "gk_sword_melee_3"
+    ],
+    "fire": [
+     "gk_idle_firing_1"
+    ],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "chaplain": {
+   "source": "grey_knight_codex",
+   "donor": [
+    "chaplainuniq"
+   ],
+   "args": "--show grey_knight_justicar_artificer,loin_cloth,right_calf_mastercrafted,left_calf_mastercrafted,right_shoulder_pad_justicar,left_shoulder_pad_justicar,helmet_mastercrafted,weapon_daemon_hammer,weapon_wrist_bolter_mastercrafted,refractor,purity_seal_5,purity_seal_2,purity_seal_1 --clips idle_1_sword,idle_2_sword,idle_4_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
+   "mapping": {
+    "height": 3.55,
+    "idle": [
+     "idle_1_sword",
+     "idle_2_sword",
+     "idle_4_sword"
+    ],
+    "move": [
+     "daemonhammer_run_1"
+    ],
+    "melee": [
+     "daemonhammer_melee_1",
+     "daemonhammer_melee_2",
+     "daemonhammer_melee_3"
+    ],
+    "fire": [
+     "idle_firing_sword"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ]
+   }
+  },
+  "supreme_grand_master": {
+   "source": "grey_knight_terminator_codex",
+   "donor": [
+    "primarch"
+   ],
+   "args": "--show terminator_upperarm_l,gk_shoulder_pad_l,terminator_joints,terminator_hand_r,terminator_arm_pipe_l,terminator_arm_pipe_r,terminator_elbowarmor_l,terminator_elbowarmor,terminator_hand_l,terminator_joints01,terminator_leg_bracing,terminator_torso,terminator_legs,terminator_legs_2,gk_kneearmor_r,gk_kneearmor_l,terminator_forearm_l,terminator_upperarm_r,gk_shoulder_pad_r,terminator_forearm_r,gk_elbowarmor,head_sergeant_2,terminator_neck,weapon_thunder_hammer,weapon_storm_shield_01,terminator_chest_piece_01,loin_cloth_gk_2,terminator_shins_02,gk_shoulder_shield_2,shoulder_r_decoration_01,visual_seal_08,visual_seal_12,visual_skull_left_leg_03,visual_book_right_leg,gk_chain_rattle --clips th_idle_1,th_idle_2,th_idle_3,th_run_1,th_melee_1,th_melee_2,fire_1,die_1",
+   "mapping": {
+    "height": 3.55,
+    "idle": [
+     "th_idle_1",
+     "th_idle_2",
+     "th_idle_3"
+    ],
+    "move": [
+     "th_run_1"
+    ],
+    "melee": [
+     "th_melee_1",
+     "th_melee_2"
+    ],
+    "fire": [
+     "fire_1"
+    ],
+    "die": [
+     "die_1"
+    ]
+   }
+  },
+  "bld_hq": {
+   "source": "inquisition_tower",
+   "donor": [
+    "hq"
+   ],
+   "building": true,
+   "args": "--hide rocket_01,rocket_02,rocket_03,rocket_04,rocket_05,rocket_levier_01,rocket_levier_02,rocket_levier_03,rocket_levier_04,rocket_levier_05,rocket_attache_01,rocket_attache_02,rocket_attache_03,rocket_attache_04,rocket_attache_05,rocket_shadow_01,rocket_shadow_02,rocket_shadow_03,rocket_shadow_04,rocket_shadow_05,inquisitorial_sword --clips idle",
+   "mapping": {
+    "height": 23.8,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_barracks": {
+   "source": "inquisition_watch",
+   "donor": [
+    "production1"
+   ],
+   "building": true,
+   "args": "--show main_building,door_secondary_r,door_big_l,door_small_r,door_small_l,door_big_r,door_secondary_l,hatch_top,secondary_elements,shield,ancre_01,ancre_02,ancre_03,ancre_04,ancre_05,ancre_06,ancre_07,ancre_08,attache_ancre_01,attache_ancre_02,attache_ancre_03,attache_ancre_04,attache_ancre_05,attache_ancre_06,attache_ancre_07,attache_ancre_08 --clips idle",
+   "mapping": {
+    "height": 11.05,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_machine_shrine": {
+   "source": "domus_astra_telepatica",
+   "donor": [
+    "production2"
+   ],
+   "building": true,
+   "args": "--show shield,inquisition_id_banner,tower,cloister_noshadow,cloister_leftdoor,cloister_rightdoor,cloister_main,cloister_focus_01,cloister_focus_02,cloister_focus_03,cloister_focus_04,cloister_focus_05,cloister_focus_06 --clips idle",
+   "mapping": {
+    "height": 20.75,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_hall": {
+   "source": "idh_titan_assembly_tower",
+   "donor": [
+    "production3"
+   ],
+   "building": true,
+   "args": "--show inquisitor_tower_base,inquisitor_tower_base_no_shadows,inquisitor_tower_elevator,door_left,door_right,door_top_1,door_top_2,foundation,support_no_shadow_01,support_no_shadow_02,support_no_shadow_03,support_no_shadow_04,support_no_shadow_05,support_no_shadow_06,support_shadow_01,support_shadow_02,support_shadow_03,support_shadow_04,support_shadow_05,support_shadow_06,ancre_01,ancre_02,ancre_03,ancre_04,ancre_05,ancre_06,ancre_attache_01,ancre_attache_02,ancre_attache_03,ancre_attache_04,ancre_attache_05,ancre_attache_06 --clips idle",
+   "mapping": {
+    "height": 14.0,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_librarium": {
+   "source": "librarium",
+   "donor": [
+    "researchcenter"
+   ],
+   "building": true,
+   "args": "--show librarium,door_right,door_left,balcon,upper_door_left,upper_door_right,passerelle_1,shield,armature_1,armature_2,armature_3,armature_4,ancre_01,ancre_02,ancre_03,ancre_04,ancre_05,ancre_attache_01,ancre_attache_02,ancre_attache_03,ancre_attache_04,ancre_attache_05 --clips idle",
+   "mapping": {
+    "height": 21.9,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_teleporter": {
+   "source": "gk_teleporter",
+   "donor": [
+    "redeployment"
+   ],
+   "building": true,
+   "args": "--hide inquisitorial_sword,turret_lascannon_l,turret_lascannon_r --clips idle_addon",
+   "mapping": {
+    "height": 17.85,
+    "idle": [
+     "idle_addon"
+    ]
+   }
+  },
+  "bld_listening_post": {
+   "source": "imperial_icon",
+   "donor": [
+    "listeningpost"
+   ],
+   "building": true,
+   "args": "--show imperial_icon,non_shadow,inquisitorial_sword,inquisitorial_sword01,inquisitorial_sword02,inquisitorial_sword03 --clips idle",
+   "mapping": {
+    "height": 8.5,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_generator": {
+   "source": "generator_small",
+   "donor": [
+    "powergenerator"
+   ],
+   "building": true,
+   "args": "--show generator,pipe,plasma_reactor --clips idle",
+   "mapping": {
+    "height": 8.35,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_powernode": {
+   "source": "generator_big",
+   "donor": [
+    "powernode"
+   ],
+   "building": true,
+   "args": "--show generator_no_shadow,generator_shadow,reactors,rosace,rosace_text,pipe_01,pipe_02,pipe_03,pipe_04 --clips idle",
+   "mapping": {
+    "height": 11.55,
+    "idle": [
+     "idle"
+    ]
+   }
+  },
+  "bld_turret": {
+   "source": "dehun_turret_heavy_bolter",
+   "donor": [
+    "turretsmall"
+   ],
+   "building": true,
+   "args": "--show turret_base,turret_pivot,turret_barrel --clips idle_1",
+   "mapping": {
+    "height": 2.9,
+    "idle": [
+     "idle_1"
+    ]
+   }
+  },
+  "bld_bunker": {
+   "source": "sister_bunker_base",
+   "donor": [
+    "turretlarge"
+   ],
+   "building": true,
+   "args": "--show bunker,pikes,antenna,coupolla --clips idle",
+   "mapping": {
+    "height": 10.3,
+    "idle": [
+     "idle"
+    ]
+   }
   }
+ }
 }
