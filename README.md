@@ -90,7 +90,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## State on 2026-12-25
 
-- **Models:** 33 of 36 shown in the last showcase run (never drawn: `justicar`, `storm_sergeant`, `terminator_justicar`).
+- **Models:** 36 of 36 shown in the last showcase run.
 - **Skirmish AI:** last test match **won** (the pack on VeryHard with two stock allies against three VeryEasy opponents, one map, about ten minutes): 22 structures, 3 production buildings, 6 upgrade stages, 7 units of 4 kinds.
 - **Resource:** **Sanction** (in the command point slot; pays for stratagems). Earned from purges and research: per kill 0.03 a model, 1 a vehicle, 0.3 a building, 0.2 a manned building, 1.5 a hero; 0.3 a minute for each research centre. The donor's own income is off for this faction. The numbers live in `pack/pack.json` (`resource`) and nowhere else. They were scaled so the faction lands where its donor does after ten minutes; the last check match ended at 6.3 command points. One match is a range check, not proof of balance.
 - **Lobby number:** `value` in `pack/pack.json` is a wish. The plugin hands the numbers out when the game starts and moves the faction to a free one if another mod holds it.
