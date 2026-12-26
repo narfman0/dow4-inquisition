@@ -1,0 +1,40 @@
+{
+  "pack": "inq",
+  "run": "t03-inq",
+  "base": {"run": "t03-inq", "shot": 10},
+  "match": {"run": "m03-inq", "shot": 13, "crop": [700, 210, 2250, 1013]},
+  "units": [
+    ["grandmaster", "Grand Master"],
+    ["inquisitor", "Inquisitor Lord", "t02-inq"],
+    ["librarian", "Grey Knight Librarian"],
+    ["chaplain", "Brother-Captain"],
+    ["supreme_grand_master", "Supreme Grand Master"],
+    ["storm_trooper", "Inquisitorial Storm Troopers"],
+    ["grey_knight", "Grey Knight Squad", "t02-inq"],
+    ["incinerator", "Incinerator Squad"],
+    ["interceptor", "Interceptor Squad"],
+    ["purifier", "Purifier Squad"],
+    ["purgation", "Purgation Squad"],
+    ["terminator_psycannon", "Grey Knight Terminators"],
+    ["death_cultist", "Death Cult Assassins"],
+    ["marksman", "Acolyte Marksmen"],
+    ["land_speeder", "Land Speeder Tempests"],
+    ["dreadnought", "Grey Knight Dreadnought"],
+    ["dreadknight", "Dreadknight"],
+    ["predator", "Predator"]
+  ],
+  "buildings": [
+    ["bld_hq", "Inquisitorial Stronghold"],
+    ["bld_barracks", "Grey Knight Barracks"],
+    ["bld_machine_shrine", "Machine Shrine"],
+    ["bld_hall", "Hall of Champions"],
+    ["bld_librarium", "Librarium"],
+    ["bld_teleporter", "Teleportarium"],
+    ["bld_listening_post", "Listening Post"],
+    ["bld_generator", "Plasma Generator"],
+    ["bld_powernode", "Power Node"],
+    ["bld_turret", "Heavy Bolter Turret"],
+    ["bld_bunker", "Inquisitorial Bunker"]
+  ],
+  "missing": ["Razorback", "Land Raider"]
+}
