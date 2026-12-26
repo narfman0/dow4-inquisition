@@ -33,5 +33,24 @@
       "card": "chaplain",
       "blurb": "Leads the strike force from the front (Chaplain rules)."
     }
-  ]
+  ],
+  "resource": {
+    "name": "Sanction",
+    "blurb": "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.",
+    "donorIncome": false,
+    "income": {
+      "kill": {
+        "model": 0.03,
+        "vehicle": 1.0,
+        "structure": 0.3,
+        "manable": 0.2,
+        "hero": 1.5
+      },
+      "time": {
+        "perStructure": {
+          "researchcenter": 0.3
+        }
+      }
+    }
+  }
 }
