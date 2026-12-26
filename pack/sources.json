@@ -485,6 +485,22 @@
     ],
     "die": [
      "die"
+    ],
+    "aim": [
+     {
+      "yaw": "aim_horizontal_left",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_left01",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left01"
+      ]
+     }
     ]
    }
   },
@@ -508,6 +524,21 @@
     "die": [
      "death_1",
      "death_2"
+    ],
+    "aim": [
+     {
+      "yaw": "aim_horizontal_hull",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_hull"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_main",
+      "pitch": [
+       "aim_vertical_main"
+      ]
+     }
     ]
    }
   },
@@ -531,6 +562,28 @@
     "die": [
      "die_1",
      "death_2"
+    ],
+    "aim": [
+     {
+      "yaw": "aim_horizontal_left",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_main",
+      "pitch": [
+       "aim_vertical_main"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_right",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_right"
+      ]
+     }
     ]
    }
   },
@@ -553,6 +606,33 @@
     "die": [
      "death_1",
      "death_2"
+    ],
+    "aim": [
+     {
+      "yaw": "aim_horizontal_hull",
+      "arc": 50
+     },
+     {
+      "yaw": "aim_horizontal_left",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_main",
+      "arc": 60,
+      "pitch": [
+       "aim_vertical_main"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_right",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_right"
+      ]
+     }
     ]
    }
   },
@@ -963,6 +1043,14 @@
     "height": 2.9,
     "idle": [
      "idle_1"
+    ],
+    "aim": [
+     {
+      "yaw": "bone_aim_horiz",
+      "pitch": [
+       "bone_aim_vert"
+      ]
+     }
     ]
    }
   },
