@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Inquisition** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. See [State on 2026-12-25](#state-on-2026-12-25).
+**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
 
 <!-- base -->
 ![Inquisition: units and buildings in the game](docs/base.jpg)
@@ -62,9 +62,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 ## Screenshots
 
 <!-- shots -->
-![Inquisition in a match between AI players](docs/match.jpg)
+![Inquisition fighting Orks in a test run](docs/match.jpg)
 
-*A match between AI players. The picture at the top is a test run that places the faction's units and buildings on the map at once; the ones below are from the same kind of run.*
+*All pictures are from test runs that place the faction's units and buildings on the map at once; in the one above Orks were put next to them.*
 
 ### Unit pictures
 
@@ -76,6 +76,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | ![Purifier Squad](docs/units/purifier.jpg)<br>Purifier Squad | ![Purgation Squad](docs/units/purgation.jpg)<br>Purgation Squad | ![Grey Knight Terminators](docs/units/terminator_psycannon.jpg)<br>Grey Knight Terminators |
 | ![Death Cult Assassins](docs/units/death_cultist.jpg)<br>Death Cult Assassins | ![Acolyte Marksmen](docs/units/marksman.jpg)<br>Acolyte Marksmen | ![Land Speeder Tempests](docs/units/land_speeder.jpg)<br>Land Speeder Tempests |
 | ![Grey Knight Dreadnought](docs/units/dreadnought.jpg)<br>Grey Knight Dreadnought | ![Dreadknight](docs/units/dreadknight.jpg)<br>Dreadknight | ![Predator](docs/units/predator.jpg)<br>Predator |
+| ![Razorback](docs/units/razorback.jpg)<br>Razorback | ![Land Raider](docs/units/land_raider.jpg)<br>Land Raider |  |
 
 ### Building pictures
 
@@ -85,8 +86,6 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | ![Hall of Champions](docs/buildings/bld_hall.jpg)<br>Hall of Champions | ![Librarium](docs/buildings/bld_librarium.jpg)<br>Librarium | ![Teleportarium](docs/buildings/bld_teleporter.jpg)<br>Teleportarium |
 | ![Listening Post](docs/buildings/bld_listening_post.jpg)<br>Listening Post | ![Plasma Generator](docs/buildings/bld_generator.jpg)<br>Plasma Generator | ![Power Node](docs/buildings/bld_powernode.jpg)<br>Power Node |
 | ![Heavy Bolter Turret](docs/buildings/bld_turret.jpg)<br>Heavy Bolter Turret | ![Inquisitorial Bunker](docs/buildings/bld_bunker.jpg)<br>Inquisitorial Bunker |  |
-
-No usable picture yet: Razorback, Land Raider.
 <!-- /shots -->
 
 ## State on 2026-12-25
@@ -105,9 +104,15 @@ Open:
 
 ## Install
 
-1. Install the DoW4 Factions plugin (see its README).
-2. Copy this repository's `pack/` folder to `BepInEx/plugins/DoW4Factions/packs/inq/`.
+1. Install the **DoW4 BepInEx Pack** from Nexus Mods and start the game once.
+2. Download `DoW4Inquisition-<version>.zip` from this repository's Releases page and unpack it into the game folder, next to
+   `DawnOfWar4.exe`. It holds the shared plugin and this pack (`BepInEx/plugins/DoW4Factions/packs/inq/`). The zips of
+   several factions go over each other.
 3. Pick **Inquisition** in the skirmish lobby's faction list.
+
+The download is code and tables only: it brings no models, unit pictures or voices, so the faction looks and sounds like
+the one whose rules it uses. The look in the pictures here comes from files you build yourself from your own copy of
+the source mod ([dow4-factions, Art](https://github.com/narfman0/dow4-factions#art)).
 
 ## What is in this repository
 
