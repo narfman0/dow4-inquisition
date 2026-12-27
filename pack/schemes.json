@@ -1,0 +1,10 @@
+[
+  {"id": "lodgedestructio", "name": "Lodge Destructio", "primary": [146, 8, 5], "secondary": [219, 131, 6], "trim": [7, 5, 0]},
+  {"id": "lodgeinvestigatio", "name": "Lodge Investigatio", "primary": [135, 157, 170], "secondary": [145, 35, 22], "trim": [214, 202, 193]},
+  {"id": "lodgeinvocatio", "name": "Lodge Invocatio", "primary": [105, 74, 33], "secondary": [74, 5, 4], "trim": [18, 12, 6]},
+  {"id": "lodgemagister", "name": "Lodge Magister", "primary": [100, 17, 5], "secondary": [20, 21, 23], "trim": [77, 9, 6]},
+  {"id": "lodgepactis", "name": "Lodge Pactis", "primary": [21, 22, 23], "secondary": [145, 7, 5], "trim": [67, 54, 18]},
+  {"id": "lodgepurificatio", "name": "Lodge Purificatio", "primary": [162, 168, 179], "secondary": [145, 30, 7], "trim": [7, 5, 0]},
+  {"id": "lodgesanctitia", "name": "Lodge Sanctitia", "primary": [100, 0, 0], "secondary": [7, 7, 151], "trim": [120, 4, 0]},
+  {"id": "lodgesapiens", "name": "Lodge Sapiens", "primary": [176, 119, 22], "secondary": [3, 0, 0], "trim": [97, 55, 11]}
+]
