@@ -725,6 +725,7 @@
       "aim": [
         {
           "yaw": "bone_aim_horiz",
+          "front": 180,
           "pitch": [
             "bone_aim_vert"
           ]
