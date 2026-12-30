@@ -3,7 +3,12 @@
     "unit_inq_grandmaster_name": "Grand Master",
     "unit_inq_inquisitor_name": "Inquisitor Lord",
     "unit_inq_librarian_name": "Grey Knight Librarian",
-    "unit_inq_chaplain_name": "Brother-Captain"
+    "unit_inq_chaplain_name": "Brother-Captain",
+    "upg_inq_intercessor_grenade_ability_title": "Psyk-out Grenades",
+    "context_menu_tooltip_buff_inq_phoboscptuniq_ranged_damage_taken_title": "Marked as Heretic",
+    "context_menu_tooltip_buff_spm_phoboscptuniq_ranged_damage_taken_title": "Marked as Heretic",
+    "context_menu_tooltip_reservepreparationtimebuffcomponentdata_label": "Redeployment Time",
+    "unit_inq_primarch_lion_role": "Commander"
   },
   "prefixes": {
     "unit_inq_infiltrat": "Inquisitorial Storm Troopers",
@@ -196,132 +201,147 @@
     "res_inq_walkers_health_2": "Blessed Sarcophagus II",
     "res_inq_weaponbuff_flamethrowers_1": "Blessed Promethium",
     "res_inq_production2_productionspeed_terminator": "Swift Terminator Muster",
-    "res_inq_productionspeed_prod1": "Rapid Muster"
+    "res_inq_productionspeed_prod1": "Rapid Muster",
+    "abi_inq_asintercessor_rocketjump": "Personal Teleporter",
+    "abi_inq_general_grenade_throw": "Psyk-out Grenades",
+    "abi_inq_dreadnought_fragstorm_attack": "Frag Launchers",
+    "unit_inq_chflibribase_default": "Grey Knight Librarian",
+    "abi_inq_dreadnought_rocketlauncher_attack": "Skyfire Missile Pod",
+    "abi_inq_phoboscptuniq_solo_sniper_buff": "Improved Executioner Shot",
+    "abi_inq_phoboscptuniq_global_offense_cp_buff": "Master Strategist",
+    "abi_inq_invictor_fragstorm_attack": "Frag Launchers",
+    "abi_inq_repulsorexec_fragstorm_attack": "Frag Launchers",
+    "abi_inq_repulsorexec_rocketlauncher_attack": "Skyfire Missile Pod",
+    "abi_inq_termcptuniq_attach_buff": "Grand Master's Guard",
+    "upg_inq_termcptuniq_attach_buff": "Grand Master's Guard",
+    "abi_inq_termcptuniq_attach_character_buff": "Grand Master's Guard",
+    "abi_inq_phoboscptuniq_attach_character_buff": "Inquisitor's Retinue",
+    "abi_inq_phoboscptuniq_attach_character": "Inquisitor's Retinue",
+    "abi_inq_termcptuniq_attach_character": "Grand Master's Guard",
+    "upg_inq_chflibruniq_attach_buff": "Sanctuary",
+    "abi_inq_chflibruniq_attach_buff": "Sanctuary",
+    "abi_inq_phoboscptuniq_attach_buff": "Inquisitor's Retinue",
+    "upg_inq_phoboscptuniq_weapon_debuff": "Inquisitorial Bolt Pistol",
+    "upg_inq_phoboscptuniq_target_debuff": "Marked as Heretic",
+    "abi_inq_chflibruniq_attach_character": "Sanctuary",
+    "abi_inq_phoboscptuniq_attach_buff_stealth": "Retinue: Covert",
+    "abi_inq_phoboscptuniq_shot_plasma": "Combi-plasma: Overcharge",
+    "abi_inq_termcptuniq_offense_debuff": "Terror of the Unclean",
+    "abi_inq_termcptuniq_emergencyreserve": "Emergency Teleport Reserve",
+    "abi_inq_dreadnoughtrdm_macroplasma_overcharge": "Plasma Overcharge",
+    "abi_inq_repulsorexec_plasmainci_overcharge": "Plasma Overcharge",
+    "abi_inq_phoboscptuniq_shot_plasma_test": "Combi-plasma: Overcharge",
+    "abi_inq_infiltrat_restore_model_buff": "Field Medicae",
+    "abi_inq_infiltrator_restore_model": "Field Medicae",
+    "abi_inq_chflibruniq_attach_buff_boost": "Sanctuary: Hammerhand",
+    "abi_inq_chaplainuniq_attach_character": "Brother-Captain's Squad",
+    "upg_inq_chflibruniq_attach_buff_boost": "Sanctuary: Hammerhand",
+    "upg_inq_phoboscptuniq_attach_buff_stealth": "Retinue: Covert",
+    "upg_inq_termcptuniq_debuff_damage": "Terror of the Unclean",
+    "upg_inq_termcptuniq_aoc": "Sanctified Fury",
+    "upg_inq_termcptuniq_attach_buff_toughness": "Guard: Warded",
+    "abi_inq_termcptuniq_attach_buff_toughness": "Guard: Warded",
+    "abi_inq_gladiator_rocketlauncher_attack": "Skyfire Missile Pod",
+    "abi_inq_chaplainuniq_attach_buff": "Brother-Captain's Squad",
+    "abi_inq_chaplainuniq_attackers_debuff": "Aura of Sanctity",
+    "abi_inq_chaplainuniq_aura_aoc": "Brotherhood Unbroken",
+    "abi_inq_chaplainuniq_boost_charge": "Swift Charge",
+    "abi_inq_chaplainuniq_boost_delaydeath": "Refuse to Fall",
+    "abi_inq_chaplainuniq_lowhpbonus": "Wrath of the Wounded",
+    "abi_inq_termcptuniq_aoc_onhit_new": "Sanctified Fury",
+    "upg_inq_chaplainuniq_attach_buff": "Brother-Captain's Squad",
+    "upg_inq_chaplainuniq_attackers_debuff": "Aura of Sanctity",
+    "upg_inq_chaplainuniq_aura_aoc": "Brotherhood Unbroken",
+    "upg_inq_infiltrat_restore_model": "Field Medicae",
+    "res_inq_outrider_meleedamage_1": "Strafing Runs",
+    "abi_inq_termcptuniq_boost_defense": "Rites of Warding",
+    "abi_inq_termcptuniq_boost_offense": "Rites of Wrath",
+    "abi_inq_asintercessorsgt_plasma_supercharge": "Overcharged Plasma",
+    "abi_inq_asintercessorsgt_plasma_overcharge": "Overcharged Plasma",
+    "abi_inq_intercessorsgt_plasma_overcharge": "Overcharged Plasma"
+  },
+  "keep": [
+    "Burning Hatred",
+    "Fire Overwatch",
+    "Lightning Deployment",
+    "Martial Exemplar",
+    "Reinforced Bulwarks",
+    "Storm Bolter Drop Pod",
+    "War-Tempered Artifice",
+    "Storm Bolter"
+  ],
+  "weapons": {
+    "listeningpost2": "Twin Heavy Bolter",
+    "listeningpost3": "Twin Lascannon"
   },
   "words": [
-    [
-      "Invictor Tactical Warsuit Squad",
-      "Dreadknight"
-    ],
-    [
-      "Redemptor Dreadnought Squad",
-      "Grey Knight Dreadnought"
-    ],
-    [
-      "Assault Intercessor Squad",
-      "Death Cult Assassins"
-    ],
-    [
-      "Invictor Tactical Warsuit",
-      "Dreadknight"
-    ],
-    [
-      "Bladeguard Veteran Squad",
-      "Purifier Squad"
-    ],
-    [
-      "Redemptor Dreadnought",
-      "Grey Knight Dreadnought"
-    ],
-    [
-      "Assault Intercessor",
-      "Death Cult Assassins"
-    ],
-    [
-      "Bladeguard Veteran",
-      "Purifier Squad"
-    ],
-    [
-      "Infiltrator Squad",
-      "Inquisitorial Storm Troopers"
-    ],
-    [
-      "Intercessor Squad",
-      "Grey Knight Squad"
-    ],
-    [
-      "Thunderhawk Relay",
-      "Teleportarium"
-    ],
-    [
-      "Hammerfall Bunker",
-      "Inquisitorial Bunker"
-    ],
-    [
-      "Eliminator Squad",
-      "Acolyte Marksmen"
-    ],
-    [
-      "Eradicator Squad",
-      "Purgation Squad"
-    ],
-    [
-      "Terminator Squad",
-      "Grey Knight Terminators"
-    ],
-    [
-      "Tarantula Turret",
-      "Heavy Bolter Turret"
-    ],
-    [
-      "Chapel Barracks",
-      "Grey Knight Barracks"
-    ],
-    [
-      "Outrider Squad",
-      "Land Speeder Tempests"
-    ],
-    [
-      "Space Marines",
-      "Grey Knights"
-    ],
-    [
-      "Auspex Shrine",
-      "Listening Post"
-    ],
-    [
-      "Space Marine",
-      "Grey Knight"
-    ],
-    [
-      "Chapter Keep",
-      "Inquisitorial Stronghold"
-    ],
-    [
-      "Infiltrator",
-      "Inquisitorial Storm Troopers"
-    ],
-    [
-      "Intercessor",
-      "Grey Knight Squad"
-    ],
-    [
-      "Eliminator",
-      "Acolyte Marksmen"
-    ],
-    [
-      "Eradicator",
-      "Purgation Squad"
-    ],
-    [
-      "Terminator",
-      "Grey Knight Terminators"
-    ],
-    [
-      "Strategium",
-      "Librarium"
-    ],
-    [
-      "Outrider",
-      "Land Speeder Tempests"
-    ],
-    [
-      "Armoury",
-      "Machine Shrine"
-    ],
-    [
-      "Sanctum",
-      "Hall of Champions"
-    ]
+    ["Supercharge Macro Plasma Incinerator", "Plasma Overcharge"],
+    ["Twin Heavy Onslaught Gatling Cannon", "Twin Heavy Bolter"],
+    ["Invictor Tactical Warsuit Squad", "Dreadknight"],
+    ["Redemptor Dreadnought Squad", "Grey Knight Dreadnought"],
+    ["Repulsor Executioner Squad", "Land Raider"],
+    ["Assault Intercessor Squad", "Death Cult Assassins"],
+    ["Invictor Tactical Warsuit", "Dreadknight"],
+    ["Supercharge Plasma Pistol", "Overcharged Plasma"],
+    ["Fragstorm Grenade Barrage", "Frag Launchers"],
+    ["Bladeguard Veteran Squad", "Purifier Squad"],
+    ["Special Issue Ammunition", "Executioner Shot"],
+    ["Supercharge Combi-Plasma", "Combi-plasma: Overcharge"],
+    ["Gladiator Valiant Squad", "Predator"],
+    ["Gladiator Reaper Squad", "Razorback"],
+    ["Redemptor Dreadnought", "Grey Knight Dreadnought"],
+    ["Chief Librarian Squad", "Grey Knight Librarian"],
+    ["Repulsor Executioner", "Land Raider"],
+    ["Company Master Squad", "Grand Master"],
+    ["Assault Intercessor", "Death Cult Assassins"],
+    ["a Hammerfall Bunker", "an Inquisitorial Bunker"],
+    ["Bladeguard Veteran", "Purifier Squad"],
+    ["a Terminator Squad", "Grey Knight Terminators"],
+    ["Infiltrator Squad", "Inquisitorial Storm Troopers"],
+    ["Intercessor Squad", "Grey Knight Squad"],
+    ["Thunderhawk Relay", "Teleportarium"],
+    ["Hammerfall Bunker", "Inquisitorial Bunker"],
+    ["Jump Pack Assault", "Personal Teleporter"],
+    ["the Chapter elite", "the Grey Knights' elite"],
+    ["Eliminator Squads", "Acolyte Marksmen"],
+    ["Gladiator Valiant", "Predator"],
+    ["Eliminator Squad", "Acolyte Marksmen"],
+    ["Eradicator Squad", "Purgation Squad"],
+    ["Terminator Squad", "Grey Knight Terminators"],
+    ["Tarantula Turret", "Heavy Bolter Turret"],
+    ["Gladiator Reaper", "Razorback"],
+    ["an Auspex Shrine", "a Listening Post"],
+    ["Chapel Barracks", "Grey Knight Barracks"],
+    ["Emperor's Wrath", "Purging Flame: Warp Lightning"],
+    ["Chief Librarian", "Grey Knight Librarian"],
+    ["Power Generator", "Plasma Generator"],
+    ["Outrider Squad", "Land Speeder Tempests"],
+    ["Company Master", "Grand Master"],
+    ["Chaplain Squad", "Brother-Captain"],
+    ["a Chapter Keep", "an Inquisitorial Stronghold"],
+    ["Twin Las-Talon", "Twin Lascannon"],
+    ["Space Marines", "Grey Knights"],
+    ["Auspex Shrine", "Listening Post"],
+    ["A Thunderhawk", "A Stormraven"],
+    ["Captain Squad", "Inquisitor Lord"],
+    ["Space Marine", "Grey Knight"],
+    ["Chapter Keep", "Inquisitorial Stronghold"],
+    ["Infiltrator", "Inquisitorial Storm Troopers"],
+    ["Intercessor", "Grey Knight Squad"],
+    ["Eliminators", "Acolyte Marksmen"],
+    ["Eliminator", "Acolyte Marksmen"],
+    ["Eradicator", "Purgation Squad"],
+    ["Terminator", "Grey Knight Terminators"],
+    ["Strategium", "Librarium"],
+    ["an Armoury", "a Machine Shrine"],
+    ["Gladiator", "Razorback and Predator"],
+    ["Armouries", "Machine Shrines"],
+    ["Outrider", "Land Speeder Tempests"],
+    ["Chaplain", "Brother-Captain"],
+    ["Sanctums", "Halls of Champions"],
+    ["Armoury", "Machine Shrine"],
+    ["Sanctum", "Hall of Champions"],
+    ["Captain", "Inquisitor Lord"],
+    ["Smite", "Purging Flame"]
   ]
 }
