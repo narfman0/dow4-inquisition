@@ -15,21 +15,45 @@
     {
       "id": "unit_inq_chaplain",
       "donor": "unit_spm_chaplainuniq_default"
+    },
+    {
+      "id": "unit_inq_supreme_grand_master",
+      "donor": "unit_spm_primarch_lion"
     }
   ],
+  "offers": [
+    { "at": "bdg_spm_hq", "like": "unit_spm_chflibruniq_default", "unit": "unit_inq_supreme_grand_master", "price": [1200, 150], "time": 45 }
+  ],
+  "abilities": {
+    "abi_inq_hotshot_volley": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_infiltrat"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.2], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]] },
+    "abi_inq_psybolt_volley": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_intercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.2], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]] },
+    "abi_inq_perfect_stroke": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_asintercessor"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.25], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 4]] },
+    "abi_inq_purifying_fire": { "like": "abi_nec_skorpekhlduniq_auradot_burst", "give": ["unit_spm_bladeguard"], "without": ["TriggerStatusEffect"], "stack": false },
+    "abi_inq_steady_aim": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_eliminator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 40, "buff": {"FiringRate": 0}, "with": [["buff_nec_skorpekhlduniq_madness", "AllDamage", 0.3], ["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3]] },
+    "abi_inq_braced_fire": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_eradic"], "without": ["DamageTarget"], "duration": 10, "cooldown": 40, "buff": {"FiringRate": 0.35}, "with": [["buff_adm_skimarshaluniq_statboost_buff", "ArmorPenetration", 3], ["buff_nec_chronomancuniq_timefreeze_bubble_debuff", "MotionSpeed", -0.6]] },
+    "abi_inq_teleport_strike": { "like": "abi_nec_deathmark_teleportjump", "give": ["unit_spm_terminator"], "range": 45, "cooldown": 60, "auto": "general_charge" },
+    "abi_inq_psychic_shockwave": { "like": "abi_nec_chronomancuniq_lightning", "give": ["unit_spm_dreadnoughtrdm"], "damage": 0.8, "cooldown": 45 },
+    "abi_inq_smoke_launchers": { "like": "abi_ork_gorkanaut_fire_rate_buff", "give": ["unit_spm_gladiator"], "without": ["DamageTarget"], "duration": 8, "cooldown": 45, "buff": {"FiringRate": 0}, "with": [["buff_adm_kastelan_protocol_aegis", "IncomingDamageMultiplier", -0.35]] },
+    "abi_inq_aegis_of_titan": { "like": "abi_adm_skimarshaluniq_aurabuff", "give": ["unit_spm_primarch_lion"], "radius": 25, "stack": false, "buff": {"AllDamage": 0.1, "IncomingDamageMultiplier": -0.1} },
+    "abi_spm_asintercessor_rocketjump": { "like": "abi_nec_deathmark_teleportjump", "range": 50, "cooldown": 25, "auto": "general_charge" },
+    "abi_spm_invictor_fragstorm_attack": { "like": "abi_ork_gorkanaut_charge", "range": 35, "cooldown": 35 },
+    "abi_spm_chaplainuniq_charge": { "auto": "general_charge" },
+    "abi_spm_chaplainuniq_boost_offence": { "auto": "combat_aoe_buff" }
+  },
+  "dropResearch": ["res_spm_outrider_meleedamage_1"],
   "stats": {
     "unit_spm_infiltrat": {"squad": 1.4, "hp": 0.55, "damage": 0.7, "cost": 0.7},
-    "unit_spm_intercessor": {"hp": 1.15, "damage": 1.15, "cost": 1.25},
+    "unit_spm_intercessor": {"hp": 1.15, "damage": 1.15, "cost": 1.15},
     "unit_spm_infernus": {"hp": 1.15, "damage": 1.1, "cost": 1.25},
-    "unit_spm_asintercessor": {"hp": 0.6, "speed": 1.2, "damage": 1.2},
+    "unit_spm_asintercessor": {"hp": 0.6, "speed": 1.2, "damage": 1.2, "stealth": true, "style": "melee", "silent": true},
     "unit_spm_asintjumppack": {"hp": 1.2, "damage": 1.1, "cost": 1.3},
     "unit_spm_bladeguard": {"hp": 1.1, "damage": 1.1, "cost": 1.3},
     "unit_spm_eliminator": {"hp": 0.65, "cost": 0.8},
-    "unit_spm_eradic": {"hp": 1.1, "cost": 1.2},
-    "unit_spm_terminator": {"hp": 1.1, "damage": 1.1, "cost": 1.2},
-    "unit_spm_outrider": {"speed": 1.1, "cost": 1.1},
+    "unit_spm_eradic": {"hp": 1.1, "cost": 1.1},
+    "unit_spm_terminator": {"hp": 1.1, "damage": 1.1, "cost": 1.1},
+    "unit_spm_outrider": {"speed": 1.1, "damage": 1.6, "cost": 1.1, "style": "ranged"},
     "unit_spm_dreadnoughtrdm": {"hp": 1.1, "cost": 1.15},
-    "unit_spm_invictor": {"hp": 1.5, "damage": 1.25, "cost": 1.6},
+    "unit_spm_invictor": {"hp": 1.5, "damage": 1.25, "cost": 1.45},
     "unit_spm_gladiator_reaper": {"hp": 0.8, "cost": 0.85},
     "unit_spm_repulsorexec": {"hp": 1.15, "cost": 1.15}
   }

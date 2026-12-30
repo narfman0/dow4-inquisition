@@ -58,6 +58,24 @@
     ],
     "_primarch": [
       "gk_commander"
+    ],
+    "_asint_jumppack": [
+      "gk_knight"
+    ],
+    "unit_inq_grandmaster": [
+      "gk_commander"
+    ],
+    "unit_inq_inquisitor": [
+      "inquisitor_lord"
+    ],
+    "unit_inq_librarian": [
+      "gk_commander"
+    ],
+    "unit_inq_chaplain": [
+      "gk_commander"
+    ],
+    "unit_inq_supreme_grand_master": [
+      "gk_commander"
     ]
   },
   "default": [

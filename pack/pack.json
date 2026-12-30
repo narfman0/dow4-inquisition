@@ -32,6 +32,14 @@
       "name": "Brother-Captain",
       "card": "chaplain",
       "blurb": "Leads the strike force from the front."
+    },
+    {
+      "id": "unit_inq_supreme_grand_master",
+      "donor": "unit_spm_primarch_lion",
+      "name": "Supreme Grand Master",
+      "card": "supreme_grand_master",
+      "primarch": true,
+      "blurb": "First among the Grey Knights, called from Titan at need."
     }
   ],
   "resource": {
