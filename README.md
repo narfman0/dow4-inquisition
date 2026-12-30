@@ -43,6 +43,37 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Grey Knight Librarian | `unit_spm_chflibruniq*` |
 | Brother-Captain | `unit_spm_chaplainuniq*` |
 
+## Abilities
+
+*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Two armies in one: the Inquisitor's people work
+unseen, the Grey Knights teleport in and burn what is unclean. The new abilities are built from abilities of the stock game (all factions) with own
+numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
+
+| Who | Ability |
+|---|---|
+| Inquisitorial Storm Troopers | Covert Operatives (invisible from a distance); **Hot-shot Volley**: +20 % damage and more armour penetration for 8 s; equipment: Reports to the Ordo (more Sanction) or Field Medicae (lost members come back) |
+| Grey Knight Squad | Psyk-out Grenades; **Psybolt Volley**: +20 % damage and more armour penetration for 8 s |
+| Death Cult Assassins | **Covert Operatives**: invisible from a distance until they strike, their pistols are silent; **Perfect Stroke**: +25 % damage and more armour penetration for 8 s |
+| Interceptor Squad | **Personal Teleporter**: gone, and there again within 50 m |
+| Purifier Squad | **Purifying Fire** (always on): enemies nearby keep losing health and armour |
+| Acolyte Marksmen | Covert Operatives; **Steady Aim**: +30 % damage and more armour penetration for 8 s |
+| Purgation Squad | **Braced Fire**: 35 % faster fire and more armour penetration for 10 s, but much slower on their feet |
+| Grey Knight Terminators | **Teleport Strike**: gone, and there again within 45 m; a commander who has joined them stays behind |
+| Land Speeder Tempests | keep their distance and shoot; they no longer fly into the enemy |
+| Grey Knight Dreadnought | Frag Launchers or Plasma Overcharge; **Psychic Shockwave**: damage all around, vehicles stand still for 4 s |
+| Dreadknight | **Crushing Stride**: a charge of up to 35 m that knocks enemies down |
+| Razorback, Predator | **Smoke Launchers**: 35 % less damage taken for 8 s |
+| Land Raider | Frag Launchers, Plasma Overcharge |
+| Supreme Grand Master | Prognostication, Titan's Charge; **Aegis of Titan** (always on): the faction's units near him deal 10 % more and take 10 % less damage |
+| Grand Master | Brotherhood Banner; equipment: Emergency Teleport Reserve, Terror of the Unclean |
+| Inquisitor Lord | Executioner Shot, Covert Operatives; equipment: Psyk-out Charge |
+| Grey Knight Librarian | Purging Flame; equipment: Purging Flame: Warp Lightning, Holocaust, Psychic Ward, Quicksilver |
+| Brother-Captain | Brotherhood Unbroken (always on); equipment: Righteous Charge, Rites of Battle, Unyielding Resolve |
+
+The **Supreme Grand Master** is bought at the headquarters beside your commander, for 1200 requisition and 150 power. The computer player does not get him.
+
+Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
 ## Buildings
 
 | Inquisition | Space Marines building it is a twin of |
@@ -98,7 +129,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 Open:
 
 - Nobody has played this faction by hand yet: everything here is from AI matches and showcase runs.
-- Black parts on: `supreme_grand_master`.
+- The Supreme Grand Master's storm shield is very dark: painted that way, not a fault of the conversion.
 - The AI upgrades its production buildings only in some matches, which thins its unit variety.
 - Not judged yet: animations in motion, voices by ear, unit pictures in the HUD, stratagem and ability names on screen.
 
