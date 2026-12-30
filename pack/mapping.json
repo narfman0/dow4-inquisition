@@ -7,6 +7,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 7.2,
       "move": [
         "run_2",
         "run_3"
@@ -33,6 +34,7 @@
         "idle_2",
         "idle_5"
       ],
+      "moveSpeed": 8,
       "move": [
         "run_1",
         "run_2"
@@ -59,6 +61,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 9.8,
       "move": [
         "run_stormbolter_1",
         "run_stormbolter_2"
@@ -86,6 +89,7 @@
         "idle_justicar_2",
         "idle_justicar_3"
       ],
+      "moveSpeed": 9.8,
       "move": [
         "run_justicar_1",
         "run_justicar_2"
@@ -112,6 +116,7 @@
         "incinerator_idle_2",
         "incinerator_idle_4"
       ],
+      "moveSpeed": 8,
       "move": [
         "run_incinerator_1",
         "run_incinerator_2"
@@ -138,6 +143,7 @@
         "idle_2_sword",
         "idle_3_sword"
       ],
+      "moveSpeed": 5.8,
       "move": [
         "move_run_sword"
       ],
@@ -161,6 +167,7 @@
         "idle_1_psycannon",
         "idle_2_psycannon"
       ],
+      "moveSpeed": 9.6,
       "move": [
         "run_1_psycannon"
       ],
@@ -183,6 +190,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 4.8,
       "move": [
         "run_1"
       ],
@@ -204,6 +212,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 5.8,
       "move": [
         "move_run_1"
       ],
@@ -228,6 +237,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 4.7,
       "move": [
         "move_run_1"
       ],
@@ -252,6 +262,7 @@
         "idle_02",
         "idle_04"
       ],
+      "moveSpeed": 8.1,
       "move": [
         "run_1",
         "run_2"
@@ -277,6 +288,7 @@
         "idle_02",
         "idle_04"
       ],
+      "moveSpeed": 8.1,
       "move": [
         "run_1",
         "run_2"
@@ -302,6 +314,7 @@
         "idle_02",
         "idle_04"
       ],
+      "moveSpeed": 8.1,
       "move": [
         "run_1",
         "run_2"
@@ -327,6 +340,7 @@
         "idle_02",
         "idle_03"
       ],
+      "moveSpeed": 5.1,
       "move": [
         "run_1"
       ],
@@ -348,6 +362,7 @@
       "idle": [
         "idle_1"
       ],
+      "moveSpeed": 5.8,
       "move": [
         "run_1"
       ],
@@ -371,6 +386,7 @@
         "idle_body02",
         "idle_body03"
       ],
+      "moveSpeed": 3,
       "move": [
         "move"
       ],
@@ -527,6 +543,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 3,
       "move": [
         "move"
       ],
@@ -545,6 +562,7 @@
         "idle_02",
         "idle_05"
       ],
+      "moveSpeed": 6,
       "move": [
         "run_1"
       ],
@@ -568,6 +586,7 @@
         "idle_2",
         "idle_3"
       ],
+      "moveSpeed": 7.7,
       "move": [
         "run_1"
       ],
@@ -591,6 +610,7 @@
         "gk_idle_2",
         "gk_idle_3"
       ],
+      "moveSpeed": 3.8,
       "move": [
         "gk_run_1"
       ],
@@ -614,6 +634,7 @@
         "idle_2_sword",
         "idle_4_sword"
       ],
+      "moveSpeed": 10.4,
       "move": [
         "daemonhammer_run_1"
       ],
@@ -638,6 +659,7 @@
         "th_idle_2",
         "th_idle_3"
       ],
+      "moveSpeed": 4.9,
       "move": [
         "th_run_1"
       ],
