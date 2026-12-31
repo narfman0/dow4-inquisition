@@ -4,7 +4,7 @@
   "base": {"run": "bs4-inq", "shot": "base_02", "crop": [330, 60, 1365, 780]},
   "match": {"run": "bs4-inq", "shot": "base_19", "crop": [330, 60, 1365, 780], "staged": true},
   "units": [
-    ["grandmaster", "Grand Master"],
+    ["grandmaster", "Grand Master", "models56-inq"],
     ["inquisitor", "Inquisitor Lord"],
     ["librarian", "Grey Knight Librarian"],
     ["chaplain", "Brother-Captain"],
@@ -20,7 +20,7 @@
     ["marksman", "Acolyte Marksmen"],
     ["land_speeder", "Land Speeder Tempests"],
     ["dreadnought", "Grey Knight Dreadnought"],
-    ["dreadknight", "Dreadknight"],
+    ["dreadknight_incinerator", "Dreadknight", "models56-inq"],
     ["predator", "Predator"],
     ["razorback", "Razorback", "rt4-inq"],
     ["land_raider", "Land Raider", "rt4-inq"]

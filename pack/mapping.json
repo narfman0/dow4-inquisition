@@ -577,7 +577,7 @@
       "die": [
         "die_02"
       ],
-      "height": 3.35
+      "height": 4.54
     },
     "inquisitor": {
       "source": "inquisitor",
@@ -760,6 +760,217 @@
         "idle"
       ],
       "height": 10.3
+    },
+    "grey_knight_psycannon": {
+      "source": "grey_knight_psycannon",
+      "idle": [
+        "psycannon_idle_1",
+        "psycannon_idle_2",
+        "psycannon_idle_3"
+      ],
+      "moveSpeed": 9.8,
+      "move": [
+        "run_psycanon_1",
+        "run_psycanon_2"
+      ],
+      "melee": [
+        "melee_1_weapons",
+        "melee_2_weapons",
+        "melee_3_weapons"
+      ],
+      "fire": [
+        "psycannon_fire"
+      ],
+      "die": [
+        "die_1",
+        "die_2",
+        "die_3"
+      ],
+      "height": 2.55,
+      "_note": "the Grey Knight with the psycannon he bought"
+    },
+    "justicar_hammer": {
+      "source": "justicar_hammer",
+      "idle": [
+        "idle_1_sword",
+        "idle_2_sword",
+        "idle_3_sword"
+      ],
+      "moveSpeed": 5.8,
+      "move": [
+        "daemonhammer_run_1"
+      ],
+      "melee": [
+        "daemonhammer_melee_1",
+        "daemonhammer_melee_2",
+        "daemonhammer_melee_3"
+      ],
+      "fire": [
+        "idle_firing_sword"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "height": 2.86,
+      "_note": "the Justicar with the daemon hammer he bought"
+    },
+    "interceptor_hammer": {
+      "source": "interceptor_hammer",
+      "idle": [
+        "idle_1_sword",
+        "idle_2_sword",
+        "idle_3_sword"
+      ],
+      "moveSpeed": 5.8,
+      "move": [
+        "daemonhammer_run_1"
+      ],
+      "melee": [
+        "daemonhammer_melee_1",
+        "daemonhammer_melee_2",
+        "daemonhammer_melee_3"
+      ],
+      "fire": [
+        "idle_firing_sword"
+      ],
+      "die": [
+        "die_1",
+        "die_2"
+      ],
+      "height": 2.9,
+      "_note": "the Interceptors' Justicar with the daemon hammer he bought"
+    },
+    "dreadnought_plasma": {
+      "source": "dreadnought_plasma",
+      "idle": [
+        "idle_1"
+      ],
+      "moveSpeed": 5.8,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "plasmacannon_fire"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 5.9,
+      "_note": "the Dreadnought with the plasma cannon it bought"
+    },
+    "dreadknight_incinerator": {
+      "source": "dreadknight_incinerator",
+      "idle": [
+        "idle_body",
+        "idle_body02",
+        "idle_body03"
+      ],
+      "moveSpeed": 3,
+      "move": [
+        "move"
+      ],
+      "melee": [
+        "melee_attack01",
+        "melee_attack02",
+        "melee_attack03"
+      ],
+      "fire": [
+        "fire_flamer"
+      ],
+      "die": [
+        "die"
+      ],
+      "height": 8.6,
+      "aim": [
+        {
+          "yaw": "aim_horizontal_left",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_left"
+          ]
+        },
+        {
+          "yaw": "aim_horizontal_left01",
+          "arc": 50,
+          "pitch": [
+            "aim_vertical_left01"
+          ]
+        }
+      ],
+      "_note": "the Dreadknight's first weapon, the heavy incinerator"
+    },
+    "inquisitor_plasma": {
+      "source": "inquisitor_plasma",
+      "idle": [
+        "idle_1",
+        "idle_2",
+        "idle_3"
+      ],
+      "moveSpeed": 7.7,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_1",
+        "melee_2",
+        "melee_3"
+      ],
+      "fire": [
+        "idle_fire"
+      ],
+      "die": [
+        "die_1"
+      ],
+      "height": 2.8,
+      "_note": "the Inquisitor with the plasma pistol he bought"
+    },
+    "grandmaster_greatsword": {
+      "source": "grandmaster_greatsword",
+      "idle": [
+        "idle_01",
+        "idle_02",
+        "idle_05"
+      ],
+      "moveSpeed": 6,
+      "move": [
+        "run_1"
+      ],
+      "melee": [
+        "melee_01",
+        "melee_02",
+        "melee_03"
+      ],
+      "fire": [
+        "fire"
+      ],
+      "die": [
+        "die_02"
+      ],
+      "height": 4.54,
+      "_note": "the Grand Master with the greatsword he bought"
+    },
+    "bld_turret_missile": {
+      "source": "bld_turret_missile",
+      "idle": [
+        "idle_1"
+      ],
+      "height": 3.61,
+      "aim": [
+        {
+          "yaw": "bone_aim_horiz",
+          "front": 180,
+          "pitch": [
+            "bone_aim_vert"
+          ]
+        }
+      ],
+      "_note": "the small turret with the missile launcher it bought"
     }
   },
   "units": {
@@ -849,6 +1060,28 @@
     "bdg_inq_powergenerator*": "bld_generator",
     "bdg_inq_powernode*": "bld_powernode",
     "bdg_inq_turretsmall*": "bld_turret",
-    "bdg_inq_turretlarge*": "bld_bunker"
+    "bdg_inq_turretlarge*": "bld_bunker",
+    "spm_intercessor_auxgrenade*": "grey_knight_psycannon",
+    "mod_spm_intercessor_auxgrenade*": "grey_knight_psycannon",
+    "inq_wg_intercessor_auxgrenade*": "grey_knight_psycannon",
+    "spm_intercessorsgt_hmrplasma*": "justicar_hammer",
+    "mod_spm_intercessorsgt_hmrplasma*": "justicar_hammer",
+    "inq_wg_intercessorsgt_hmrplasma*": "justicar_hammer",
+    "spm_asintjumppacksgt_hmrplasma*": "interceptor_hammer",
+    "mod_spm_asintjumppacksgt_hmrplasma*": "interceptor_hammer",
+    "inq_wg_asintjumppacksgt_hmrplasma*": "interceptor_hammer",
+    "spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "mod_spm_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "inq_wg_dreadnoughtrdm_plasmainci*": "dreadnought_plasma",
+    "spm_invictor_incendium*": "dreadknight_incinerator",
+    "mod_spm_invictor_incendium*": "dreadknight_incinerator",
+    "inq_wg_invictor_incendium*": "dreadknight_incinerator",
+    "spm_phoboscptuniq_combiplasma*": "inquisitor_plasma",
+    "mod_spm_phoboscptuniq_combiplasma*": "inquisitor_plasma",
+    "inq_wg_phoboscptuniq_combiplasma*": "inquisitor_plasma",
+    "spm_termcptuniq_hammer*": "grandmaster_greatsword",
+    "mod_spm_termcptuniq_hammer*": "grandmaster_greatsword",
+    "inq_wg_termcptuniq_hammer*": "grandmaster_greatsword",
+    "bdg_inq_turretsmall_twinlastalon*": "bld_turret_missile"
   }
 }

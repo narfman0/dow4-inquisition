@@ -76,6 +76,8 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 
 ![Wargear of the Grand Master, Librarian, Brother-Captain and Inquisitor Lord; Grey Knight Squad, Assassins, the headquarters with the Supreme Grand Master, research](docs/panels.jpg)
 
+The Grand Master, the Inquisitor Lord, the Justicars, the Grey Knights, the Dreadnought and the small turret carry the weapon you buy for them.
+
 ## Buildings
 
 | Inquisition | Space Marines building it is a twin of |
@@ -108,7 +110,7 @@ Upgrades, research, stratagems and abilities have pictures of the pack's own; no
 | ![Grey Knight Squad](docs/units/grey_knight.jpg)<br>Grey Knight Squad | ![Incinerator Squad](docs/units/incinerator.jpg)<br>Incinerator Squad | ![Interceptor Squad](docs/units/interceptor.jpg)<br>Interceptor Squad |
 | ![Purifier Squad](docs/units/purifier.jpg)<br>Purifier Squad | ![Purgation Squad](docs/units/purgation.jpg)<br>Purgation Squad | ![Grey Knight Terminators](docs/units/terminator_psycannon.jpg)<br>Grey Knight Terminators |
 | ![Death Cult Assassins](docs/units/death_cultist.jpg)<br>Death Cult Assassins | ![Acolyte Marksmen](docs/units/marksman.jpg)<br>Acolyte Marksmen | ![Land Speeder Tempests](docs/units/land_speeder.jpg)<br>Land Speeder Tempests |
-| ![Grey Knight Dreadnought](docs/units/dreadnought.jpg)<br>Grey Knight Dreadnought | ![Dreadknight](docs/units/dreadknight.jpg)<br>Dreadknight | ![Predator](docs/units/predator.jpg)<br>Predator |
+| ![Grey Knight Dreadnought](docs/units/dreadnought.jpg)<br>Grey Knight Dreadnought | ![Dreadknight](docs/units/dreadknight_incinerator.jpg)<br>Dreadknight | ![Predator](docs/units/predator.jpg)<br>Predator |
 | ![Razorback](docs/units/razorback.jpg)<br>Razorback | ![Land Raider](docs/units/land_raider.jpg)<br>Land Raider |  |
 
 ### Building pictures

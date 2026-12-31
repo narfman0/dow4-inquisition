@@ -682,9 +682,9 @@
    "donor": [
     "termcptuniq"
    ],
-   "args": "--hide inquisition_id_banner,inquisition_id_banner_l,inquisition_id_banner_r,inquisition_id_banner_pole,gk_sword_blade_regular,gk_random_book2 --clips idle_01,idle_02,idle_05,run_1,melee_01,melee_02,melee_03,fire,die_02",
+   "args": "--hide gk_sword_blade_regular,gk_random_book2 --clips idle_01,idle_02,idle_05,run_1,melee_01,melee_02,melee_03,fire,die_02",
    "mapping": {
-    "height": 3.35,
+    "height": 4.54,
     "idle": [
      "idle_01",
      "idle_02",
@@ -1090,6 +1090,288 @@
      "idle"
     ]
    }
+  },
+  "grey_knight_psycannon": {
+   "source": "id_grey_knight",
+   "donor": [],
+   "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_pyscannon,grey_kinght_pyscannon_pack,sceau_torso_r,sceau_leg_l --clips psycannon_idle_1,psycannon_idle_2,psycannon_idle_3,run_psycanon_1,run_psycanon_2,melee_1_weapons,melee_2_weapons,melee_3_weapons,psycannon_fire,die_1,die_2,die_3",
+   "mapping": {
+    "height": 2.55,
+    "idle": [
+     "psycannon_idle_1",
+     "psycannon_idle_2",
+     "psycannon_idle_3"
+    ],
+    "moveSpeed": 9.8,
+    "move": [
+     "run_psycanon_1",
+     "run_psycanon_2"
+    ],
+    "melee": [
+     "melee_1_weapons",
+     "melee_2_weapons",
+     "melee_3_weapons"
+    ],
+    "fire": [
+     "psycannon_fire"
+    ],
+    "die": [
+     "die_1",
+     "die_2",
+     "die_3"
+    ],
+    "_note": "the Grey Knight with the psycannon he bought"
+   },
+   "keys": [
+    "spm_intercessor_auxgrenade*",
+    "mod_spm_intercessor_auxgrenade*",
+    "inq_wg_intercessor_auxgrenade*"
+   ]
+  },
+  "justicar_hammer": {
+   "source": "grey_knight_codex",
+   "donor": [],
+   "args": "--show grey_knight_justicar,loin_cloth,helmet_justicar,left_shoulder_pad_justicar,right_shoulder_pad_justicar,right_calf,left_calf,weapon_daemon_hammer,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
+   "mapping": {
+    "height": 2.86,
+    "idle": [
+     "idle_1_sword",
+     "idle_2_sword",
+     "idle_3_sword"
+    ],
+    "moveSpeed": 5.8,
+    "move": [
+     "daemonhammer_run_1"
+    ],
+    "melee": [
+     "daemonhammer_melee_1",
+     "daemonhammer_melee_2",
+     "daemonhammer_melee_3"
+    ],
+    "fire": [
+     "idle_firing_sword"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ],
+    "_note": "the Justicar with the daemon hammer he bought"
+   },
+   "keys": [
+    "spm_intercessorsgt_hmrplasma*",
+    "mod_spm_intercessorsgt_hmrplasma*",
+    "inq_wg_intercessorsgt_hmrplasma*"
+   ]
+  },
+  "interceptor_hammer": {
+   "source": "grey_knight_codex",
+   "donor": [],
+   "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_plain,left_calf_script,teleport_pack,weapon_daemon_hammer,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
+   "mapping": {
+    "height": 2.9,
+    "idle": [
+     "idle_1_sword",
+     "idle_2_sword",
+     "idle_3_sword"
+    ],
+    "moveSpeed": 5.8,
+    "move": [
+     "daemonhammer_run_1"
+    ],
+    "melee": [
+     "daemonhammer_melee_1",
+     "daemonhammer_melee_2",
+     "daemonhammer_melee_3"
+    ],
+    "fire": [
+     "idle_firing_sword"
+    ],
+    "die": [
+     "die_1",
+     "die_2"
+    ],
+    "_note": "the Interceptors' Justicar with the daemon hammer he bought"
+   },
+   "keys": [
+    "spm_asintjumppacksgt_hmrplasma*",
+    "mod_spm_asintjumppacksgt_hmrplasma*",
+    "inq_wg_asintjumppacksgt_hmrplasma*"
+   ]
+  },
+  "dreadnought_plasma": {
+   "source": "grey_knights_dreadnought",
+   "donor": [],
+   "args": "--show dreadnought_torso,sarcophigus_1,decoration_set_1,dreadnaught_melee_shoulder_l,dreadnaught_melee_bicep_l,dreadnaught_melee_forearm_l,dreadnaught_melee_wrist_l,dreadnaught_melee_glove_l,dreadnaught_melee_palm_l,dreadnaught_fingerfront_l,dreadnaught_fingerinner_l,dreadnaught_fingeroutter_l,dreadnaught_fingerback_l,dreadnaught_melee_l_panel,decoration_ccw_seal_1,incinerator,plasma_cannon_r,decoration_spotlight_1,smoke_launcher --clips idle_1,run_1,melee_1,melee_2,melee_3,plasmacannon_fire,die_1",
+   "mapping": {
+    "height": 5.9,
+    "idle": [
+     "idle_1"
+    ],
+    "moveSpeed": 5.8,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "plasmacannon_fire"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Dreadnought with the plasma cannon it bought"
+   },
+   "keys": [
+    "spm_dreadnoughtrdm_plasmainci*",
+    "mod_spm_dreadnoughtrdm_plasmainci*",
+    "inq_wg_dreadnoughtrdm_plasmainci*"
+   ]
+  },
+  "dreadknight_incinerator": {
+   "source": "dreadknight",
+   "donor": [],
+   "args": "--hide objpsi_cannon_barrel --clips idle_body,idle_body02,idle_body03,move,melee_attack01,melee_attack02,melee_attack03,fire_flamer,die",
+   "mapping": {
+    "height": 8.6,
+    "idle": [
+     "idle_body",
+     "idle_body02",
+     "idle_body03"
+    ],
+    "moveSpeed": 3,
+    "move": [
+     "move"
+    ],
+    "melee": [
+     "melee_attack01",
+     "melee_attack02",
+     "melee_attack03"
+    ],
+    "fire": [
+     "fire_flamer"
+    ],
+    "die": [
+     "die"
+    ],
+    "aim": [
+     {
+      "yaw": "aim_horizontal_left",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left"
+      ]
+     },
+     {
+      "yaw": "aim_horizontal_left01",
+      "arc": 50,
+      "pitch": [
+       "aim_vertical_left01"
+      ]
+     }
+    ],
+    "_note": "the Dreadknight's first weapon, the heavy incinerator"
+   },
+   "keys": [
+    "spm_invictor_incendium*",
+    "mod_spm_invictor_incendium*",
+    "inq_wg_invictor_incendium*"
+   ]
+  },
+  "inquisitor_plasma": {
+   "source": "inquisitor_lord",
+   "donor": [],
+   "args": "--show inquisitor_neck,inquisitor_hood,inquisitor_scriptures,inquisitor_cloak,inquisitor_loincloth,inquisitor_leg_l,inquisitor_leg_r,inquisitor_torso01,inquisitor_arm_l,inquisitor_arm_r,inquisitor_head,inquisitor_shoulder_r,inquisitor_shoulder_l,inquisitor_cloak_fur,inquisitor_cloak_inside,inquisitor_hood_inside,inquisitor_plasmapistol,inquisitor_sword,sceau4,sceau1,inquisitor_trinkets --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,idle_fire,die_1",
+   "mapping": {
+    "height": 2.8,
+    "idle": [
+     "idle_1",
+     "idle_2",
+     "idle_3"
+    ],
+    "moveSpeed": 7.7,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_1",
+     "melee_2",
+     "melee_3"
+    ],
+    "fire": [
+     "idle_fire"
+    ],
+    "die": [
+     "die_1"
+    ],
+    "_note": "the Inquisitor with the plasma pistol he bought"
+   },
+   "keys": [
+    "spm_phoboscptuniq_combiplasma*",
+    "mod_spm_phoboscptuniq_combiplasma*",
+    "inq_wg_phoboscptuniq_combiplasma*"
+   ]
+  },
+  "grandmaster_greatsword": {
+   "source": "grey_knight_hero",
+   "donor": [],
+   "args": "--hide gk_sword_blade_squared,gk_random_book2 --clips idle_01,idle_02,idle_05,run_1,melee_01,melee_02,melee_03,fire,die_02",
+   "mapping": {
+    "height": 4.54,
+    "idle": [
+     "idle_01",
+     "idle_02",
+     "idle_05"
+    ],
+    "moveSpeed": 6,
+    "move": [
+     "run_1"
+    ],
+    "melee": [
+     "melee_01",
+     "melee_02",
+     "melee_03"
+    ],
+    "fire": [
+     "fire"
+    ],
+    "die": [
+     "die_02"
+    ],
+    "_note": "the Grand Master with the greatsword he bought"
+   },
+   "keys": [
+    "spm_termcptuniq_hammer*",
+    "mod_spm_termcptuniq_hammer*",
+    "inq_wg_termcptuniq_hammer*"
+   ]
+  },
+  "bld_turret_missile": {
+   "source": "dehun_turret_heavy_bolter",
+   "donor": [],
+   "building": true,
+   "args": "--show turret_base,turret_pivot_missile,missile_housing,revolver_left,revolver_right --clips idle_1",
+   "mapping": {
+    "height": 3.61,
+    "idle": [
+     "idle_1"
+    ],
+    "aim": [
+     {
+      "yaw": "bone_aim_horiz",
+      "front": 180,
+      "pitch": [
+       "bone_aim_vert"
+      ]
+     }
+    ],
+    "_note": "the small turret with the missile launcher it bought"
+   },
+   "keys": [
+    "bdg_inq_turretsmall_twinlastalon*"
+   ]
   }
  }
 }
