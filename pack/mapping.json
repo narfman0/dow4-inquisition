@@ -1,4 +1,5 @@
 {
+  "cards": {"infernus": "incinerator"},
   "models": {
     "storm_trooper": {
       "source": "storm_trooper",

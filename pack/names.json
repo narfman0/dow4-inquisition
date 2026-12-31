@@ -1,5 +1,11 @@
 {
   "names": {
+    "tooltip_abi_inq_purging_heat_title": "Purging Heat",
+    "tooltip_abi_inq_purging_heat_content": "Deals more damage and pierces armour better for a duration.",
+    "upg_inq_purging_heat_name": "Purging Heat",
+    "upg_inq_purging_heat_description": "Deals more damage and pierces armour better for a duration.",
+    "unit_inq_infernus_pyreblaster_role": "Flamer Infantry",
+    "unit_inq_infernus_pyreblaster_description": "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>",
     "unit_inq_grandmaster_name": "Grand Master",
     "unit_inq_inquisitor_name": "Inquisitor Lord",
     "unit_inq_librarian_name": "Grey Knight Librarian",
