@@ -194,7 +194,7 @@
     "ring_beam": {"style": "cut", "subject": "inq_ring_beam"},
     "ring_flame": {"style": "cut", "subject": "inq_ring_flame"},
     "psycannon_up": {"style": "cut", "subject": "inq_psycannon_up"},
-    "missiles": {"style": "cut", "subject": "csm_missiles", "wide": true},
+    "missiles": {"style": "cut", "subject": "inq_missiles", "wide": true},
     "carbine": {"style": "cut", "subject": "inq_carbine"},
     "storm_bolter_up": {"style": "cut", "subject": "inq_storm_up"},
     "force_sword": {"style": "cut", "subject": "inq_sword"},
