@@ -45,7 +45,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 ## Abilities
 
-*Built, not tested in a match yet and not in a release; it needs a shared plugin newer than 0.4.7.* Two armies in one: the Inquisitor's people work
+*Tested in matches on 2026-12-30, not in a release yet; it needs a shared plugin newer than 0.4.7.* Two armies in one: the Inquisitor's people work
 unseen, the Grey Knights teleport in and burn what is unclean. The new abilities are built from abilities of the stock game (all factions) with own
 numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
 
@@ -73,6 +73,8 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 The **Supreme Grand Master** is bought at the headquarters beside your commander, for 1200 requisition and 150 power. The computer player does not get him.
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
+
+![Wargear of the Grand Master, Librarian, Brother-Captain and Inquisitor Lord; Grey Knight Squad, Assassins, the headquarters with the Supreme Grand Master, research](docs/panels.jpg)
 
 ## Buildings
 
