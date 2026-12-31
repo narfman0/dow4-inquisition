@@ -70,7 +70,9 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 | Grey Knight Librarian | Purging Flame; equipment: Purging Flame: Warp Lightning, Holocaust, Psychic Ward, Quicksilver |
 | Brother-Captain | Brotherhood Unbroken (always on); equipment: Righteous Charge, Rites of Battle, Unyielding Resolve |
 
-The **Supreme Grand Master** is bought at the headquarters beside your commander, for 1200 requisition and 150 power. The computer player does not get him.
+The **Supreme Grand Master** is bought at the headquarters beside your commander, for 1200 requisition and 150 power, once you own an
+upgraded Hall of Champions (his button is grey until then). He takes 20 population and 90 requisition a minute while he lives, and coming back costs the same.
+Computer players buy him too, from Medium up.
 
 Upgrades, research, stratagems and abilities have pictures of the pack's own; none of the Space Marines' is left.
 
