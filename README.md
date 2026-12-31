@@ -43,12 +43,12 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Grey Knight Librarian | `unit_spm_chflibruniq*` |
 | Brother-Captain | `unit_spm_chaplainuniq*` |
 
-**Not in 0.6.0:** the Incinerator Squad is on sale, in the Grey Knight Barracks beside the Grey Knight Squad: 350 requisition, no power, 15 seconds. It burns whole squads from close by and has nothing to buy; commanders can join it. Up to 0.6.0 no building made
-it. Computer players do not buy it yet. It needs a shared plugin newer than 0.6.0.
+**New in 0.7.0:** the Incinerator Squad is on sale, in the Grey Knight Barracks beside the Grey Knight Squad: 350 requisition, no power, 15 seconds. It burns whole squads from close by and has nothing to buy; commanders can join it. Up to 0.6.0 no building made
+it. Computer players do not buy it yet. It needs the shared plugin 0.7.0.
 
 ## Transports
 
-Not in 0.6.0. The Razorback carries one squad and the Land Raider two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+*New in 0.7.0.* The Razorback carries one squad and the Land Raider two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
 "Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
 its passengers are thrown out with 40 % less health. A Razorback that is made a Predator loses its room: whoever is inside gets out. Vehicles, walkers, Land Speeder Tempests stay outside. The computer player
 does not load its transports.
@@ -63,7 +63,7 @@ numbers, names and texts; their effects and sounds are stock. **New** ones are i
 |---|---|
 | Inquisitorial Storm Troopers | Covert Operatives (invisible from a distance); **Hot-shot Volley**: +20 % damage and more armour penetration for 8 s; equipment: Reports to the Ordo (more Sanction) or Field Medicae (lost members come back) |
 | Grey Knight Squad | Psyk-out Grenades; **Psybolt Volley**: +20 % damage and more armour penetration for 8 s |
-| Incinerator Squad (not in 0.6.0) | Psyk-out Grenades; **Purging Heat**: +25 % damage and more armour penetration for 8 s |
+| Incinerator Squad (new in 0.7.0) | Psyk-out Grenades; **Purging Heat**: +25 % damage and more armour penetration for 8 s |
 | Death Cult Assassins | **Covert Operatives**: invisible from a distance until they strike, their pistols are silent; **Perfect Stroke**: +25 % damage and more armour penetration for 8 s |
 | Interceptor Squad | **Personal Teleporter**: gone, and there again within 50 m |
 | Purifier Squad | **Purifying Fire** (always on): enemies nearby keep losing health and armour |
