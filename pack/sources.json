@@ -110,6 +110,7 @@
    ],
    "args": "--show grey_knight_head,grey_knight_torso,grey_knight_shoulder_pad_left,grey_knight_shoulder_pad_right,grey_knight_storm_bolter,grey_knight_power_sword2,sceau_sword_hilt,grey_knights_encensoir,grey_knights_pagne,grey_knight_armories --clips idle_justicar_1,idle_justicar_2,idle_justicar_3,run_justicar_1,run_justicar_2,melee_1,melee_2,melee_3,stormbolter_fire_idle,die_1,die_2,die_4",
    "mapping": {
+    "rightHanded": true,
     "height": 2.7,
     "idle": [
      "idle_justicar_1",
@@ -425,6 +426,7 @@
    ],
    "args": "--hide inquisition_id_banner,inquisition_id_banner_l,inquisition_id_banner_r,inquisition_id_banner_pole,gk_random_shield_rounded,gk_gm_shield,gk_random_magazine,gk_random_book2 --clips idle_01,idle_02,idle_03,run_1,melee_01,melee_02,melee_03,fire,die_02",
    "mapping": {
+    "rightHanded": true,
     "height": 2.8,
     "idle": [
      "idle_01",
