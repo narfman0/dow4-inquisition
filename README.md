@@ -3,7 +3,7 @@
 A faction pack for [DoW4 Factions](https://github.com/narfman0/dow4-factions): **Inquisition** as its own entry in the
 skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
-**Status:** experimental. It loads, shows its own models, and its AI plays whole matches; nobody has played it by hand yet. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
+**Status:** experimental. It loads, shows its own models, and its AI plays whole matches. Its models have normal, metal, glow and occlusion maps since 0.2.0. See [State on 2026-12-25](#state-on-2026-12-25).
 
 <!-- base -->
 ![Inquisition: units and buildings in the game](docs/base.jpg)
@@ -145,7 +145,6 @@ The Grand Master, the Inquisitor Lord, the Justicars, the Grey Knights, the Drea
 
 Open:
 
-- Nobody has played this faction by hand yet: everything here is from AI matches and showcase runs.
 - The Supreme Grand Master's storm shield is very dark: painted that way, not a fault of the conversion.
 - The AI upgrades its production buildings only in some matches, which thins its unit variety.
 - Not judged yet: animations in motion, voices by ear, unit pictures in the HUD, stratagem and ability names on screen.
