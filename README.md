@@ -44,7 +44,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Brother-Captain | `unit_spm_chaplainuniq*` |
 
 **New in 0.7.0:** the Incinerator Squad is on sale, in the Grey Knight Barracks beside the Grey Knight Squad: 350 requisition, no power, 15 seconds. It burns whole squads from close by and has nothing to buy; commanders can join it. Up to 0.6.0 no building made
-it. Computer players do not buy it yet. It needs the shared plugin 0.7.0.
+it. Computer players buy it too. It needs the shared plugin 0.7.0.
 
 ## Transports
 
