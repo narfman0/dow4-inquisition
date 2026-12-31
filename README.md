@@ -34,9 +34,9 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Land Speeder Tempests | `unit_spm_outrider*` |
 | Grey Knight Dreadnought | `unit_spm_dreadnoughtrdm*` |
 | Dreadknight | `unit_spm_invictor*` |
-| Razorback | `unit_spm_gladiator_reaper*` |
+| Razorback (carries one squad) | `unit_spm_gladiator_reaper*` |
 | Predator | `unit_spm_gladiator_valiant*` |
-| Land Raider | `unit_spm_repulsorexec*` |
+| Land Raider (carries two squads) | `unit_spm_repulsorexec*` |
 | Supreme Grand Master | `unit_spm_primarch*` |
 | Grand Master | `unit_spm_termcptuniq*` |
 | Inquisitor Lord | `unit_spm_phoboscptuniq*` |
@@ -45,6 +45,13 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 
 **Not in 0.6.0:** the Incinerator Squad is on sale, in the Grey Knight Barracks beside the Grey Knight Squad: 350 requisition, no power, 15 seconds. It burns whole squads from close by and has nothing to buy; commanders can join it. Up to 0.6.0 no building made
 it. Computer players do not buy it yet. It needs a shared plugin newer than 0.6.0.
+
+## Transports
+
+Not in 0.6.0. The Razorback carries one squad and the Land Raider two squads, commanders on foot included. Select infantry and right-click on the transport to board; its button
+"Unload" lets everybody out. A squad inside keeps its card in the unit bar, grey, and nobody shoots from inside. When the transport is destroyed,
+its passengers are thrown out with 40 % less health. A Razorback that is made a Predator loses its room: whoever is inside gets out. Vehicles, walkers, Land Speeder Tempests stay outside. The computer player
+does not load its transports.
 
 ## Abilities
 
