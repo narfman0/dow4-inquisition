@@ -30,6 +30,7 @@
     },
     "storm_sergeant": {
       "source": "storm_sergeant",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -208,6 +209,7 @@
     },
     "purifier": {
       "source": "purifier",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -648,6 +650,7 @@
     },
     "inquisitor": {
       "source": "inquisitor",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",
@@ -696,6 +699,7 @@
     },
     "chaplain": {
       "source": "chaplain",
+      "leftHanded": false,
       "idle": [
         "idle_1_sword",
         "idle_2_sword",
@@ -864,6 +868,7 @@
     },
     "justicar_hammer": {
       "source": "justicar_hammer",
+      "leftHanded": false,
       "idle": [
         "idle_1_sword",
         "idle_2_sword",
@@ -890,6 +895,7 @@
     },
     "interceptor_hammer": {
       "source": "interceptor_hammer",
+      "leftHanded": false,
       "idle": [
         "idle_1_sword",
         "idle_2_sword",
@@ -997,6 +1003,7 @@
     },
     "inquisitor_plasma": {
       "source": "inquisitor_plasma",
+      "leftHanded": true,
       "idle": [
         "idle_1",
         "idle_2",

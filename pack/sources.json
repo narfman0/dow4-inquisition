@@ -42,6 +42,7 @@
    ],
    "args": "--show storm_trooper_sergeant_torso,storm_trooper_bolter_pistol,storm_trooper_power_sword,bionic_eye,sceau_boltpistol --clips idle_1,idle_2,idle_5,run_1,run_2,melee_1,melee_2,melee_3,fire_1,die_1,die_2,die_3",
    "mapping": {
+    "leftHanded": true,
     "height": 3.0,
     "idle": [
      "idle_1",
@@ -265,6 +266,7 @@
    ],
    "args": "--show company_champion,champion_shield,icon,object02,power_sword --clips idle_1,idle_2,idle_3,move_run_1,melee_attack_1,melee_attack_2,melee_attack_3,idle_firing,die_1,die_2",
    "mapping": {
+    "leftHanded": true,
     "height": 3.15,
     "idle": [
      "idle_1",
@@ -714,6 +716,7 @@
    ],
    "args": "--show inquisitor_neck,inquisitor_hood,inquisitor_scriptures,inquisitor_cloak,inquisitor_loincloth,inquisitor_leg_l,inquisitor_leg_r,inquisitor_torso01,inquisitor_arm_l,inquisitor_arm_r,inquisitor_head,inquisitor_shoulder_r,inquisitor_shoulder_l,inquisitor_cloak_fur,inquisitor_cloak_inside,inquisitor_hood_inside,inquisitor_boltpistol,inquisitor_sword,sceau4,sceau1,inquisitor_trinkets --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,idle_fire,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 2.8,
     "idle": [
      "idle_1",
@@ -774,6 +777,7 @@
    ],
    "args": "--show grey_knight_justicar_artificer,loin_cloth,right_calf_mastercrafted,left_calf_mastercrafted,right_shoulder_pad_justicar,left_shoulder_pad_justicar,helmet_mastercrafted,weapon_daemon_hammer,weapon_wrist_bolter_mastercrafted,refractor,purity_seal_5,purity_seal_2,purity_seal_1 --clips idle_1_sword,idle_2_sword,idle_4_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
    "mapping": {
+    "leftHanded": false,
     "height": 3.55,
     "idle": [
      "idle_1_sword",
@@ -1133,6 +1137,7 @@
    "donor": [],
    "args": "--show grey_knight_justicar,loin_cloth,helmet_justicar,left_shoulder_pad_justicar,right_shoulder_pad_justicar,right_calf,left_calf,weapon_daemon_hammer,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
    "mapping": {
+    "leftHanded": false,
     "height": 2.86,
     "idle": [
      "idle_1_sword",
@@ -1168,6 +1173,7 @@
    "donor": [],
    "args": "--show sm_grey_knight,helmet,left_shoulder_pad,right_shoulder_pad,right_calf_plain,left_calf_script,teleport_pack,weapon_daemon_hammer,weapon_wrist_bolter,purity_seal_5,purity_seal_3 --clips idle_1_sword,idle_2_sword,idle_3_sword,daemonhammer_run_1,daemonhammer_melee_1,daemonhammer_melee_2,daemonhammer_melee_3,idle_firing_sword,die_1,die_2",
    "mapping": {
+    "leftHanded": false,
     "height": 2.9,
     "idle": [
      "idle_1_sword",
@@ -1285,6 +1291,7 @@
    "donor": [],
    "args": "--show inquisitor_neck,inquisitor_hood,inquisitor_scriptures,inquisitor_cloak,inquisitor_loincloth,inquisitor_leg_l,inquisitor_leg_r,inquisitor_torso01,inquisitor_arm_l,inquisitor_arm_r,inquisitor_head,inquisitor_shoulder_r,inquisitor_shoulder_l,inquisitor_cloak_fur,inquisitor_cloak_inside,inquisitor_hood_inside,inquisitor_plasmapistol,inquisitor_sword,sceau4,sceau1,inquisitor_trinkets --clips idle_1,idle_2,idle_3,run_1,melee_1,melee_2,melee_3,idle_fire,die_1",
    "mapping": {
+    "leftHanded": true,
     "height": 2.8,
     "idle": [
      "idle_1",
