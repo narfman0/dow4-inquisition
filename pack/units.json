@@ -58,7 +58,7 @@
     "unit_spm_eliminator": {"hp": 0.65, "cost": 0.8},
     "unit_spm_eradic": {"hp": 1.1, "cost": 1.1},
     "unit_spm_terminator": {"hp": 1.1, "damage": 1.1, "cost": 1.1},
-    "unit_spm_outrider": {"speed": 1.1, "damage": 1.6, "cost": 1.1, "style": "ranged", "boards": false},
+    "unit_spm_outrider": {"speed": 1.1, "damage": 1.6, "cost": 1.1, "style": "ranged", "boards": false, "icon": "LightRanged"},
     "unit_spm_dreadnoughtrdm": {"hp": 1.1, "cost": 1.15},
     "unit_spm_invictor": {"hp": 1.5, "damage": 1.25, "cost": 1.45},
     "unit_spm_gladiator_reaper": {"hp": 0.8, "cost": 0.85, "transport": {"squads": 1}},
