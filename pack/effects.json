@@ -1,14 +1,14 @@
 {
   // What the pack's units show in place of the Space Marines' own effects: pictures and sound, never the rules. Keys: dow4-factions docs/effects-plan.md
   "shots": [
-    { "note": "incinerators: white flames", "gun": "weapon_flamethrower_*", "colour": "#ffffff" }
+    { "note": "incinerators: white flames", "gun": "weapon_flamethrower_*", "colour": "#ffffff", "light": 0 }
   ],
   "flying": [
-    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#b0c8ff" }
+    { "note": "psychic bolts and lightning: red in the game", "what": ["prjctl_spm_chflibruniq_*"], "colour": "#b0c8ff", "form": "light=0" }
   ],
   "blasts": [
-    { "note": "the big gun of the heavy tank: its burst half as large", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "form": "size=0.5 speed=0.5 light=0.5" },
-    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#b0c8ff" }
+    { "note": "the big gun of the heavy tank: its burst half as large", "what": ["*aoe_prjctl_spm_repulsorexec_heavylaserdestroyer"], "form": "size=0.5 speed=0.5 light=0" },
+    { "what": ["*aoe_prjctl_spm_chflibruniq_*"], "colour": "#b0c8ff", "form": "light=0" }
   ],
   "bursts": [
     { "note": "the Terminator Captain's burst, half as large", "effect": "e6abc3bb349836e4c8fd63bd4c79e438", "size": 0.5 },
