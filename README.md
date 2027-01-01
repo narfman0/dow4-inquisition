@@ -44,7 +44,7 @@ skirmish lobby, playing on the Space Marines rules. Single-player skirmish only.
 | Brother-Captain | `unit_spm_chaplainuniq*` |
 
 **New in 0.7.0:** the Incinerator Squad is on sale, in the Grey Knight Barracks beside the Grey Knight Squad: 350 requisition, no power, 15 seconds. It burns whole squads from close by and has nothing to buy; commanders can join it. Up to 0.6.0 no building made
-it. Computer players buy it too. It needs the shared plugin 0.7.0.
+it. Computer players buy it too.
 
 ## Transports
 
@@ -55,9 +55,9 @@ does not load its transports.
 
 ## Abilities
 
-*New in 0.6.0; it needs the shared plugin 0.6.0, so update both together. Tested in matches on 2026-12-30.* Two armies in one: the Inquisitor's people work
+*New in 0.6.0. Tested in matches on 2026-12-30.* Two armies in one: the Inquisitor's people work
 unseen, the Grey Knights teleport in and burn what is unclean. The new abilities are built from abilities of the stock game (all factions) with own
-numbers, names and texts; their effects and sounds are stock. **New** ones are in bold.
+numbers, names and texts; their sounds and most of their effects are stock. Since 0.8.0 a unit glows while one of them runs, the faction's shots and hits have colours of their own, and damaged vehicles and buildings smoke and burn (`OwnEffects = false` in the plugin's config turns this off). **New** ones are in bold.
 
 | Who | Ability |
 |---|---|
