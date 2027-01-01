@@ -531,7 +531,7 @@
    ],
    "args": "--show predator_r_wheels,predator_l_wheels,wargear_smoke_launchers,hatch,turret_pivot,turret_mount,rhino_door,predator_chassis,predator_track_l,predator_track_r,weapon_main_assault_cannon,assault_cannon_chamber_1,assault_cannon_chamber_2,hull_weapon_pintle,storm_bolter --clips idle_1,turret_idle_1,weapon_main_fire_assault_cannon,death_1,death_2",
    "mapping": {
-    "height": 5.1,
+    "height": 5.4,
     "idle": [
      "idle_1",
      "turret_idle_1"
@@ -569,7 +569,7 @@
    ],
    "args": "--show predator_r_wheels,predator_l_wheels,predator_track_l,predator_track_r,predator_rsidegunmount,predator_lsidegunmount,hatch,hatch_closed,predator_turretbase,predator_chassis,lascannon_power,predator_twin_linked,predator_lascannon_l,predator_lascannon_r --clips idle_1,turret_idle_1,fire_main_lascannon,die_1,death_2",
    "mapping": {
-    "height": 4.95,
+    "height": 5.4,
     "idle": [
      "idle_1",
      "turret_idle_1"
@@ -614,7 +614,7 @@
    ],
    "args": "--show land_raider_periscope_r,land_raider_periscope_l,predator_track_l,predator_track_r,wargear_smoke_launchers,hatch,hatch_closed,land_raider_heavybolters,land_raider_lascannons_r,land_raider_lascannons_l,predator_chassis --clips idle_main_1,fire_main,death_1,death_2",
    "mapping": {
-    "height": 5.05,
+    "height": 6.3,
     "idle": [
      "idle_main_1"
     ],
