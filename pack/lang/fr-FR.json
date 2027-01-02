@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into fr-FR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "Inquisition",
+  "Grand Master": "Grand Maître",
+  "Terminator-armoured lord of the Grey Knights.": "Seigneur des Chevaliers Gris en armure Terminator.",
+  "Inquisitor Lord": "Seigneur Inquisiteur",
+  "Daemonhunter with a retinue.": "Chasseur de démons accompagné de son escorte.",
+  "Grey Knight Librarian": "Archiviste des Chevaliers Gris",
+  "Battle psyker.": "Psyker de bataille.",
+  "Brother-Captain": "Frère-Capitaine",
+  "Leads the strike force from the front.": "Mène la force de frappe en première ligne.",
+  "Supreme Grand Master": "Grand Maître Suprême",
+  "First among the Grey Knights, called from Titan at need.": "Premier des Chevaliers Gris, appelé de Titan en cas de besoin.",
+  "Sanction": "Sanction",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "Accordée pour les purges : héros, véhicules et monstres détruits, et travaux du Librarium.",
+  "Purging Heat": "Chaleur purificatrice",
+  "Deals more damage and pierces armour better for a duration.": "Augmente temporairement les dégâts infligés et la pénétration d'armure.",
+  "Flamer Infantry": "Infanterie lance-flammes",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>",
+  "Psyk-out Grenades": "Grenades anti-psy",
+  "Marked as Heretic": "Marqué comme hérétique",
+  "Redeployment Time": "Temps de redéploiement",
+  "Commander": "Commandant",
+  "Hot-shot Volley": "Volée radiante",
+  "Psybolt Volley": "Volée psybolt",
+  "Perfect Stroke": "Coup parfait",
+  "Purifying Fire": "Feu purificateur",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Les ennemis proches perdent continuellement des PV et de l'armure. Les effets de plusieurs unités ne se cumulent pas.",
+  "Steady Aim": "Visée assurée",
+  "Braced Fire": "Tir stabilisé",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Augmente temporairement la cadence de tir et la pénétration d'armure, mais réduit fortement la vitesse de déplacement.",
+  "Teleport Strike": "Frappe par téléportation",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "L'unité disparaît et réapparaît à l'emplacement ciblé à portée. Un commandant attaché reste sur place.",
+  "Psychic Shockwave": "Onde de choc psychique",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Libère une vague de force psychique, inflige des dégâts de zone autour du marcheur et neutralise temporairement les véhicules ennemis.",
+  "Smoke Launchers": "Lance-fumigènes",
+  "Takes less damage for a duration.": "Réduit temporairement les dégâts subis.",
+  "Aegis of Titan": "Égide de Titan",
+  "Inquisition units nearby deal more damage and take less damage.": "Les unités de l'Inquisition proches infligent davantage de dégâts et en subissent moins.",
+  "Personal Teleporter": "Téléporteur personnel",
+  "Crushing Stride": "Foulée écrasante",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Charge vers l'emplacement ciblé, inflige des dégâts aux ennemis touchés et les renverse.",
+  "Increases damage dealt by units in range for a duration.": "Augmente temporairement les dégâts infligés par les unités à portée.",
+  "Increases damage dealt by the Commander.": "Augmente les dégâts infligés par le commandant.",
+  "Reports to the Ordo": "Rapports à l'Ordo",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Transforme l'unité en Escouade d'Intercepteurs</indent>\n• <indent=3%>Augmente les PV maximums</indent>\n\nConfère la capacité :\n• <indent=3%><b>Téléporteur personnel</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Peut se transformer en Intercepteurs</indent>",
+  "Teleport Infantry": "Infanterie à téléportation",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut se téléporter</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Brûle les ennemis proches</indent>",
+  "Fast Skimmers": "Antigravs rapides",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable au corps-à-corps</indent>\n• <indent=3%>Renforce les unités proches</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "Frag Launchers": "Lanceurs frag",
+  "Swift Terminator Muster": "Mobilisation rapide de Terminators",
+  "Plasma Overcharge": "Surcharge de plasma",
+  "Master Strategist": "Maître stratège",
+  "Searing Shot": "Tir incandescent",
+  "Inquisitor's Retinue": "Escorte de l'Inquisiteur",
+  "Skyfire Missile Pod": "Nacelle de missiles antiaériens",
+  "Grand Master's Guard": "Garde du Grand Maître",
+  "Retinue: Covert": "Escorte : Furtive",
+  "Guard: Warded": "Garde : Protégée",
+  "Psyk-out Charge": "Charge anti-psy",
+  "Executioner Shot": "Tir du Bourreau",
+  "Psybolt Storm Bolter": "Bolter Storm psybolt",
+  "Cult Leader: Blade and Plasma Pistol": "Chef du Culte : Lame/Pistolet à plasma",
+  "Justicar: Falchion and Plasma Pistol": "Justicar : Fauchon/Pistolet à plasma",
+  "Leader: Hot-shot Carbine": "Chef : Carabine radiante",
+  "Improved Executioner Shot": "Tir du Bourreau amélioré",
+  "Plasma Pistol: Overcharge": "Pistolet à plasma : Surcharge",
+  "Justicar: Force Sword": "Justicar : Épée de force",
+  "Refuse to Fall": "Refus de tomber",
+  "Librarian's Force Sword": "Épée de force de l'Archiviste",
+  "Sanctuary: Hammerhand": "Sanctuaire : Poing-marteau",
+  "Brother-Captain's Squad": "Escouade du Frère-Capitaine",
+  "Aura of Sanctity": "Aura de sainteté",
+  "Marksman Storm Bolters": "Bolters Storm de tireur d'élite",
+  "Master-crafted Bolt Pistol": "Pistolet bolter de maître",
+  "Emergency Teleport Reserve": "Réserve de téléportation d'urgence",
+  "Sanctuary": "Sanctuaire",
+  "Field Medicae": "Medicae de campagne",
+  "Justicar: Daemon Hammer": "Justicar : Marteau anti-démon",
+  "Nemesis Daemon Hammer": "Marteau anti-démon Némésis",
+  "Purging Flame: Warp Lightning": "Flamme purificatrice : Éclairs du Warp",
+  "Inquisitorial Plasma Pistol": "Pistolet à plasma inquisitorial",
+  "Inquisitorial Bolt Pistol": "Pistolet bolter inquisitorial",
+  "Unyielding Resolve": "Résolution inflexible",
+  "Rites of Battle": "Rites de bataille",
+  "Aegis": "Égide",
+  "Cult Leader: Digital Laser": "Chef du Culte : Laser digital",
+  "Justicar: Daemon Hammer and Psybolts": "Justicar : Marteau anti-démon/Psybolts",
+  "Justicar: Force Sword and Plasma Pistol": "Justicar : Épée de force/Pistolet à plasma",
+  "Brotherhood Banner": "Bannière de la Confrérie",
+  "Nemesis Force Sword": "Épée de force Némésis",
+  "Blessed Promethium": "Prométhium béni",
+  "Terror of the Unclean": "Terreur des impurs",
+  "Cult Leader: Digital Flamer": "Chef du Culte : Lance-flammes digital",
+  "Justicar: Force Sword and Incinerator": "Justicar : Épée de force/Incinérateur",
+  "Swift Charge": "Charge rapide",
+  "Purging Flame": "Flamme purificatrice",
+  "Assault Cannon": "Canon d'assaut",
+  "Heavy Plasma Cannon": "Canon à plasma lourd",
+  "Rapid-fire Storm Bolters": "Bolters Storm à tir rapide",
+  "Twin Lascannons": "Canons laser jumelés",
+  "Rites of Warding": "Rites de protection",
+  "Rites of Wrath": "Rites de courroux",
+  "Nemesis Greatsword": "Espadon Némésis",
+  "Sanctified Fury": "Fureur sanctifiée",
+  "Hammerhand": "Poing-marteau",
+  "Cult Leader: Hammer and Bolt Pistol": "Chef du Culte : Marteau/Pistolet bolter",
+  "Cult Leader: Power Blade and Bolt Pistol": "Chef du Culte : Lame énergétique/Pistolet bolter",
+  "Justicar: Daemon Hammer and Storm Bolter": "Justicar : Marteau anti-démon/Bolter Storm",
+  "Justicar: Force Sword and Storm Bolter": "Justicar : Épée de force/Bolter Storm",
+  "Psycannon": "Psycanon",
+  "Missile Launcher": "Lance-missiles",
+  "Warded Plate": "Armure de protection",
+  "Wrath of the Wounded": "Courroux des blessés",
+  "Incinerators": "Incinérateurs",
+  "Gatling Psilencer": "Psilencer gatling",
+  "Listening Post Reinforcement": "Renforcement du poste d'écoute",
+  "Heavy Flamer Mount": "Affût de lance-flammes lourd",
+  "Fortified Emplacements I": "Emplacements fortifiés I",
+  "Fortified Emplacements II": "Emplacements fortifiés II",
+  "Hardened Listening Posts I": "Postes d'écoute endurcis I",
+  "Hardened Listening Posts II": "Postes d'écoute endurcis II",
+  "Hardened Listening Posts III": "Postes d'écoute endurcis III",
+  "Veteran Crews": "Équipages vétérans",
+  "Holocaust": "Holocauste",
+  "Acolyte Marksmen Reinforcements": "Renforts d'Acolytes Tireurs d'Élite",
+  "Terminators from Titan": "Terminators de Titan",
+  "Call the Interceptors": "Appel des Intercepteurs",
+  "Purging Flame: Stunning Blast": "Flamme purificatrice : Décharge étourdissante",
+  "Heavy Psycannon": "Psycanon lourd",
+  "Listening Post Upgrade I": "Amélioration du poste d'écoute I",
+  "Listening Post Upgrade II": "Amélioration du poste d'écoute II",
+  "Reinforced Bastions": "Bastions renforcés",
+  "Blessed Armour I": "Armure bénie I",
+  "Blessed Armour II": "Armure bénie II",
+  "Blessed Armour III": "Armure bénie III",
+  "Strafing Runs": "Passes de mitraillage",
+  "Word of the Emperor": "Parole de l'Empereur",
+  "Covert Operatives": "Agents infiltrés",
+  "Consecrated Armaments": "Armements consacrés",
+  "Consecrated Armaments II": "Armements consacrés II",
+  "Consecrated Armaments III": "Armements consacrés III",
+  "Trials of the Champions": "Épreuves des champions",
+  "Strike Force Armour": "Armure de force de frappe",
+  "Rapid Muster": "Mobilisation rapide",
+  "Brotherhood Unbroken": "Confrérie indomptable",
+  "Orbital Bombardment": "Bombardement orbital",
+  "Auspex Scan": "Balayage d'auspex",
+  "Land Speeder Tempests Reinforcements": "Renforts de Land Speeders Tempest",
+  "Grey Knight Barracks Upgrade": "Amélioration de la Caserne des Chevaliers Gris",
+  "Machine Shrine Upgrade": "Amélioration du Sanctuaire des machines",
+  "Hall of Champions Upgrade": "Amélioration de la Salle des Champions",
+  "Incinerator": "Incinérateur",
+  "Expanded Teleportarium": "Teleportarium agrandi",
+  "Stormraven Strike": "Frappe de Stormraven",
+  "Psychic Scrying": "Divination psychique",
+  "Righteous Charge": "Charge vertueuse",
+  "Hot-shot Long-las": "Long laser radiant",
+  "Teleport Reserve": "Réserve de téléportation",
+  "Predator": "Predator",
+  "Psychic Ward": "Protection psychique",
+  "Medicae Kit": "Trousse de medicae",
+  "Heavy Incinerator": "Incinérateur lourd",
+  "Reinforced Drop Pods": "Modules de largage renforcés",
+  "Improved Concealment": "Dissimulation améliorée",
+  "Rites of Veterancy": "Rites de vétérance",
+  "Walker Fortitude": "Robustesse des marcheurs",
+  "Razorback": "Razorback",
+  "Quicksilver": "Vif-argent",
+  "Armed Drop Pods": "Modules de largage armés",
+  "Blessed Hull Plating I": "Blindage de coque béni I",
+  "Blessed Hull Plating II": "Blindage de coque béni II",
+  "Rites of Purity": "Rites de pureté",
+  "Fire on the Advance": "Tir en mouvement",
+  "Warding Fields": "Champs de protection",
+  "Reinforced Wargear": "Équipement de guerre renforcé",
+  "Reinforced Wargear II": "Équipement de guerre renforcé II",
+  "Blessed Sarcophagus I": "Sarcophage béni I",
+  "Blessed Sarcophagus II": "Sarcophage béni II",
+  "Grey Knight Dreadnought": "Dreadnought des Chevaliers Gris",
+  "Generator Output I": "Production du générateur I",
+  "Generator Output II": "Production du générateur II",
+  "Generator Output III": "Production du générateur III",
+  "Expanded Reserves": "Réserves accrues",
+  "Death Cult Assassins": "Assassins du Culte de la Mort",
+  "Interceptor Squad": "Escouade d'Intercepteurs",
+  "Librarium": "Librarium",
+  "Plasma Generator": "Générateur à plasma",
+  "Prognostication": "Pronostication",
+  "Swift Capture": "Capture rapide",
+  "Swift Capture II": "Capture rapide II",
+  "Plasma Conduits I": "Conduits à plasma I",
+  "Plasma Conduits II": "Conduits à plasma II",
+  "Plasma Conduits III": "Conduits à plasma III",
+  "Rapid Reserves": "Réserves rapides",
+  "Land Raider": "Land Raider",
+  "Listening Post": "Poste d'écoute",
+  "Grey Knight Squad": "Escouade de Chevaliers Gris",
+  "Teleportarium": "Teleportarium",
+  "Purifier Squad": "Escouade de Purificateurs",
+  "Acolyte Marksmen": "Acolytes Tireurs d'Élite",
+  "Grey Knight Terminators": "Terminators des Chevaliers Gris",
+  "Grey Knight Barracks": "Caserne des Chevaliers Gris",
+  "Machine Shrine": "Sanctuaire des machines",
+  "Hall of Champions": "Salle des Champions",
+  "Heavy Bolter Turret": "Tourelle à bolter lourd",
+  "Inquisitorial Bunker": "Bunker inquisitorial",
+  "Titan's Charge": "Charge de Titan",
+  "Inquisitorial Storm Troopers": "Troupes de Choc Inquisitoriales",
+  "Incinerator Squad": "Escouade à incinérateurs",
+  "Land Speeder Tempests": "Land Speeders Tempest",
+  "Dreadknight": "Cuirassier Némésis",
+  "Power Node": "Nodule d'énergie",
+  "Justicars": "Justicars",
+  "Purgation Squad": "Escouade de Purgation",
+  "Inquisitorial Stronghold": "Forteresse inquisitoriale",
+  "Lodge Destructio": "Loge Destructio",
+  "Lodge Investigatio": "Loge Investigatio",
+  "Lodge Invocatio": "Loge Invocatio",
+  "Lodge Magister": "Loge Magister",
+  "Lodge Pactis": "Loge Pactis",
+  "Lodge Purificatio": "Loge Purificatio",
+  "Lodge Sanctitia": "Loge Sanctitia",
+  "Lodge Sapiens": "Loge Sapiens",
+  "Storm Trooper": "Soldat de Choc",
+  "Storm Sergeant": "Sergent de Choc",
+  "Grey Knight": "Chevalier Gris",
+  "Justicar": "Justicar",
+  "Interceptor": "Intercepteur",
+  "Purgation": "Purgation",
+  "Death Cultist": "Assassin du Culte de la Mort",
+  "Purifier": "Purificateur",
+  "Marksman": "Tireur d'Élite",
+  "Terminator": "Terminator",
+  "Terminator Psycannon": "Terminator à psycanon",
+  "Terminator Incinerator": "Terminator à incinérateur",
+  "Terminator Justicar": "Justicar Terminator",
+  "Dreadnought": "Dreadnought",
+  "Land Speeder": "Land Speeder",
+  "Grandmaster": "Grand Maître",
+  "Inquisitor": "Inquisiteur",
+  "Librarian": "Archiviste",
+  "Chaplain": "Chapelain",
+  "Headquarters": "Quartier général",
+  "Barracks": "Caserne",
+  "Hall": "Salle",
+  "Teleporter": "Téléporteur",
+  "Generator": "Générateur",
+  "Powernode": "Nodule d'énergie",
+  "Turret": "Tourelle",
+  "Bunker": "Bunker",
+  "Grey Knight Psycannon": "Chevalier Gris à psycanon",
+  "Justicar Hammer": "Justicar à marteau",
+  "Interceptor Hammer": "Intercepteur à marteau",
+  "Dreadnought Plasma": "Dreadnought à plasma",
+  "Dreadknight Incinerator": "Cuirassier Némésis à incinérateur",
+  "Inquisitor Plasma": "Inquisiteur à plasma",
+  "Grandmaster Greatsword": "Grand Maître à espadon",
+  "Turret Missile": "Tourelle à missiles"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "Forteresse inquisitoriale"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un bolter lourd jumelé</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>Fournit de la réquisition</indent>\n• <indent=3%>Empêche la capture par l'ennemi</indent>\n• <indent=3%>Possède un canon laser jumelé</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "Caserne des Chevaliers Gris"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "Caserne des Chevaliers Gris"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "Sanctuaire des machines"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "Sanctuaire des machines"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "Salle des Champions"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "Salle des Champions"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Teleportarium"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "Librarium"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "Bunker inquisitorial"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "Bunker inquisitorial"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Tourelle à bolter lourd"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Tourelle à bolter lourd"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "Requiert l'amélioration de structure : Salle des Champions"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "Construire une Caserne des Chevaliers Gris"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "Construire un Sanctuaire des machines"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "Construire une Salle des Champions"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "Permet de former l'élite des Chevaliers Gris"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Construire un Teleportarium"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "Construire un Librarium"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "Recherche disponible : Caserne des Chevaliers Gris"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "Recherche disponible : Caserne des Chevaliers Gris"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "Recherche disponible : Sanctuaire des machines"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "Recherche disponible : Sanctuaire des machines"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "Recherche disponible : Salle des Champions"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "Recherche disponible : Salle des Champions"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "Recherche disponible : Librarium"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "Amélioration disponible : Caserne des Chevaliers Gris"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "Amélioration disponible : Sanctuaire des machines"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "Amélioration disponible : Salle des Champions"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "Augmente les dégâts infligés par les unités des Salles des Champions."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "Augmente les dégâts infligés au corps-à-corps par les Land Speeders Tempest."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "Réduit nettement le temps de production et le temps de production en réserve des Terminators des Chevaliers Gris."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "Augmente le gain d'XP des unités des Salles des Champions."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "Réduit le temps de production des unités de la Caserne des Chevaliers Gris."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Augmente la capacité maximum des Teleportariums."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "Réduit le temps de déploiement des unités de la réserve et du Teleportarium.\n\nSupprime le temps de déploiement supplémentaire des structures hors de portée d'une Forteresse inquisitoriale."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "Augmente l'armure des unités suivantes :\n• <indent=3%>Troupes de Choc Inquisitoriales</indent>\n• <indent=3%>Escouade de Chevaliers Gris</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "Améliore la Garde invulnérable pour les unités suivantes :\n• <indent=3%>Dreadnought des Chevaliers Gris</indent>\n• <indent=3%>Razorback et Predator</indent>\n• <indent=3%>Land Raider</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "Augmente les PV maximums des unités suivantes :\n• <indent=3%>Troupes de Choc Inquisitoriales</indent>\n• <indent=3%>Acolytes Tireurs d'Élite</indent>\n• <indent=3%>Cuirassier Némésis</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Augmente les PV maximums des postes d'écoute et des véhicules."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "Toutes les unités produites par la Caserne des Chevaliers Gris et les Salles des Champions débutent au rang de vétéran 1.\n\nNe s'applique pas à :\n• <indent=3%>Dreadnought des Chevaliers Gris</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "Toutes les unités produites par les Sanctuaires des machines débutent au rang de vétéran 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "Augmente les PV maximums des unités suivantes :\n• <indent=3%>Cuirassier Némésis</indent>\n• <indent=3%>Dreadnought des Chevaliers Gris</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "Téléporteur personnel"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Tir incandescent"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Tir incandescent"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "Flamme purificatrice"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Lanceurs frag"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Surcharge de plasma"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "Augmente le gain de Sanction."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "Dispositif de communications inquisitorial"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Tir incandescent"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Lanceurs frag"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "Augmente les dégâts infligés et réduit les dégâts subis par toutes les unités des Chevaliers Gris."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "Augmente le gain de Sanction et tous les dégâts infligés par toutes les unités."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Pistolet à plasma : Surcharge"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Pistolet à plasma : Surcharge"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Tir du Bourreau"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Lanceurs frag"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Surcharge de plasma"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "Un Stormraven bombarde l'emplacement ciblé et inflige des dégâts à toute unité à portée."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "Déploie des Terminators des Chevaliers Gris à l'emplacement ciblé."
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "Les unités gagnent de l'XP au combat. Les rangs de vétéran s'obtiennent à certains seuils d'XP.\n\nChaque rang de vétéran augmente les PV maximums de l'unité.\n\nChaque rang de vétéran augmente aussi les dégâts infligés par les unités des Chevaliers Gris."
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "Rang de vétéran des Chevaliers Gris"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "Assassins du Culte de la Mort"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "Assassins du Culte de la Mort"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "Escouade de Purificateurs"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "Frère-Capitaine"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "Archiviste des Chevaliers Gris"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "Dreadnought des Chevaliers Gris"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "Dreadnought des Chevaliers Gris"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "Acolytes Tireurs d'Élite"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "Acolytes Tireurs d'Élite"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "Escouade de Purgation"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "Razorback"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "Predator"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "Troupes de Choc Inquisitoriales"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "Escouade de Chevaliers Gris"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "Escouade de Chevaliers Gris"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "Cuirassier Némésis"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "Cuirassier Némésis"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "Land Speeders Tempest"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "Seigneur Inquisiteur"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "Land Raider"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "Land Raider"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "Grand Maître"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "Grand Maître"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "Grand Maître"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "Terminators des Chevaliers Gris"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>Améliore l'équipement de l'unité</indent>\n• <indent=3%>Augmente les PV maximums</indent>\n\nConfère la capacité :\n• <indent=3%><b>Téléporteur personnel</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "Flamme purificatrice"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "Améliore la capacité <b>Flamme purificatrice</b> en <b>Flamme purificatrice : Éclairs du Warp</b>. Augmente la zone d'effet."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Lanceurs frag"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lanceurs frag</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "Augmente le gain de Sanction."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "Dispositif de communications inquisitorial"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Lanceurs frag"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Poste d'écoute I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Poste d'écoute II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Poste d'écoute III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "Augmente le gain de Sanction et tous les dégâts infligés par toutes les unités."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir du Bourreau</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pistolet à plasma : Surcharge</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Générateur à plasma"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "Déverrouille les Acolytes Tireurs d'Élite, les Cuirassiers Némésis et des recherches supplémentaires."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "Déverrouille les Razorbacks, les Land Raiders et des recherches supplémentaires."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "Déverrouille les Terminators des Chevaliers Gris, les Dreadnoughts des Chevaliers Gris et des recherches supplémentaires."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Lanceurs frag"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Surcharge de plasma"
+  ]
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into ja-JP, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "異端審問庁",
+  "Grand Master": "グランドマスター",
+  "Terminator-armoured lord of the Grey Knights.": "ターミネイターアーマーをまとうグレイナイトの長",
+  "Inquisitor Lord": "上級異端審問官",
+  "Daemonhunter with a retinue.": "従者団を引き連れたディーモンハンター",
+  "Grey Knight Librarian": "グレイナイト司書官",
+  "Battle psyker.": "戦闘サイカー",
+  "Brother-Captain": "ブラザーキャプテン",
+  "Leads the strike force from the front.": "先頭に立って打撃部隊を率いる",
+  "Supreme Grand Master": "至高のグランドマスター",
+  "First among the Grey Knights, called from Titan at need.": "グレイナイトの頂点。危急の時、タイタンより招かれる",
+  "Sanction": "認可",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "粛清に対して与えられる。英雄、ビークル、怪物の撃破と、司書館の働きによって得られる",
+  "Purging Heat": "浄化の熱",
+  "Deals more damage and pierces armour better for a duration.": "一定時間、与ダメージとアーマー貫通が増加する",
+  "Flamer Infantry": "火炎放射歩兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>近距離を得意とする</indent>\n• <indent=3%>分隊をまとめて焼き払う</indent>\n• <indent=3%>歩兵に有効</indent>",
+  "Psyk-out Grenades": "サイクアウト・グレネード",
+  "Marked as Heretic": "異端者の烙印",
+  "Redeployment Time": "再配置時間",
+  "Commander": "司令官",
+  "Hot-shot Volley": "ホットショット一斉射撃",
+  "Psybolt Volley": "サイボルト一斉射撃",
+  "Perfect Stroke": "完璧なる一撃",
+  "Purifying Fire": "浄化の炎",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "周囲の敵のHPとアーマーが減少し続ける。複数のユニットがいても効果は重複しない",
+  "Steady Aim": "精密照準",
+  "Braced Fire": "据え撃ち",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一定時間、連射速度とアーマー貫通が増加する。効果中は移動速度が大幅に下がる",
+  "Teleport Strike": "テレポート・ストライク",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "姿を消し、範囲内の指定位置に現れる。合流中の司令官はその場に残る",
+  "Psychic Shockwave": "サイキック衝撃波",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "サイキックの波動を放ってウォーカーの周囲に範囲ダメージを与え、一定時間敵のビークルを行動不能にする",
+  "Smoke Launchers": "スモークランチャー",
+  "Takes less damage for a duration.": "一定時間、被ダメージが減少する",
+  "Aegis of Titan": "タイタンの守護",
+  "Inquisition units nearby deal more damage and take less damage.": "周囲の異端審問庁ユニットの与ダメージが増加し、被ダメージが減少する",
+  "Personal Teleporter": "個人用テレポーター",
+  "Crushing Stride": "踏み砕く歩み",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "指定位置に突撃し、当たった敵にダメージを与えてノックダウンさせる",
+  "Increases damage dealt by units in range for a duration.": "一定時間、範囲内のユニットの与ダメージが増加する",
+  "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
+  "Reports to the Ordo": "オルドへの報告",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>ユニットがインターセプター・スカッドに変わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>個人用テレポーター</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>遠くからは見えない</indent>\n• <indent=3%>インターセプターに変更可能</indent>",
+  "Teleport Infantry": "テレポート歩兵",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>テレポート可能</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲の敵を焼く</indent>",
+  "Fast Skimmers": "高速スキマー",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲のユニットを強化する</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "Frag Launchers": "フラグランチャー",
+  "Swift Terminator Muster": "ターミネイター迅速召集",
+  "Plasma Overcharge": "プラズマ・オーバーチャージ",
+  "Master Strategist": "戦略の達人",
+  "Searing Shot": "灼熱の一射",
+  "Inquisitor's Retinue": "異端審問官の従者団",
+  "Skyfire Missile Pod": "スカイファイア・ミサイルポッド",
+  "Grand Master's Guard": "グランドマスターの護衛隊",
+  "Retinue: Covert": "従者団：隠密",
+  "Guard: Warded": "護衛：護法",
+  "Psyk-out Charge": "サイクアウト・チャージ",
+  "Executioner Shot": "処刑の一射",
+  "Psybolt Storm Bolter": "サイボルト・ストームボルター",
+  "Cult Leader: Blade and Plasma Pistol": "カルトリーダー：ブレイド/プラズマピストル",
+  "Justicar: Falchion and Plasma Pistol": "ジャスティカー：ファルシオン/プラズマピストル",
+  "Leader: Hot-shot Carbine": "リーダー：ホットショット・カービン",
+  "Improved Executioner Shot": "処刑の一射（強化）",
+  "Plasma Pistol: Overcharge": "プラズマピストル：オーバーチャージ",
+  "Justicar: Force Sword": "ジャスティカー：フォースソード",
+  "Refuse to Fall": "倒れることを拒む者",
+  "Librarian's Force Sword": "司書官のフォースソード",
+  "Sanctuary: Hammerhand": "聖域：ハンマーハンド",
+  "Brother-Captain's Squad": "ブラザーキャプテンの分隊",
+  "Aura of Sanctity": "神聖のオーラ",
+  "Marksman Storm Bolters": "狙撃ストームボルター",
+  "Master-crafted Bolt Pistol": "名匠のボルトピストル",
+  "Emergency Teleport Reserve": "緊急テレポート予備戦力",
+  "Sanctuary": "聖域",
+  "Field Medicae": "野戦医療",
+  "Justicar: Daemon Hammer": "ジャスティカー：ディーモンハンマー",
+  "Nemesis Daemon Hammer": "ネメシス・ディーモンハンマー",
+  "Purging Flame: Warp Lightning": "粛清の炎：歪みの稲妻",
+  "Inquisitorial Plasma Pistol": "異端審問庁のプラズマピストル",
+  "Inquisitorial Bolt Pistol": "異端審問庁のボルトピストル",
+  "Unyielding Resolve": "不屈の決意",
+  "Rites of Battle": "戦の儀式",
+  "Aegis": "イージス",
+  "Cult Leader: Digital Laser": "カルトリーダー：デジタルレーザー",
+  "Justicar: Daemon Hammer and Psybolts": "ジャスティカー：ディーモンハンマー/サイボルト",
+  "Justicar: Force Sword and Plasma Pistol": "ジャスティカー：フォースソード/プラズマピストル",
+  "Brotherhood Banner": "兄弟団の旗",
+  "Nemesis Force Sword": "ネメシス・フォースソード",
+  "Blessed Promethium": "祝福されしプロメチウム",
+  "Terror of the Unclean": "不浄なる者の恐怖",
+  "Cult Leader: Digital Flamer": "カルトリーダー：デジタルフレイマー",
+  "Justicar: Force Sword and Incinerator": "ジャスティカー：フォースソード/インシネレイター",
+  "Swift Charge": "迅速突撃",
+  "Purging Flame": "粛清の炎",
+  "Assault Cannon": "アサルトキャノン",
+  "Heavy Plasma Cannon": "ヘヴィ・プラズマキャノン",
+  "Rapid-fire Storm Bolters": "速射ストームボルター",
+  "Twin Lascannons": "ツイン・ラスキャノン",
+  "Rites of Warding": "護りの儀式",
+  "Rites of Wrath": "憤怒の儀式",
+  "Nemesis Greatsword": "ネメシス・グレートソード",
+  "Sanctified Fury": "聖別されし怒り",
+  "Hammerhand": "ハンマーハンド",
+  "Cult Leader: Hammer and Bolt Pistol": "カルトリーダー：ハンマー/ボルトピストル",
+  "Cult Leader: Power Blade and Bolt Pistol": "カルトリーダー：パワーブレイド/ボルトピストル",
+  "Justicar: Daemon Hammer and Storm Bolter": "ジャスティカー：ディーモンハンマー/ストームボルター",
+  "Justicar: Force Sword and Storm Bolter": "ジャスティカー：フォースソード/ストームボルター",
+  "Psycannon": "サイキャノン",
+  "Missile Launcher": "ミサイルランチャー",
+  "Warded Plate": "護法の装甲",
+  "Wrath of the Wounded": "手負いの憤怒",
+  "Incinerators": "インシネレイター",
+  "Gatling Psilencer": "ガトリング・サイレンサー",
+  "Listening Post Reinforcement": "監視哨の増強",
+  "Heavy Flamer Mount": "ヘヴィフレイマー砲架",
+  "Fortified Emplacements I": "砲座の要塞化 I",
+  "Fortified Emplacements II": "砲座の要塞化 II",
+  "Hardened Listening Posts I": "監視哨の強化 I",
+  "Hardened Listening Posts II": "監視哨の強化 II",
+  "Hardened Listening Posts III": "監視哨の強化 III",
+  "Veteran Crews": "ベテラン乗員",
+  "Holocaust": "ホロコースト",
+  "Acolyte Marksmen Reinforcements": "アコライト・マークスマン増援部隊",
+  "Terminators from Titan": "タイタンより来たるターミネイター",
+  "Call the Interceptors": "インターセプター召喚",
+  "Purging Flame: Stunning Blast": "粛清の炎：衝撃の爆風",
+  "Heavy Psycannon": "ヘヴィ・サイキャノン",
+  "Listening Post Upgrade I": "監視哨のアップグレード I",
+  "Listening Post Upgrade II": "監視哨のアップグレード II",
+  "Reinforced Bastions": "砦の強化",
+  "Blessed Armour I": "祝福されし装甲 I",
+  "Blessed Armour II": "祝福されし装甲 II",
+  "Blessed Armour III": "祝福されし装甲 III",
+  "Strafing Runs": "機銃掃射",
+  "Word of the Emperor": "皇帝の御言葉",
+  "Covert Operatives": "隠密工作員",
+  "Consecrated Armaments": "聖別されし兵装",
+  "Consecrated Armaments II": "聖別されし兵装 II",
+  "Consecrated Armaments III": "聖別されし兵装 III",
+  "Trials of the Champions": "チャンピオンの試練",
+  "Strike Force Armour": "打撃部隊の装甲",
+  "Rapid Muster": "急速召集",
+  "Brotherhood Unbroken": "揺るぎなき兄弟団",
+  "Orbital Bombardment": "軌道爆撃",
+  "Auspex Scan": "アウスペックス・スキャン",
+  "Land Speeder Tempests Reinforcements": "ランドスピーダー・テンペスト増援部隊",
+  "Grey Knight Barracks Upgrade": "グレイナイト兵舎のアップグレード",
+  "Machine Shrine Upgrade": "機械の祭殿のアップグレード",
+  "Hall of Champions Upgrade": "チャンピオンの間のアップグレード",
+  "Incinerator": "インシネレイター",
+  "Expanded Teleportarium": "テレポータリウムの拡張",
+  "Stormraven Strike": "ストームレイヴン空爆",
+  "Psychic Scrying": "サイキック透視",
+  "Righteous Charge": "正義の突撃",
+  "Hot-shot Long-las": "ホットショット・ロングラス",
+  "Teleport Reserve": "テレポート予備戦力",
+  "Predator": "プレデター",
+  "Psychic Ward": "サイキックの護り",
+  "Medicae Kit": "医療キット",
+  "Heavy Incinerator": "ヘヴィ・インシネレイター",
+  "Reinforced Drop Pods": "ドロップポッドの強化",
+  "Improved Concealment": "隠蔽の改良",
+  "Rites of Veterancy": "古参兵の儀式",
+  "Walker Fortitude": "ウォーカーの不屈",
+  "Razorback": "レイザーバック",
+  "Quicksilver": "疾風迅雷",
+  "Armed Drop Pods": "ドロップポッドの武装化",
+  "Blessed Hull Plating I": "祝福されし車体装甲 I",
+  "Blessed Hull Plating II": "祝福されし車体装甲 II",
+  "Rites of Purity": "清浄の儀式",
+  "Fire on the Advance": "前進射撃",
+  "Warding Fields": "防護フィールド",
+  "Reinforced Wargear": "ウォーギアの強化",
+  "Reinforced Wargear II": "ウォーギアの強化 II",
+  "Blessed Sarcophagus I": "祝福されし石棺 I",
+  "Blessed Sarcophagus II": "祝福されし石棺 II",
+  "Grey Knight Dreadnought": "グレイナイト・ドレッドノート",
+  "Generator Output I": "発電機の出力 I",
+  "Generator Output II": "発電機の出力 II",
+  "Generator Output III": "発電機の出力 III",
+  "Expanded Reserves": "予備戦力の拡張",
+  "Death Cult Assassins": "デスカルト・アサシン",
+  "Interceptor Squad": "インターセプター・スカッド",
+  "Librarium": "司書館",
+  "Plasma Generator": "プラズマ発電機",
+  "Prognostication": "予知の託宣",
+  "Swift Capture": "迅速制圧",
+  "Swift Capture II": "迅速制圧 II",
+  "Plasma Conduits I": "プラズマ導管 I",
+  "Plasma Conduits II": "プラズマ導管 II",
+  "Plasma Conduits III": "プラズマ導管 III",
+  "Rapid Reserves": "急速予備戦力",
+  "Land Raider": "ランドレイダー",
+  "Listening Post": "監視哨",
+  "Grey Knight Squad": "グレイナイト・スカッド",
+  "Teleportarium": "テレポータリウム",
+  "Purifier Squad": "ピュリファイア・スカッド",
+  "Acolyte Marksmen": "アコライト・マークスマン",
+  "Grey Knight Terminators": "グレイナイト・ターミネイター",
+  "Grey Knight Barracks": "グレイナイト兵舎",
+  "Machine Shrine": "機械の祭殿",
+  "Hall of Champions": "チャンピオンの間",
+  "Heavy Bolter Turret": "ヘヴィボルター・タレット",
+  "Inquisitorial Bunker": "異端審問庁バンカー",
+  "Titan's Charge": "タイタンの突撃",
+  "Inquisitorial Storm Troopers": "異端審問庁ストームトルーパー",
+  "Incinerator Squad": "インシネレイター・スカッド",
+  "Land Speeder Tempests": "ランドスピーダー・テンペスト",
+  "Dreadknight": "ドレッドナイト",
+  "Power Node": "電力ノード",
+  "Justicars": "ジャスティカー",
+  "Purgation Squad": "パーゲーション・スカッド",
+  "Inquisitorial Stronghold": "異端審問庁の砦",
+  "Lodge Destructio": "ロッジ・デストルクティオ",
+  "Lodge Investigatio": "ロッジ・インヴェスティガティオ",
+  "Lodge Invocatio": "ロッジ・インヴォカティオ",
+  "Lodge Magister": "ロッジ・マギステル",
+  "Lodge Pactis": "ロッジ・パクティス",
+  "Lodge Purificatio": "ロッジ・プリフィカティオ",
+  "Lodge Sanctitia": "ロッジ・サンクティティア",
+  "Lodge Sapiens": "ロッジ・サピエンス",
+  "Storm Trooper": "ストームトルーパー",
+  "Storm Sergeant": "ストームトルーパー軍曹",
+  "Grey Knight": "グレイナイト",
+  "Justicar": "ジャスティカー",
+  "Interceptor": "インターセプター",
+  "Purgation": "パーゲーション",
+  "Death Cultist": "デスカルティスト",
+  "Purifier": "ピュリファイア",
+  "Marksman": "マークスマン",
+  "Terminator": "ターミネイター",
+  "Terminator Psycannon": "ターミネイター（サイキャノン）",
+  "Terminator Incinerator": "ターミネイター（インシネレイター）",
+  "Terminator Justicar": "ターミネイター・ジャスティカー",
+  "Dreadnought": "ドレッドノート",
+  "Land Speeder": "ランドスピーダー",
+  "Grandmaster": "グランドマスター",
+  "Inquisitor": "異端審問官",
+  "Librarian": "司書官",
+  "Chaplain": "教戒官",
+  "Headquarters": "本拠地",
+  "Barracks": "兵舎",
+  "Hall": "広間",
+  "Teleporter": "テレポーター",
+  "Generator": "発電機",
+  "Powernode": "電力ノード",
+  "Turret": "タレット",
+  "Bunker": "バンカー",
+  "Grey Knight Psycannon": "グレイナイト（サイキャノン）",
+  "Justicar Hammer": "ジャスティカー（ハンマー）",
+  "Interceptor Hammer": "インターセプター（ハンマー）",
+  "Dreadnought Plasma": "ドレッドノート（プラズマ）",
+  "Dreadknight Incinerator": "ドレッドナイト（インシネレイター）",
+  "Inquisitor Plasma": "異端審問官（プラズマ）",
+  "Grandmaster Greatsword": "グランドマスター（グレートソード）",
+  "Turret Missile": "タレット（ミサイル）"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "異端審問庁の砦"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・ヘヴィボルター装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>物資を獲得できる</indent>\n• <indent=3%>敵に制圧されない</indent>\n• <indent=3%>ツイン・ラスキャノン装備</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "グレイナイト兵舎"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "グレイナイト兵舎"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "機械の祭殿"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "機械の祭殿"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "チャンピオンの間"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "チャンピオンの間"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "テレポータリウム"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "司書館"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "異端審問庁バンカー"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "異端審問庁バンカー"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "ヘヴィボルター・タレット"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "ヘヴィボルター・タレット"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "アップグレード済みの以下の建造物が必要：チャンピオンの間"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "グレイナイト兵舎を建設する"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "機械の祭殿を建設する"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "チャンピオンの間を建設する"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "建設してグレイナイトの精鋭を生産可能にする"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "テレポータリウムを建設する"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "司書館を建設する"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "研究が利用可能：グレイナイト兵舎"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "研究が利用可能：グレイナイト兵舎"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "研究が利用可能：機械の祭殿"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "研究が利用可能：機械の祭殿"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "研究が利用可能：チャンピオンの間"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "研究が利用可能：チャンピオンの間"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "研究が利用可能：司書館"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "アップグレードが利用可能：グレイナイト兵舎"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "アップグレードが利用可能：機械の祭殿"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "アップグレードが利用可能：チャンピオンの間"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "チャンピオンの間が生産したユニットの与ダメージが増加する"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "ランドスピーダー・テンペストの近接攻撃の与ダメージが増加する"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "グレイナイト・ターミネイターの生産時間と、予備戦力での生産時間が大幅に短縮される"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "チャンピオンの間が生産したユニットの獲得経験値が増加する"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "グレイナイト兵舎が生産するユニットの生産時間が短縮される"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "テレポータリウムの最大容量が増加する"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "予備戦力とテレポータリウムから出るユニットの配置時間が短縮される\n\n異端審問庁の砦の範囲外に建てる建造物の追加配置時間がなくなる"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "以下のユニットのアーマーが強化される\n• <indent=3%>異端審問庁ストームトルーパー</indent>\n• <indent=3%>グレイナイト・スカッド</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "以下のユニットの無敵セーヴ率が上がる\n• <indent=3%>グレイナイト・ドレッドノート</indent>\n• <indent=3%>レイザーバックとプレデター</indent>\n• <indent=3%>ランドレイダー</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>異端審問庁ストームトルーパー</indent>\n• <indent=3%>アコライト・マークスマン</indent>\n• <indent=3%>ドレッドナイト</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "監視哨とビークルの最大HPが増加する"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "グレイナイト兵舎とチャンピオンの間が生産する全ユニットが、ベテラン度1で登場する\n\n以下には適用されない\n• <indent=3%>グレイナイト・ドレッドノート</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "機械の祭殿が生産する全ユニットが、ベテラン度1で登場する"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "以下のユニットの最大HPが強化される\n• <indent=3%>ドレッドナイト</indent>\n• <indent=3%>グレイナイト・ドレッドノート</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "個人用テレポーター"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "粛清の炎"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "フラグランチャー"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "認可の獲得量が増加する"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "異端審問庁ストームトルーパー通信装置"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱の一射"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "フラグランチャー"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "グレイナイトの全ユニットの与ダメージが増加し、被ダメージが減少する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "認可の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "プラズマピストル：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "プラズマピストル：オーバーチャージ"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "処刑の一射"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "フラグランチャー"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "ストームレイヴンが指定位置を爆撃し、範囲内のすべてにダメージを与える"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "指定位置にグレイナイト・ターミネイターを配置する"
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "ユニットは戦闘で経験値を獲得する。経験値が一定の値に達するとベテラン度が上がる\n\nベテラン度が上がるごとに、ユニットの最大HPが増加する\n\nグレイナイトのユニットは、ベテラン度が上がるごとに与ダメージも増加する"
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "グレイナイトのベテラン度"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "デスカルト・アサシン"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "デスカルト・アサシン"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "ピュリファイア・スカッド"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "ブラザーキャプテン"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "グレイナイト司書官"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "グレイナイト・ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "グレイナイト・ドレッドノート"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "アコライト・マークスマン"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "アコライト・マークスマン"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "パーゲーション・スカッド"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "レイザーバック"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "プレデター"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "異端審問庁ストームトルーパー"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "グレイナイト・スカッド"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "グレイナイト・スカッド"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "ドレッドナイト"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "ドレッドナイト"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "ランドスピーダー・テンペスト"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "上級異端審問官"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "ランドレイダー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "ランドレイダー"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "グランドマスター"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "グランドマスター"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "グランドマスター"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "グレイナイト・ターミネイター"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>ユニットの装備がアップグレードされる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>個人用テレポーター</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "粛清の炎"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "アビリティ「<b>粛清の炎</b>」が「<b>粛清の炎：歪みの稲妻</b>」にアップグレードされる。効果範囲が拡大する"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "フラグランチャー"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>遮蔽物と駐屯地を無効化する</indent>\n\nアビリティを付与：\n• <indent=3%><b>フラグランチャー</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>ヘヴィアーマーに有効</indent>\n• <indent=3%>ビークルに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "認可の獲得量が増加する"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "異端審問庁ストームトルーパー通信装置"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>メンバーのうち一体の武器が交換される</indent>\n• <indent=3%>ヘヴィアーマーに有効</indent>\n\nアビリティを付与：\n• <indent=3%><b>灼熱の一射</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "フラグランチャー"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監視哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監視哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監視哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "認可の獲得量と、全ユニットのすべての与ダメージが増加する"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>歩兵に有効</indent>\n• <indent=3%>射程が長い</indent>\n\nアビリティを付与：\n• <indent=3%><b>処刑の一射</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>ビークルに有効</indent>\n• <indent=3%>移動速度が上がる</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマピストル：オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "プラズマ発電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "アコライト・マークスマン、ドレッドナイト、追加の研究が解除される"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "レイザーバック、ランドレイダー、追加の研究が解除される"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "グレイナイト・ターミネイター、グレイナイト・ドレッドノート、追加の研究が解除される"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "フラグランチャー"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>アーマーに有効</indent>\n• <indent=3%>範囲ダメージを与える</indent>\n\nアビリティを付与：\n• <indent=3%><b>プラズマ・オーバーチャージ</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "プラズマ・オーバーチャージ"
+  ]
+ }
+}

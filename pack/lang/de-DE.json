@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into de-DE, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "Inquisition",
+  "Grand Master": "Großmeister",
+  "Terminator-armoured lord of the Grey Knights.": "Lord der Grey Knights in Terminatorrüstung.",
+  "Inquisitor Lord": "Lordinquisitor",
+  "Daemonhunter with a retinue.": "Dämonenjäger mit Gefolge.",
+  "Grey Knight Librarian": "Scriptor der Grey Knights",
+  "Battle psyker.": "Kampfpsioniker.",
+  "Brother-Captain": "Bruder-Captain",
+  "Leads the strike force from the front.": "Führt die Einsatztruppe an vorderster Front an.",
+  "Supreme Grand Master": "Oberster Großmeister",
+  "First among the Grey Knights, called from Titan at need.": "Der Erste der Grey Knights, in der Not von Titan gerufen.",
+  "Sanction": "Vollmacht",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "Erteilt für Säuberungen: zerstörte Helden, Fahrzeuge und Monster, dazu die Arbeit des Librariums.",
+  "Purging Heat": "Läuternde Hitze",
+  "Deals more damage and pierces armour better for a duration.": "Verursacht für kurze Zeit mehr Schaden und hat höheren Durchschlag.",
+  "Flamer Infantry": "Flammenwerfer-Infanterie",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Effektiv auf kurze Distanz</indent>\n• <indent=3%>Verbrennt ganze Trupps</indent>\n• <indent=3%>Gut gegen Infanterie</indent>",
+  "Psyk-out Grenades": "Psischockgranaten",
+  "Marked as Heretic": "Als Ketzer gebrandmarkt",
+  "Redeployment Time": "Neuaufstellungszeit",
+  "Commander": "Kommandant",
+  "Hot-shot Volley": "HE-Salve",
+  "Psybolt Volley": "Psiboltsalve",
+  "Perfect Stroke": "Perfekter Hieb",
+  "Purifying Fire": "Reinigendes Feuer",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Feinde in der Nähe verlieren fortwährend LP und Rüstung. Mehrere Einheiten damit zählen nur einmal.",
+  "Steady Aim": "Ruhige Hand",
+  "Braced Fire": "Gestütztes Feuer",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Feuert für kurze Zeit schneller und hat höheren Durchschlag. Bewegt sich währenddessen viel langsamer.",
+  "Teleport Strike": "Teleportschlag",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Verschwindet und erscheint an einem Zielort in Reichweite. Ein angeschlossener Kommandant bleibt zurück.",
+  "Psychic Shockwave": "Psionische Schockwelle",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Entfesselt eine Welle psionischer Kraft, die rund um den Läufer Flächenschaden verursacht und feindliche Fahrzeuge für kurze Zeit lahmlegt.",
+  "Smoke Launchers": "Nebelwerfer",
+  "Takes less damage for a duration.": "Erleidet für kurze Zeit weniger Schaden.",
+  "Aegis of Titan": "Aegis von Titan",
+  "Inquisition units nearby deal more damage and take less damage.": "Einheiten der Inquisition in der Nähe verursachen mehr Schaden und erleiden weniger Schaden.",
+  "Personal Teleporter": "Persönlicher Teleporter",
+  "Crushing Stride": "Zermalmender Schritt",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Stürmt auf den Zielort zu, fügt getroffenen Feinden Schaden zu und stößt sie zu Boden.",
+  "Increases damage dealt by units in range for a duration.": "Erhöht für kurze Zeit den von Einheiten in Reichweite verursachten Schaden.",
+  "Increases damage dealt by the Commander.": "Erhöht den vom Kommandanten verursachten Schaden.",
+  "Reports to the Ordo": "Berichte an den Ordo",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Verwandelt die Einheit in einen Interceptortrupp</indent>\n• <indent=3%>Erhöht die maximalen LP</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Persönlicher Teleporter</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Aus der Ferne unsichtbar</indent>\n• <indent=3%>Kann zu Interceptoren werden</indent>",
+  "Teleport Infantry": "Teleport-Infanterie",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Effektiv im Nahkampf</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Kann teleportieren</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Hervorragend im Nahkampf</indent>\n• <indent=3%>Gut gegen alle Ziele</indent>\n• <indent=3%>Verbrennt Feinde in der Nähe</indent>",
+  "Fast Skimmers": "Schnelle Gleiter",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Effektiv auf Distanz</indent>\n• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Sehr hohe Mobilität</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Unaufhaltsam im Nahkampf</indent>\n• <indent=3%>Stärkt Einheiten in der Nähe</indent>\n• <indent=3%>Sehr hohe Widerstandskraft</indent>",
+  "Frag Launchers": "Fragmentwerfer",
+  "Swift Terminator Muster": "Schnelles Terminator-Aufgebot",
+  "Plasma Overcharge": "Plasma-Überladung",
+  "Master Strategist": "Meisterstratege",
+  "Searing Shot": "Sengender Schuss",
+  "Inquisitor's Retinue": "Gefolge des Inquisitors",
+  "Skyfire Missile Pod": "Skyfire-Raketenmagazin",
+  "Grand Master's Guard": "Garde des Großmeisters",
+  "Retinue: Covert": "Gefolge: Verdeckt",
+  "Guard: Warded": "Garde: Geschützt",
+  "Psyk-out Charge": "Psischockladung",
+  "Executioner Shot": "Scharfrichterschuss",
+  "Psybolt Storm Bolter": "Psibolt-Sturmbolter",
+  "Cult Leader: Blade and Plasma Pistol": "Kultführer: Klinge und Plasmapistole",
+  "Justicar: Falchion and Plasma Pistol": "Justicar: Falchion und Plasmapistole",
+  "Leader: Hot-shot Carbine": "Anführer: HE-Karabiner",
+  "Improved Executioner Shot": "Verbesserter Scharfrichterschuss",
+  "Plasma Pistol: Overcharge": "Plasmapistole: Überladen",
+  "Justicar: Force Sword": "Justicar: Psischwert",
+  "Refuse to Fall": "Weigerung zu fallen",
+  "Librarian's Force Sword": "Psischwert des Scriptors",
+  "Sanctuary: Hammerhand": "Zuflucht: Hammerhand",
+  "Brother-Captain's Squad": "Trupp des Bruder-Captains",
+  "Aura of Sanctity": "Aura der Heiligkeit",
+  "Marksman Storm Bolters": "Präzisions-Sturmbolter",
+  "Master-crafted Bolt Pistol": "Meisterhafte Boltpistole",
+  "Emergency Teleport Reserve": "Notfall-Teleportreserve",
+  "Sanctuary": "Zuflucht",
+  "Field Medicae": "Feld-Medicae",
+  "Justicar: Daemon Hammer": "Justicar: Dämonenhammer",
+  "Nemesis Daemon Hammer": "Nemesis-Dämonenhammer",
+  "Purging Flame: Warp Lightning": "Läuternde Flamme: Warpblitz",
+  "Inquisitorial Plasma Pistol": "Inquisitions-Plasmapistole",
+  "Inquisitorial Bolt Pistol": "Inquisitions-Boltpistole",
+  "Unyielding Resolve": "Unnachgiebige Entschlossenheit",
+  "Rites of Battle": "Riten der Schlacht",
+  "Aegis": "Aegis",
+  "Cult Leader: Digital Laser": "Kultführer: Digitallaser",
+  "Justicar: Daemon Hammer and Psybolts": "Justicar: Dämonenhammer und Psibolts",
+  "Justicar: Force Sword and Plasma Pistol": "Justicar: Psischwert und Plasmapistole",
+  "Brotherhood Banner": "Banner der Bruderschaft",
+  "Nemesis Force Sword": "Nemesis-Psischwert",
+  "Blessed Promethium": "Gesegnetes Promethium",
+  "Terror of the Unclean": "Schrecken der Unreinen",
+  "Cult Leader: Digital Flamer": "Kultführer: Digitalflammenwerfer",
+  "Justicar: Force Sword and Incinerator": "Justicar: Psischwert und Inzinerator",
+  "Swift Charge": "Schneller Ansturm",
+  "Purging Flame": "Läuternde Flamme",
+  "Assault Cannon": "Sturmkanone",
+  "Heavy Plasma Cannon": "Schwere Plasmakanone",
+  "Rapid-fire Storm Bolters": "Schnellfeuer-Sturmbolter",
+  "Twin Lascannons": "Zwillingslaserkanonen",
+  "Rites of Warding": "Riten des Schutzes",
+  "Rites of Wrath": "Riten des Zorns",
+  "Nemesis Greatsword": "Nemesis-Großschwert",
+  "Sanctified Fury": "Geheiligter Zorn",
+  "Hammerhand": "Hammerhand",
+  "Cult Leader: Hammer and Bolt Pistol": "Kultführer: Hammer und Boltpistole",
+  "Cult Leader: Power Blade and Bolt Pistol": "Kultführer: Energieklinge und Boltpistole",
+  "Justicar: Daemon Hammer and Storm Bolter": "Justicar: Dämonenhammer und Sturmbolter",
+  "Justicar: Force Sword and Storm Bolter": "Justicar: Psischwert und Sturmbolter",
+  "Psycannon": "Psikanone",
+  "Missile Launcher": "Raketenwerfer",
+  "Warded Plate": "Abgeschirmte Rüstung",
+  "Wrath of the Wounded": "Zorn der Verwundeten",
+  "Incinerators": "Inzineratoren",
+  "Gatling Psilencer": "Gatling-Psilencer",
+  "Listening Post Reinforcement": "Horchposten-Verstärkung",
+  "Heavy Flamer Mount": "Aufbau: Schwerer Flammenwerfer",
+  "Fortified Emplacements I": "Befestigte Stellungen I",
+  "Fortified Emplacements II": "Befestigte Stellungen II",
+  "Hardened Listening Posts I": "Gehärtete Horchposten I",
+  "Hardened Listening Posts II": "Gehärtete Horchposten II",
+  "Hardened Listening Posts III": "Gehärtete Horchposten III",
+  "Veteran Crews": "Veteranenbesatzungen",
+  "Holocaust": "Heilige Feuersbrunst",
+  "Acolyte Marksmen Reinforcements": "Verstärkung: Akolythen-Schützen",
+  "Terminators from Titan": "Terminatoren von Titan",
+  "Call the Interceptors": "Ruf der Interceptoren",
+  "Purging Flame: Stunning Blast": "Läuternde Flamme: Betäubungsstoß",
+  "Heavy Psycannon": "Schwere Psikanone",
+  "Listening Post Upgrade I": "Horchposten verbessern I",
+  "Listening Post Upgrade II": "Horchposten verbessern II",
+  "Reinforced Bastions": "Verstärkte Bastionen",
+  "Blessed Armour I": "Gesegnete Rüstung I",
+  "Blessed Armour II": "Gesegnete Rüstung II",
+  "Blessed Armour III": "Gesegnete Rüstung III",
+  "Strafing Runs": "Tiefflugangriffe",
+  "Word of the Emperor": "Wort des Imperators",
+  "Covert Operatives": "Verdeckte Agenten",
+  "Consecrated Armaments": "Geweihte Bewaffnung",
+  "Consecrated Armaments II": "Geweihte Bewaffnung II",
+  "Consecrated Armaments III": "Geweihte Bewaffnung III",
+  "Trials of the Champions": "Prüfungen der Champions",
+  "Strike Force Armour": "Rüstung der Einsatztruppe",
+  "Rapid Muster": "Schnelles Aufgebot",
+  "Brotherhood Unbroken": "Ungebrochene Bruderschaft",
+  "Orbital Bombardment": "Orbitalbeschuss",
+  "Auspex Scan": "Auspex-Scan",
+  "Land Speeder Tempests Reinforcements": "Verstärkung: Land Speeder Tempests",
+  "Grey Knight Barracks Upgrade": "Grey-Knights-Kaserne verbessern",
+  "Machine Shrine Upgrade": "Maschinenschrein verbessern",
+  "Hall of Champions Upgrade": "Halle der Champions verbessern",
+  "Incinerator": "Inzinerator",
+  "Expanded Teleportarium": "Erweitertes Teleportarium",
+  "Stormraven Strike": "Stormraven-Angriff",
+  "Psychic Scrying": "Psionische Hellsicht",
+  "Righteous Charge": "Gerechter Ansturm",
+  "Hot-shot Long-las": "HE-Präzisionslasergewehr",
+  "Teleport Reserve": "Teleportreserve",
+  "Predator": "Predator",
+  "Psychic Ward": "Psionischer Schutz",
+  "Medicae Kit": "Medicae-Ausstattung",
+  "Heavy Incinerator": "Schwerer Inzinerator",
+  "Reinforced Drop Pods": "Verstärkte Landungskapseln",
+  "Improved Concealment": "Verbesserte Tarnung",
+  "Rites of Veterancy": "Veteranenriten",
+  "Walker Fortitude": "Läufer-Robustheit",
+  "Razorback": "Razorback",
+  "Quicksilver": "Quecksilber",
+  "Armed Drop Pods": "Bewaffnete Landungskapseln",
+  "Blessed Hull Plating I": "Gesegnete Rumpfpanzerung I",
+  "Blessed Hull Plating II": "Gesegnete Rumpfpanzerung II",
+  "Rites of Purity": "Riten der Reinheit",
+  "Fire on the Advance": "Feuer im Vormarsch",
+  "Warding Fields": "Schutzfelder",
+  "Reinforced Wargear": "Verstärkte Ausrüstung",
+  "Reinforced Wargear II": "Verstärkte Ausrüstung II",
+  "Blessed Sarcophagus I": "Gesegneter Sarkophag I",
+  "Blessed Sarcophagus II": "Gesegneter Sarkophag II",
+  "Grey Knight Dreadnought": "Grey-Knights-Dreadnought",
+  "Generator Output I": "Generatorleistung I",
+  "Generator Output II": "Generatorleistung II",
+  "Generator Output III": "Generatorleistung III",
+  "Expanded Reserves": "Erweiterte Reserven",
+  "Death Cult Assassins": "Todeskultassassinen",
+  "Interceptor Squad": "Interceptortrupp",
+  "Librarium": "Librarium",
+  "Plasma Generator": "Plasmagenerator",
+  "Prognostication": "Prognostikation",
+  "Swift Capture": "Schnelle Einnahme",
+  "Swift Capture II": "Schnelle Einnahme II",
+  "Plasma Conduits I": "Plasmaleitungen I",
+  "Plasma Conduits II": "Plasmaleitungen II",
+  "Plasma Conduits III": "Plasmaleitungen III",
+  "Rapid Reserves": "Rasche Reserven",
+  "Land Raider": "Land Raider",
+  "Listening Post": "Horchposten",
+  "Grey Knight Squad": "Grey-Knights-Trupp",
+  "Teleportarium": "Teleportarium",
+  "Purifier Squad": "Purificatortrupp",
+  "Acolyte Marksmen": "Akolythen-Schützen",
+  "Grey Knight Terminators": "Grey-Knights-Terminatoren",
+  "Grey Knight Barracks": "Grey-Knights-Kaserne",
+  "Machine Shrine": "Maschinenschrein",
+  "Hall of Champions": "Halle der Champions",
+  "Heavy Bolter Turret": "Schwerer-Bolter-Turm",
+  "Inquisitorial Bunker": "Inquisitionsbunker",
+  "Titan's Charge": "Titans Ansturm",
+  "Inquisitorial Storm Troopers": "Gardisten der Inquisition",
+  "Incinerator Squad": "Inzineratortrupp",
+  "Land Speeder Tempests": "Land Speeder Tempests",
+  "Dreadknight": "Nemesis-Ritter",
+  "Power Node": "Energieknoten",
+  "Justicars": "Justicare",
+  "Purgation Squad": "Purgatortrupp",
+  "Inquisitorial Stronghold": "Inquisitionsfestung",
+  "Lodge Destructio": "Loge Destructio",
+  "Lodge Investigatio": "Loge Investigatio",
+  "Lodge Invocatio": "Loge Invocatio",
+  "Lodge Magister": "Loge Magister",
+  "Lodge Pactis": "Loge Pactis",
+  "Lodge Purificatio": "Loge Purificatio",
+  "Lodge Sanctitia": "Loge Sanctitia",
+  "Lodge Sapiens": "Loge Sapiens",
+  "Storm Trooper": "Gardist",
+  "Storm Sergeant": "Gardisten-Sergeant",
+  "Grey Knight": "Grey Knight",
+  "Justicar": "Justicar",
+  "Interceptor": "Interceptor",
+  "Purgation": "Purgator",
+  "Death Cultist": "Todeskultassassine",
+  "Purifier": "Purificator",
+  "Marksman": "Akolythen-Schütze",
+  "Terminator": "Terminator",
+  "Terminator Psycannon": "Terminator (Psikanone)",
+  "Terminator Incinerator": "Terminator (Inzinerator)",
+  "Terminator Justicar": "Terminator-Justicar",
+  "Dreadnought": "Dreadnought",
+  "Land Speeder": "Land Speeder",
+  "Grandmaster": "Großmeister",
+  "Inquisitor": "Inquisitor",
+  "Librarian": "Scriptor",
+  "Chaplain": "Ordenspriester",
+  "Headquarters": "Hauptquartier",
+  "Barracks": "Kaserne",
+  "Hall": "Halle",
+  "Teleporter": "Teleporter",
+  "Generator": "Generator",
+  "Powernode": "Energieknoten",
+  "Turret": "Turm",
+  "Bunker": "Bunker",
+  "Grey Knight Psycannon": "Grey Knight (Psikanone)",
+  "Justicar Hammer": "Justicar (Hammer)",
+  "Interceptor Hammer": "Interceptor (Hammer)",
+  "Dreadnought Plasma": "Dreadnought (Plasma)",
+  "Dreadknight Incinerator": "Nemesis-Ritter (Inzinerator)",
+  "Inquisitor Plasma": "Inquisitor (Plasma)",
+  "Grandmaster Greatsword": "Großmeister (Großschwert)",
+  "Turret Missile": "Turm (Raketen)"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "Inquisitionsfestung"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Horchposten I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Schwerem Zwillingsbolter bewaffnet</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Horchposten II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>Liefert Anforderung</indent>\n• <indent=3%>Unterbindet feindliche Einnahme</indent>\n• <indent=3%>Mit Zwillingslaserkanone bewaffnet</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Horchposten III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "Grey-Knights-Kaserne"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "Grey-Knights-Kaserne"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "Maschinenschrein"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "Maschinenschrein"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "Halle der Champions"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "Halle der Champions"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Teleportarium"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "Librarium"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "Inquisitionsbunker"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "Inquisitionsbunker"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Schwerer-Bolter-Turm"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Schwerer-Bolter-Turm"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "Benötigt verbessertes Gebäude: Halle der Champions"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "Grey-Knights-Kaserne errichten"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "Maschinenschrein errichten"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "Halle der Champions errichten"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "Baue dieses Gebäude, um die Elite der Grey Knights zu produzieren."
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Teleportarium errichten"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "Librarium errichten"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "Forschung verfügbar: Grey-Knights-Kaserne"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "Forschung verfügbar: Grey-Knights-Kaserne"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "Forschung verfügbar: Maschinenschrein"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "Forschung verfügbar: Maschinenschrein"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "Forschung verfügbar: Halle der Champions"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "Forschung verfügbar: Halle der Champions"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "Forschung verfügbar: Librarium"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "Verbesserung verfügbar: Grey-Knights-Kaserne"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "Verbesserung verfügbar: Maschinenschrein"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "Verbesserung verfügbar: Halle der Champions"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "Erhöht den von Einheiten aus Hallen der Champions verursachten Schaden."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "Erhöht den von Land Speeder Tempests verursachten Nahkampfschaden."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "Verringert die Produktionszeit und die Reserve-Produktionszeit für Grey-Knights-Terminatoren erheblich."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "Erhöht den EP-Gewinn für Einheiten aus Hallen der Champions."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "Verringert die Produktionszeit für Einheiten aus der Grey-Knights-Kaserne."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Erhöht die maximale Kapazität von Teleportarien."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "Verringert die Aufstellungszeit für Einheiten aus der Reserve und dem Teleportarium.\n\nEntfernt die zusätzliche Aufstellungszeit für Gebäude außerhalb der Reichweite einer Inquisitionsfestung."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "Erhöht die Rüstung der folgenden Einheiten:\n• <indent=3%>Gardisten der Inquisition</indent>\n• <indent=3%>Grey-Knights-Trupp</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "Erhöht den Rettungswurf der folgenden Einheiten:\n• <indent=3%>Grey-Knights-Dreadnought</indent>\n• <indent=3%>Razorback und Predator</indent>\n• <indent=3%>Land Raider</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "Erhöht die maximalen LP der folgenden Einheiten:\n• <indent=3%>Gardisten der Inquisition</indent>\n• <indent=3%>Akolythen-Schützen</indent>\n• <indent=3%>Nemesis-Ritter</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Erhöht die maximalen LP für Horchposten und Fahrzeuge."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "Alle Einheiten aus der Grey-Knights-Kaserne und Hallen der Champions beginnen mit Veteranenrang 1.\n\nGilt nicht für:\n• <indent=3%>Grey-Knights-Dreadnought</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "Alle Einheiten aus Maschinenschreinen beginnen mit Veteranenrang 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "Erhöht die maximalen LP der folgenden Einheiten:\n• <indent=3%>Nemesis-Ritter</indent>\n• <indent=3%>Grey-Knights-Dreadnought</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "Persönlicher Teleporter"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Sengender Schuss"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Sengender Schuss"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "Läuternde Flamme"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Fragmentwerfer"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Plasma-Überladung"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "Erhöht den Zugewinn an Vollmacht."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "Gardisten-Voxanlage"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Sengender Schuss"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Fragmentwerfer"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "Erhöht den verursachten Schaden und verringert den erlittenen Schaden aller Einheiten der Grey Knights."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "Erhöht den Zugewinn an Vollmacht und den gesamten verursachten Schaden aller Einheiten."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Plasmapistole: Überladen"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Plasmapistole: Überladen"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Scharfrichterschuss"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Fragmentwerfer"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Plasma-Überladung"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "Ein Stormraven bombardiert den Zielort und fügt allem in Reichweite Schaden zu."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "Stellt Grey-Knights-Terminatoren am Zielort auf."
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "Einheiten erhalten EP durch Kämpfe. Veteranenränge werden ab bestimmten EP-Werten erreicht.\n\nJeder Veteranenrang erhöht die maximalen LP der Einheit.\n\nEinheiten der Grey Knights verursachen zudem mit jedem Veteranenrang mehr Schaden."
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "Veteranenrang der Grey Knights"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "Todeskultassassinen"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "Todeskultassassinen"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "Purificatortrupp"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "Bruder-Captain"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "Scriptor der Grey Knights"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "Grey-Knights-Dreadnought"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "Grey-Knights-Dreadnought"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "Akolythen-Schützen"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "Akolythen-Schützen"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "Purgatortrupp"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "Razorback"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "Predator"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "Gardisten der Inquisition"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "Grey-Knights-Trupp"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "Grey-Knights-Trupp"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "Nemesis-Ritter"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "Nemesis-Ritter"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "Land Speeder Tempests"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "Lordinquisitor"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "Land Raider"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "Land Raider"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "Großmeister"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "Großmeister"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "Großmeister"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "Grey-Knights-Terminatoren"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Sengender Schuss</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>Verbessert die Ausrüstung der Einheit</indent>\n• <indent=3%>Erhöht die maximalen LP</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Persönlicher Teleporter</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Sengender Schuss</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "Läuternde Flamme"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "Verbessert die Fähigkeit <b>Läuternde Flamme</b> zu <b>Läuternde Flamme: Warpblitz</b>. Vergrößert den Wirkungsbereich."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Fragmentwerfer"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Ignoriert Deckung und Garnisonen</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Fragmentwerfer</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n• <indent=3%>Gut gegen Fahrzeuge</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasma-Überladung</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "Erhöht den Zugewinn an Vollmacht."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "Gardisten-Voxanlage"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Tauscht die Bewaffnung eines Mitglieds</indent>\n• <indent=3%>Gut gegen schwer gepanzerte Einheiten</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Sengender Schuss</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Fragmentwerfer"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Horchposten I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Horchposten II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Horchposten III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "Erhöht den Zugewinn an Vollmacht und den gesamten verursachten Schaden aller Einheiten."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Gut gegen Infanterie</indent>\n• <indent=3%>Große Reichweite</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Scharfrichterschuss</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Gut gegen Fahrzeuge</indent>\n• <indent=3%>Erhöht die Bewegungsgeschwindigkeit</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasmapistole: Überladen</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plasmagenerator"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "Schaltet Akolythen-Schützen, Nemesis-Ritter und weitere Forschung frei."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "Schaltet Razorbacks, Land Raiders und weitere Forschung frei."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "Schaltet Grey-Knights-Terminatoren, Grey-Knights-Dreadnoughts und weitere Forschung frei."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Fragmentwerfer"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Gut gegen gepanzerte Einheiten</indent>\n• <indent=3%>Verursacht Flächenschaden</indent>\n\nGewährt Fähigkeit:\n• <indent=3%><b>Plasma-Überladung</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Plasma-Überladung"
+  ]
+ }
+}

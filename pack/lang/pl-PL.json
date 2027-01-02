@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into pl-PL, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "Inkwizycja",
+  "Grand Master": "Wielki Mistrz",
+  "Terminator-armoured lord of the Grey Knights.": "Władca Szarych Rycerzy w zbroi Terminatora.",
+  "Inquisitor Lord": "Lord Inkwizytor",
+  "Daemonhunter with a retinue.": "Łowca demonów ze świtą.",
+  "Grey Knight Librarian": "Kronikarz Szarych Rycerzy",
+  "Battle psyker.": "Psionik bitewny.",
+  "Brother-Captain": "Brat-Kapitan",
+  "Leads the strike force from the front.": "Prowadzi siły uderzeniowe z pierwszej linii.",
+  "Supreme Grand Master": "Najwyższy Wielki Mistrz",
+  "First among the Grey Knights, called from Titan at need.": "Pierwszy pośród Szarych Rycerzy, w potrzebie wzywany z Tytana.",
+  "Sanction": "Sankcja",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "Przyznawana za czystki: za pokonanych bohaterów, zniszczone pojazdy i zabite potwory, a także za pracę Librarium.",
+  "Purging Heat": "Oczyszczający Żar",
+  "Deals more damage and pierces armour better for a duration.": "Przez pewien czas zadaje większe obrażenia i lepiej przebija pancerz.",
+  "Flamer Infantry": "Piechota z Miotaczami Ognia",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Skuteczność na krótki dystans</indent>\n• <indent=3%>Pali całe oddziały</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>",
+  "Psyk-out Grenades": "Granaty Psyk-out",
+  "Marked as Heretic": "Naznaczony jako Heretyk",
+  "Redeployment Time": "Czas do ponownego rozmieszczenia",
+  "Commander": "Dowódca",
+  "Hot-shot Volley": "Salwa Wysokiej Mocy",
+  "Psybolt Volley": "Salwa Psyboltów",
+  "Perfect Stroke": "Doskonałe Cięcie",
+  "Purifying Fire": "Ogień Oczyszczenia",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Pobliscy wrogowie stale tracą PZ i pancerz. Efekty kilku takich jednostek nie sumują się.",
+  "Steady Aim": "Pewny Cel",
+  "Braced Fire": "Ogień z Podparcia",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Przez pewien czas strzela szybciej i lepiej przebija pancerz, ale porusza się znacznie wolniej.",
+  "Teleport Strike": "Uderzenie Teleportacyjne",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Zniknij i pojaw się w wybranej lokalizacji w zasięgu. Dołączony Dowódca zostaje na miejscu.",
+  "Psychic Shockwave": "Psioniczna Fala Uderzeniowa",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Wyzwól falę psionicznej mocy, zadając obrażenia obszarowe wokół maszyny kroczącej i na pewien czas unieruchamiając wrogie pojazdy.",
+  "Smoke Launchers": "Wyrzutnie Dymu",
+  "Takes less damage for a duration.": "Przez pewien czas odnosi mniejsze obrażenia.",
+  "Aegis of Titan": "Egida Tytana",
+  "Inquisition units nearby deal more damage and take less damage.": "Pobliskie jednostki Inkwizycji zadają większe obrażenia i odnoszą mniejsze.",
+  "Personal Teleporter": "Osobisty Teleporter",
+  "Crushing Stride": "Miażdżący Krok",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Zaszarżuj w stronę wybranej lokalizacji, zadając obrażenia trafionym wrogom i powalając ich.",
+  "Increases damage dealt by units in range for a duration.": "Przez pewien czas zwiększa obrażenia zadawane przez jednostki w zasięgu.",
+  "Increases damage dealt by the Commander.": "Zwiększa obrażenia zadawane przez Dowódcę.",
+  "Reports to the Ordo": "Raporty dla Ordo",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Zmienia jednostkę w Oddział Interceptorów</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Osobisty Teleporter</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Niewidzialność z dystansu</indent>\n• <indent=3%>Może zostać Interceptorami</indent>",
+  "Teleport Infantry": "Piechota Teleportacyjna",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Może się teleportować</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Wyjątkowa skuteczność w walce wręcz</indent>\n• <indent=3%>Dobra skuteczność przeciwko wszystkim celom</indent>\n• <indent=3%>Pali pobliskich wrogów</indent>",
+  "Fast Skimmers": "Szybkie Ślizgacze",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Skuteczność na dystans</indent>\n• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Bardzo wysoka mobilność</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Niepowstrzymany w walce wręcz</indent>\n• <indent=3%>Wzmacnia pobliskie jednostki</indent>\n• <indent=3%>Bardzo duża wytrzymałość</indent>",
+  "Frag Launchers": "Wyrzutnie Odłamkowe",
+  "Swift Terminator Muster": "Szybki Zaciąg Terminatorów",
+  "Plasma Overcharge": "Przeciążenie Plazmy",
+  "Master Strategist": "Mistrz Strategii",
+  "Searing Shot": "Palący Strzał",
+  "Inquisitor's Retinue": "Świta Inkwizytora",
+  "Skyfire Missile Pod": "Zasobnik Rakiet Skyfire",
+  "Grand Master's Guard": "Gwardia Wielkiego Mistrza",
+  "Retinue: Covert": "Świta: Skrytość",
+  "Guard: Warded": "Gwardia: Osłona",
+  "Psyk-out Charge": "Ładunek Psyk-out",
+  "Executioner Shot": "Strzał Egzekucyjny",
+  "Psybolt Storm Bolter": "Bolter Szturmowy z Psyboltami",
+  "Cult Leader: Blade and Plasma Pistol": "Przywódca Kultu: Ostrze/Pistolet Plazmowy",
+  "Justicar: Falchion and Plasma Pistol": "Justykar: Falchion/Pistolet Plazmowy",
+  "Leader: Hot-shot Carbine": "Przywódca: Karabinek Wysokiej Mocy",
+  "Improved Executioner Shot": "Ulepszony Strzał Egzekucyjny",
+  "Plasma Pistol: Overcharge": "Pistolet Plazmowy: Przeciążenie",
+  "Justicar: Force Sword": "Justykar: Miecz Mocy",
+  "Refuse to Fall": "Wbrew Śmierci",
+  "Librarian's Force Sword": "Miecz Mocy Kronikarza",
+  "Sanctuary: Hammerhand": "Sanktuarium: Dłoń Młota",
+  "Brother-Captain's Squad": "Oddział Brata-Kapitana",
+  "Aura of Sanctity": "Aura Świętości",
+  "Marksman Storm Bolters": "Boltery Szturmowe Strzelców Wyborowych",
+  "Master-crafted Bolt Pistol": "Mistrzowski Pistolet Boltowy",
+  "Emergency Teleport Reserve": "Awaryjna Rezerwa Teleportacyjna",
+  "Sanctuary": "Sanktuarium",
+  "Field Medicae": "Medicae Polowy",
+  "Justicar: Daemon Hammer": "Justykar: Młot na Demony",
+  "Nemesis Daemon Hammer": "Młot na Demony Nemezis",
+  "Purging Flame: Warp Lightning": "Oczyszczający Płomień: Błyskawica Osnowy",
+  "Inquisitorial Plasma Pistol": "Inkwizytorski Pistolet Plazmowy",
+  "Inquisitorial Bolt Pistol": "Inkwizytorski Pistolet Boltowy",
+  "Unyielding Resolve": "Nieugięta Determinacja",
+  "Rites of Battle": "Obrzędy Bitewne",
+  "Aegis": "Egida",
+  "Cult Leader: Digital Laser": "Przywódca Kultu: Naręczny Laser",
+  "Justicar: Daemon Hammer and Psybolts": "Justykar: Młot na Demony/Psybolty",
+  "Justicar: Force Sword and Plasma Pistol": "Justykar: Miecz Mocy/Pistolet Plazmowy",
+  "Brotherhood Banner": "Sztandar Bractwa",
+  "Nemesis Force Sword": "Miecz Mocy Nemezis",
+  "Blessed Promethium": "Błogosławione Promethium",
+  "Terror of the Unclean": "Postrach Nieczystych",
+  "Cult Leader: Digital Flamer": "Przywódca Kultu: Naręczny Miotacz Ognia",
+  "Justicar: Force Sword and Incinerator": "Justykar: Miecz Mocy/Spopielacz",
+  "Swift Charge": "Szybka Szarża",
+  "Purging Flame": "Oczyszczający Płomień",
+  "Assault Cannon": "Działko Szturmowe",
+  "Heavy Plasma Cannon": "Ciężkie Działo Plazmowe",
+  "Rapid-fire Storm Bolters": "Szybkostrzelne Boltery Szturmowe",
+  "Twin Lascannons": "Podwójne Działa Laserowe",
+  "Rites of Warding": "Obrzędy Ochrony",
+  "Rites of Wrath": "Obrzędy Gniewu",
+  "Nemesis Greatsword": "Wielki Miecz Nemezis",
+  "Sanctified Fury": "Uświęcona Furia",
+  "Hammerhand": "Dłoń Młota",
+  "Cult Leader: Hammer and Bolt Pistol": "Przywódca Kultu: Młot/Pistolet Boltowy",
+  "Cult Leader: Power Blade and Bolt Pistol": "Przywódca Kultu: Ostrze Wspomagane/Pistolet Boltowy",
+  "Justicar: Daemon Hammer and Storm Bolter": "Justykar: Młot na Demony/Bolter Szturmowy",
+  "Justicar: Force Sword and Storm Bolter": "Justykar: Miecz Mocy/Bolter Szturmowy",
+  "Psycannon": "Działo Psioniczne",
+  "Missile Launcher": "Wyrzutnia Rakiet",
+  "Warded Plate": "Opieczętowana Zbroja",
+  "Wrath of the Wounded": "Gniew Rannych",
+  "Incinerators": "Spopielacze",
+  "Gatling Psilencer": "Obrotowy Psilencer",
+  "Listening Post Reinforcement": "Wzmocnienie Posterunku Nasłuchowego",
+  "Heavy Flamer Mount": "Podstawa Ciężkiego Miotacza Ognia",
+  "Fortified Emplacements I": "Ufortyfikowane Stanowiska I",
+  "Fortified Emplacements II": "Ufortyfikowane Stanowiska II",
+  "Hardened Listening Posts I": "Utwardzone Posterunki Nasłuchowe I",
+  "Hardened Listening Posts II": "Utwardzone Posterunki Nasłuchowe II",
+  "Hardened Listening Posts III": "Utwardzone Posterunki Nasłuchowe III",
+  "Veteran Crews": "Załogi Weteranów",
+  "Holocaust": "Całopalenie",
+  "Acolyte Marksmen Reinforcements": "Wsparcie Akolitów Strzelców",
+  "Terminators from Titan": "Terminatorzy z Tytana",
+  "Call the Interceptors": "Wezwij Interceptorów",
+  "Purging Flame: Stunning Blast": "Oczyszczający Płomień: Ogłuszający Podmuch",
+  "Heavy Psycannon": "Ciężkie Działo Psioniczne",
+  "Listening Post Upgrade I": "Ulepszenie Posterunku Nasłuchowego I",
+  "Listening Post Upgrade II": "Ulepszenie Posterunku Nasłuchowego II",
+  "Reinforced Bastions": "Wzmocnione Bastiony",
+  "Blessed Armour I": "Błogosławiony Pancerz I",
+  "Blessed Armour II": "Błogosławiony Pancerz II",
+  "Blessed Armour III": "Błogosławiony Pancerz III",
+  "Strafing Runs": "Naloty Szturmowe",
+  "Word of the Emperor": "Słowo Imperatora",
+  "Covert Operatives": "Tajni Agenci",
+  "Consecrated Armaments": "Konsekrowane Uzbrojenie",
+  "Consecrated Armaments II": "Konsekrowane Uzbrojenie II",
+  "Consecrated Armaments III": "Konsekrowane Uzbrojenie III",
+  "Trials of the Champions": "Próby Czempionów",
+  "Strike Force Armour": "Pancerz Sił Uderzeniowych",
+  "Rapid Muster": "Błyskawiczny Zaciąg",
+  "Brotherhood Unbroken": "Niezłomne Bractwo",
+  "Orbital Bombardment": "Bombardowanie Orbitalne",
+  "Auspex Scan": "Skan Auspexu",
+  "Land Speeder Tempests Reinforcements": "Wsparcie Land Speederów Tempest",
+  "Grey Knight Barracks Upgrade": "Ulepszenie Koszar Szarych Rycerzy",
+  "Machine Shrine Upgrade": "Ulepszenie Świątyni Maszyn",
+  "Hall of Champions Upgrade": "Ulepszenie Sali Czempionów",
+  "Incinerator": "Spopielacz",
+  "Expanded Teleportarium": "Rozbudowane Teleportarium",
+  "Stormraven Strike": "Nalot Stormravena",
+  "Psychic Scrying": "Psioniczne Wróżenie",
+  "Righteous Charge": "Szarża Sprawiedliwych",
+  "Hot-shot Long-las": "Długi Karabin Laserowy Wysokiej Mocy",
+  "Teleport Reserve": "Rezerwa Teleportacyjna",
+  "Predator": "Predator",
+  "Psychic Ward": "Psioniczna Osłona",
+  "Medicae Kit": "Zestaw Medicae",
+  "Heavy Incinerator": "Ciężki Spopielacz",
+  "Reinforced Drop Pods": "Wzmocnione Kapsuły Desantowe",
+  "Improved Concealment": "Ulepszone Maskowanie",
+  "Rites of Veterancy": "Obrzędy Weteranów",
+  "Walker Fortitude": "Wytrwałość Maszyn Kroczących",
+  "Razorback": "Razorback",
+  "Quicksilver": "Żywe Srebro",
+  "Armed Drop Pods": "Uzbrojone Kapsuły Desantowe",
+  "Blessed Hull Plating I": "Błogosławione Poszycie Kadłuba I",
+  "Blessed Hull Plating II": "Błogosławione Poszycie Kadłuba II",
+  "Rites of Purity": "Obrzędy Czystości",
+  "Fire on the Advance": "Ogień w Natarciu",
+  "Warding Fields": "Pola Ochronne",
+  "Reinforced Wargear": "Wzmocnione Wyposażenie",
+  "Reinforced Wargear II": "Wzmocnione Wyposażenie II",
+  "Blessed Sarcophagus I": "Błogosławiony Sarkofag I",
+  "Blessed Sarcophagus II": "Błogosławiony Sarkofag II",
+  "Grey Knight Dreadnought": "Drednot Szarych Rycerzy",
+  "Generator Output I": "Wydajność Generatora I",
+  "Generator Output II": "Wydajność Generatora II",
+  "Generator Output III": "Wydajność Generatora III",
+  "Expanded Reserves": "Rozszerzone Rezerwy",
+  "Death Cult Assassins": "Zabójcy Kultu Śmierci",
+  "Interceptor Squad": "Oddział Interceptorów",
+  "Librarium": "Librarium",
+  "Plasma Generator": "Generator Plazmy",
+  "Prognostication": "Przepowiednia",
+  "Swift Capture": "Szybkie Przejęcie",
+  "Swift Capture II": "Szybkie Przejęcie II",
+  "Plasma Conduits I": "Przewody Plazmowe I",
+  "Plasma Conduits II": "Przewody Plazmowe II",
+  "Plasma Conduits III": "Przewody Plazmowe III",
+  "Rapid Reserves": "Błyskawiczne Rezerwy",
+  "Land Raider": "Land Raider",
+  "Listening Post": "Posterunek Nasłuchowy",
+  "Grey Knight Squad": "Oddział Szarych Rycerzy",
+  "Teleportarium": "Teleportarium",
+  "Purifier Squad": "Oddział Oczyścicieli",
+  "Acolyte Marksmen": "Akolici Strzelcy",
+  "Grey Knight Terminators": "Terminatorzy Szarych Rycerzy",
+  "Grey Knight Barracks": "Koszary Szarych Rycerzy",
+  "Machine Shrine": "Świątynia Maszyn",
+  "Hall of Champions": "Sala Czempionów",
+  "Heavy Bolter Turret": "Wieża z Ciężkim Bolterem",
+  "Inquisitorial Bunker": "Bunkier Inkwizycji",
+  "Titan's Charge": "Szarża Tytana",
+  "Inquisitorial Storm Troopers": "Szturmowcy Inkwizycji",
+  "Incinerator Squad": "Oddział ze Spopielaczami",
+  "Land Speeder Tempests": "Land Speedery Tempest",
+  "Dreadknight": "Rycerz Grozy",
+  "Power Node": "Węzeł Energetyczny",
+  "Justicars": "Justykarzy",
+  "Purgation Squad": "Oddział Czystki",
+  "Inquisitorial Stronghold": "Twierdza Inkwizycji",
+  "Lodge Destructio": "Loża Destructio",
+  "Lodge Investigatio": "Loża Investigatio",
+  "Lodge Invocatio": "Loża Invocatio",
+  "Lodge Magister": "Loża Magister",
+  "Lodge Pactis": "Loża Pactis",
+  "Lodge Purificatio": "Loża Purificatio",
+  "Lodge Sanctitia": "Loża Sanctitia",
+  "Lodge Sapiens": "Loża Sapiens",
+  "Storm Trooper": "Szturmowiec",
+  "Storm Sergeant": "Sierżant Szturmowców",
+  "Grey Knight": "Szary Rycerz",
+  "Justicar": "Justykar",
+  "Interceptor": "Interceptor",
+  "Purgation": "Rycerz Czystki",
+  "Death Cultist": "Zabójca Kultu Śmierci",
+  "Purifier": "Oczyściciel",
+  "Marksman": "Strzelec Wyborowy",
+  "Terminator": "Terminator",
+  "Terminator Psycannon": "Terminator z Działem Psionicznym",
+  "Terminator Incinerator": "Terminator ze Spopielaczem",
+  "Terminator Justicar": "Justykar Terminatorów",
+  "Dreadnought": "Drednot",
+  "Land Speeder": "Land Speeder",
+  "Grandmaster": "Wielki Mistrz",
+  "Inquisitor": "Inkwizytor",
+  "Librarian": "Kronikarz",
+  "Chaplain": "Kapelan",
+  "Headquarters": "Kwatera Główna",
+  "Barracks": "Koszary",
+  "Hall": "Sala",
+  "Teleporter": "Teleporter",
+  "Generator": "Generator",
+  "Powernode": "Węzeł Energetyczny",
+  "Turret": "Wieża",
+  "Bunker": "Bunkier",
+  "Grey Knight Psycannon": "Szary Rycerz z Działem Psionicznym",
+  "Justicar Hammer": "Justykar z Młotem",
+  "Interceptor Hammer": "Interceptor z Młotem",
+  "Dreadnought Plasma": "Drednot z Bronią Plazmową",
+  "Dreadknight Incinerator": "Rycerz Grozy ze Spopielaczem",
+  "Inquisitor Plasma": "Inkwizytor z Bronią Plazmową",
+  "Grandmaster Greatsword": "Wielki Mistrz z Wielkim Mieczem",
+  "Turret Missile": "Wieża Rakietowa"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "Twierdza Inkwizycji"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Posterunek Nasłuchowy I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Podwójny Ciężki Bolter</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Posterunek Nasłuchowy II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>Zapewnia rekwizycję</indent>\n• <indent=3%>Zapobiega przejęciu przez wroga</indent>\n• <indent=3%>Ma Podwójne Działo Laserowe</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Posterunek Nasłuchowy III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "Koszary Szarych Rycerzy"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "Koszary Szarych Rycerzy"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "Świątynia Maszyn"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "Świątynia Maszyn"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "Sala Czempionów"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "Sala Czempionów"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Teleportarium"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "Librarium"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "Bunkier Inkwizycji"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "Bunkier Inkwizycji"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Wieża z Ciężkim Bolterem"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Wieża z Ciężkim Bolterem"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "Wymaga ulepszonej konstrukcji: Sala Czempionów"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "Zbuduj Koszary Szarych Rycerzy"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "Zbuduj Świątynię Maszyn"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "Zbuduj Salę Czempionów"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "Zbuduj, aby produkować elitę Szarych Rycerzy"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Zbuduj Teleportarium"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "Zbuduj Librarium"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "Dostępne badania: Koszary Szarych Rycerzy"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "Dostępne badania: Koszary Szarych Rycerzy"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "Dostępne badania: Świątynia Maszyn"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "Dostępne badania: Świątynia Maszyn"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "Dostępne badania: Sala Czempionów"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "Dostępne badania: Sala Czempionów"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "Dostępne badania: Librarium"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "Dostępne ulepszenie: Koszary Szarych Rycerzy"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "Dostępne ulepszenie: Świątynia Maszyn"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "Dostępne ulepszenie: Sala Czempionów"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "Zwiększa obrażenia zadawane przez jednostki z Sal Czempionów."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "Zwiększa obrażenia w walce wręcz zadawane przez Land Speedery Tempest."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "Znacznie skraca czas produkcji Terminatorów Szarych Rycerzy, także w rezerwach."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "Zwiększa liczbę PD zdobywanych przez jednostki z Sal Czempionów."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "Skraca czas produkcji jednostek z Koszar Szarych Rycerzy."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Zwiększa maksymalną pojemność Teleportariów."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "Skraca czas rozmieszczania jednostek z rezerw i Teleportarium.\n\nUsuwa dodatkowy czas rozmieszczania konstrukcji poza zasięgiem Twierdzy Inkwizycji."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "Zwiększa pancerz następujących jednostek:\n• <indent=3%>Szturmowcy Inkwizycji</indent>\n• <indent=3%>Oddział Szarych Rycerzy</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "Zwiększa prawdopodobieństwo rzutu obronnego na niezniszczalność następujących jednostek:\n• <indent=3%>Drednot Szarych Rycerzy</indent>\n• <indent=3%>Razorback i Predator</indent>\n• <indent=3%>Land Raider</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "Zwiększa maksymalną liczbę PZ następujących jednostek:\n• <indent=3%>Szturmowcy Inkwizycji</indent>\n• <indent=3%>Akolici Strzelcy</indent>\n• <indent=3%>Rycerz Grozy</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Zwiększa maksymalną liczbę PZ Posterunków Nasłuchowych i pojazdów."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "Wszystkie jednostki z Koszar Szarych Rycerzy i Sal Czempionów zaczynają z biegłością bojową na poziomie 1.\n\nNie dotyczy następujących konstrukcji:\n• <indent=3%>Drednot Szarych Rycerzy</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "Wszystkie jednostki ze Świątyń Maszyn zaczynają z biegłością bojową na poziomie 1."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "Zwiększa maksymalną liczbę PZ następujących jednostek:\n• <indent=3%>Rycerz Grozy</indent>\n• <indent=3%>Drednot Szarych Rycerzy</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "Osobisty Teleporter"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Palący Strzał"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Palący Strzał"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "Oczyszczający Płomień"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Wyrzutnie Odłamkowe"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Przeciążenie Plazmy"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "Zwiększa ilość zdobywanej sankcji."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "Macierz Komunikacyjna Szturmowców Inkwizycji"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Palący Strzał"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Wyrzutnie Odłamkowe"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "Zwiększa obrażenia zadawane przez wszystkie jednostki Szarych Rycerzy i zmniejsza odnoszone przez nie obrażenia."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "Zwiększa ilość zdobywanej sankcji i wszystkie obrażenia zadawane przez wszystkie jednostki."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Pistolet Plazmowy: Przeciążenie"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Pistolet Plazmowy: Przeciążenie"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Strzał Egzekucyjny"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Wyrzutnie Odłamkowe"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Przeciążenie Plazmy"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "Stormraven bombarduje wybraną lokalizację, zadając obrażenia wszystkim obiektom w zasięgu."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "Rozmieść Terminatorów Szarych Rycerzy w wybranej lokalizacji."
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "Jednostki zdobywają PD w walce. Biegłość bojową uzyskują po przekroczeniu określonych progów PD.\n\nKażdy poziom biegłości bojowej zwiększa maksymalną liczbę PZ jednostki.\n\nKażdy poziom biegłości bojowej zwiększa także obrażenia zadawane przez jednostki Szarych Rycerzy."
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "Biegłość bojowa Szarych Rycerzy"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "Zabójcy Kultu Śmierci"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "Zabójcy Kultu Śmierci"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "Oddział Oczyścicieli"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "Brat-Kapitan"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "Kronikarz Szarych Rycerzy"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "Drednot Szarych Rycerzy"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "Drednot Szarych Rycerzy"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "Akolici Strzelcy"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "Akolici Strzelcy"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "Oddział Czystki"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "Razorback"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "Predator"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "Szturmowcy Inkwizycji"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "Oddział Szarych Rycerzy"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "Oddział Szarych Rycerzy"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "Rycerz Grozy"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "Rycerz Grozy"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "Land Speedery Tempest"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "Lord Inkwizytor"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "Land Raider"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "Land Raider"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "Wielki Mistrz"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "Wielki Mistrz"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "Wielki Mistrz"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "Terminatorzy Szarych Rycerzy"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>Ulepsza wyposażenie jednostki</indent>\n• <indent=3%>Zwiększa maksymalną liczbę PZ</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Osobisty Teleporter</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "Oczyszczający Płomień"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "Ulepsza zdolność <b>Oczyszczający Płomień</b> do wersji <b>Oczyszczający Płomień: Błyskawica Osnowy</b>. Zwiększa obszar działania."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Wyrzutnie Odłamkowe"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Ignoruje osłony i garnizony</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Wyrzutnie Odłamkowe</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Plazmy</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "Zwiększa ilość zdobywanej sankcji."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "Macierz Komunikacyjna Szturmowców Inkwizycji"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Zamienia uzbrojenie jednego członka</indent>\n• <indent=3%>Dobra skuteczność przeciwko ciężko opancerzonym celom</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Palący Strzał</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Wyrzutnie Odłamkowe"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Posterunek Nasłuchowy I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Posterunek Nasłuchowy II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Posterunek Nasłuchowy III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "Zwiększa ilość zdobywanej sankcji i wszystkie obrażenia zadawane przez wszystkie jednostki."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Dobra skuteczność przeciwko piechocie</indent>\n• <indent=3%>Daleki zasięg</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Strzał Egzekucyjny</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Dobra skuteczność przeciwko pojazdom</indent>\n• <indent=3%>Zwiększa prędkość ruchu</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Pistolet Plazmowy: Przeciążenie</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Generator Plazmy"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "Odblokowuje Akolitów Strzelców, Rycerzy Grozy i dodatkowe badania."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "Odblokowuje Razorbacki, Land Raidery i dodatkowe badania."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "Odblokowuje Terminatorów Szarych Rycerzy, Drednoty Szarych Rycerzy i dodatkowe badania."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Wyrzutnie Odłamkowe"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Dobra skuteczność przeciwko opancerzonym celom</indent>\n• <indent=3%>Zadaje obrażenia obszarowe</indent>\n\nZapewnia zdolność:\n• <indent=3%><b>Przeciążenie Plazmy</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Przeciążenie Plazmy"
+  ]
+ }
+}

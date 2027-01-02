@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into ko-KR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "이단심문소",
+  "Grand Master": "그랜드 마스터",
+  "Terminator-armoured lord of the Grey Knights.": "터미네이터 갑옷을 입은 그레이 나이트의 군주.",
+  "Inquisitor Lord": "인퀴지터 로드",
+  "Daemonhunter with a retinue.": "수행대를 거느린 데몬 사냥꾼.",
+  "Grey Knight Librarian": "그레이 나이트 라이브러리안",
+  "Battle psyker.": "전투 사이커.",
+  "Brother-Captain": "브라더 캡틴",
+  "Leads the strike force from the front.": "선봉에서 타격대를 이끈다.",
+  "Supreme Grand Master": "슈프림 그랜드 마스터",
+  "First among the Grey Knights, called from Titan at need.": "그레이 나이트의 으뜸. 위급할 때 타이탄에서 불려 온다.",
+  "Sanction": "재가",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "숙청의 대가로 내려진다. 영웅, 차량, 괴수를 쓰러뜨리고 라이브러리움의 공적을 쌓아 얻는다.",
+  "Purging Heat": "정화의 열기",
+  "Deals more damage and pierces armour better for a duration.": "일정 시간 동안 주는 피해량과 장갑 관통이 증가합니다.",
+  "Flamer Infantry": "플레이머 보병",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>근거리에서 효과적임</indent>\n• <indent=3%>분대 전체를 불태움</indent>\n• <indent=3%>보병을 상대로 좋음</indent>",
+  "Psyk-out Grenades": "사이크아웃 수류탄",
+  "Marked as Heretic": "이단자의 표식",
+  "Redeployment Time": "재배치 시간",
+  "Commander": "지휘관",
+  "Hot-shot Volley": "핫샷 일제사격",
+  "Psybolt Volley": "사이볼트 일제사격",
+  "Perfect Stroke": "완벽한 일격",
+  "Purifying Fire": "정화의 불길",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "주변에 있는 적의 체력과 장갑이 계속 감소합니다. 같은 능력을 지닌 유닛이 여럿이어도 한 번만 적용됩니다.",
+  "Steady Aim": "침착한 조준",
+  "Braced Fire": "거치 사격",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "일정 시간 동안 발사 속도와 장갑 관통이 증가합니다. 그동안 이동 속도가 크게 느려집니다.",
+  "Teleport Strike": "순간이동 강습",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "사라졌다가 범위 내의 대상 지점에 나타납니다. 합류한 지휘관은 남습니다.",
+  "Psychic Shockwave": "사이킥 충격파",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "사이킥 파동을 방출하여 워커 주위에 광역 피해를 주고 일정 시간 동안 적 차량을 무력화합니다.",
+  "Smoke Launchers": "연막 발사기",
+  "Takes less damage for a duration.": "일정 시간 동안 받는 피해량이 감소합니다.",
+  "Aegis of Titan": "타이탄의 아이기스",
+  "Inquisition units nearby deal more damage and take less damage.": "주변의 이단심문소 유닛이 주는 피해량이 증가하고 받는 피해량이 감소합니다.",
+  "Personal Teleporter": "개인 순간이동기",
+  "Crushing Stride": "짓밟는 걸음",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "대상 지점으로 돌격하여 부딪힌 적에게 피해를 주고 넘어뜨립니다.",
+  "Increases damage dealt by units in range for a duration.": "일정 시간 동안 범위 내에 있는 유닛이 주는 피해량이 증가합니다.",
+  "Increases damage dealt by the Commander.": "지휘관이 주는 피해량이 증가합니다.",
+  "Reports to the Ordo": "오르도 보고",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>유닛을 인터셉터 분대로 전환함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>개인 순간이동기</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>인터셉터로 전환 가능</indent>",
+  "Teleport Infantry": "순간이동 보병",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>순간이동 가능</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변의 적을 불태움</indent>",
+  "Fast Skimmers": "고속 스키머",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>주변 유닛을 강화함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "Frag Launchers": "파편 발사기",
+  "Swift Terminator Muster": "신속한 터미네이터 소집",
+  "Plasma Overcharge": "플라스마 과충전",
+  "Master Strategist": "전략의 대가",
+  "Searing Shot": "작열 사격",
+  "Inquisitor's Retinue": "인퀴지터의 수행대",
+  "Skyfire Missile Pod": "스카이파이어 미사일 포드",
+  "Grand Master's Guard": "그랜드 마스터의 근위대",
+  "Retinue: Covert": "수행대: 은밀함",
+  "Guard: Warded": "근위대: 수호받는 자",
+  "Psyk-out Charge": "사이크아웃 장약",
+  "Executioner Shot": "처형 사격",
+  "Psybolt Storm Bolter": "사이볼트 스톰 볼터",
+  "Cult Leader: Blade and Plasma Pistol": "컬트 지휘자: 블레이드/플라스마 피스톨",
+  "Justicar: Falchion and Plasma Pistol": "저스티카: 팔치온/플라스마 피스톨",
+  "Leader: Hot-shot Carbine": "지휘자: 핫샷 카빈",
+  "Improved Executioner Shot": "강화된 처형 사격",
+  "Plasma Pistol: Overcharge": "플라스마 피스톨: 과충전",
+  "Justicar: Force Sword": "저스티카: 포스 소드",
+  "Refuse to Fall": "쓰러지지 않는 의지",
+  "Librarian's Force Sword": "라이브러리안의 포스 소드",
+  "Sanctuary: Hammerhand": "성역: 해머핸드",
+  "Brother-Captain's Squad": "브라더 캡틴의 분대",
+  "Aura of Sanctity": "신성의 오라",
+  "Marksman Storm Bolters": "저격수 스톰 볼터",
+  "Master-crafted Bolt Pistol": "명품 볼트 피스톨",
+  "Emergency Teleport Reserve": "비상 순간이동 예비대",
+  "Sanctuary": "성역",
+  "Field Medicae": "야전 메디케",
+  "Justicar: Daemon Hammer": "저스티카: 데몬 해머",
+  "Nemesis Daemon Hammer": "네메시스 데몬 해머",
+  "Purging Flame: Warp Lightning": "정화의 화염: 워프 번개",
+  "Inquisitorial Plasma Pistol": "이단심문소 플라스마 피스톨",
+  "Inquisitorial Bolt Pistol": "이단심문소 볼트 피스톨",
+  "Unyielding Resolve": "불굴의 결의",
+  "Rites of Battle": "전투 의례",
+  "Aegis": "아이기스",
+  "Cult Leader: Digital Laser": "컬트 지휘자: 디지털 레이저",
+  "Justicar: Daemon Hammer and Psybolts": "저스티카: 데몬 해머/사이볼트",
+  "Justicar: Force Sword and Plasma Pistol": "저스티카: 포스 소드/플라스마 피스톨",
+  "Brotherhood Banner": "형제단의 깃발",
+  "Nemesis Force Sword": "네메시스 포스 소드",
+  "Blessed Promethium": "축복받은 프로메슘",
+  "Terror of the Unclean": "부정한 자들의 공포",
+  "Cult Leader: Digital Flamer": "컬트 지휘자: 디지털 플레이머",
+  "Justicar: Force Sword and Incinerator": "저스티카: 포스 소드/인시너레이터",
+  "Swift Charge": "신속한 돌격",
+  "Purging Flame": "정화의 화염",
+  "Assault Cannon": "어설트 캐논",
+  "Heavy Plasma Cannon": "헤비 플라스마 캐논",
+  "Rapid-fire Storm Bolters": "속사 스톰 볼터",
+  "Twin Lascannons": "트윈 라스캐논",
+  "Rites of Warding": "수호의 의식",
+  "Rites of Wrath": "분노의 의식",
+  "Nemesis Greatsword": "네메시스 그레이트소드",
+  "Sanctified Fury": "축성받은 분노",
+  "Hammerhand": "해머핸드",
+  "Cult Leader: Hammer and Bolt Pistol": "컬트 지휘자: 해머/볼트 피스톨",
+  "Cult Leader: Power Blade and Bolt Pistol": "컬트 지휘자: 파워 블레이드/볼트 피스톨",
+  "Justicar: Daemon Hammer and Storm Bolter": "저스티카: 데몬 해머/스톰 볼터",
+  "Justicar: Force Sword and Storm Bolter": "저스티카: 포스 소드/스톰 볼터",
+  "Psycannon": "사이캐논",
+  "Missile Launcher": "미사일 발사기",
+  "Warded Plate": "수호받는 갑옷",
+  "Wrath of the Wounded": "상처 입은 자의 분노",
+  "Incinerators": "인시너레이터",
+  "Gatling Psilencer": "개틀링 사일런서",
+  "Listening Post Reinforcement": "청음 초소 보강",
+  "Heavy Flamer Mount": "헤비 플레이머 거치대",
+  "Fortified Emplacements I": "포대 요새화 I",
+  "Fortified Emplacements II": "포대 요새화 II",
+  "Hardened Listening Posts I": "청음 초소 강화 I",
+  "Hardened Listening Posts II": "청음 초소 강화 II",
+  "Hardened Listening Posts III": "청음 초소 강화 III",
+  "Veteran Crews": "베테랑 승무원",
+  "Holocaust": "번제의 불길",
+  "Acolyte Marksmen Reinforcements": "애콜라이트 저격병 증원",
+  "Terminators from Titan": "타이탄에서 온 터미네이터",
+  "Call the Interceptors": "인터셉터 호출",
+  "Purging Flame: Stunning Blast": "정화의 화염: 기절 폭발",
+  "Heavy Psycannon": "헤비 사이캐논",
+  "Listening Post Upgrade I": "청음 초소 업그레이드 I",
+  "Listening Post Upgrade II": "청음 초소 업그레이드 II",
+  "Reinforced Bastions": "보루 보강",
+  "Blessed Armour I": "축복받은 갑옷 I",
+  "Blessed Armour II": "축복받은 갑옷 II",
+  "Blessed Armour III": "축복받은 갑옷 III",
+  "Strafing Runs": "기총소사",
+  "Word of the Emperor": "황제의 말씀",
+  "Covert Operatives": "비밀 요원",
+  "Consecrated Armaments": "축성된 무장",
+  "Consecrated Armaments II": "축성된 무장 II",
+  "Consecrated Armaments III": "축성된 무장 III",
+  "Trials of the Champions": "챔피언의 시험",
+  "Strike Force Armour": "타격대 갑옷",
+  "Rapid Muster": "신속한 소집",
+  "Brotherhood Unbroken": "꺾이지 않는 형제단",
+  "Orbital Bombardment": "궤도 폭격",
+  "Auspex Scan": "오스펙스 스캔",
+  "Land Speeder Tempests Reinforcements": "랜드 스피더 템페스트 증원",
+  "Grey Knight Barracks Upgrade": "그레이 나이트 병영 업그레이드",
+  "Machine Shrine Upgrade": "기계 성소 업그레이드",
+  "Hall of Champions Upgrade": "챔피언의 전당 업그레이드",
+  "Incinerator": "인시너레이터",
+  "Expanded Teleportarium": "텔레포타리움 확장",
+  "Stormraven Strike": "스톰레이븐 폭격",
+  "Psychic Scrying": "사이킥 투시",
+  "Righteous Charge": "정의로운 돌격",
+  "Hot-shot Long-las": "핫샷 롱라스",
+  "Teleport Reserve": "순간이동 예비대",
+  "Predator": "프레데터",
+  "Psychic Ward": "사이킥 수호 결계",
+  "Medicae Kit": "메디케 키트",
+  "Heavy Incinerator": "헤비 인시너레이터",
+  "Reinforced Drop Pods": "드랍 포드 보강",
+  "Improved Concealment": "은폐 강화",
+  "Rites of Veterancy": "숙련의 의식",
+  "Walker Fortitude": "워커 내구력",
+  "Razorback": "레이저백",
+  "Quicksilver": "퀵실버",
+  "Armed Drop Pods": "드랍 포드 무장",
+  "Blessed Hull Plating I": "축복받은 선체 장갑판 I",
+  "Blessed Hull Plating II": "축복받은 선체 장갑판 II",
+  "Rites of Purity": "정화의 의식",
+  "Fire on the Advance": "전진 사격",
+  "Warding Fields": "수호 역장",
+  "Reinforced Wargear": "워기어 보강",
+  "Reinforced Wargear II": "워기어 보강 II",
+  "Blessed Sarcophagus I": "축복받은 석관 I",
+  "Blessed Sarcophagus II": "축복받은 석관 II",
+  "Grey Knight Dreadnought": "그레이 나이트 드레드노트",
+  "Generator Output I": "발전기 출력 I",
+  "Generator Output II": "발전기 출력 II",
+  "Generator Output III": "발전기 출력 III",
+  "Expanded Reserves": "예비대 확장",
+  "Death Cult Assassins": "데스 컬트 어쌔신",
+  "Interceptor Squad": "인터셉터 분대",
+  "Librarium": "라이브러리움",
+  "Plasma Generator": "플라스마 발전기",
+  "Prognostication": "예언",
+  "Swift Capture": "신속한 점령",
+  "Swift Capture II": "신속한 점령 II",
+  "Plasma Conduits I": "플라스마 도관 I",
+  "Plasma Conduits II": "플라스마 도관 II",
+  "Plasma Conduits III": "플라스마 도관 III",
+  "Rapid Reserves": "신속한 예비대",
+  "Land Raider": "랜드 레이더",
+  "Listening Post": "청음 초소",
+  "Grey Knight Squad": "그레이 나이트 분대",
+  "Teleportarium": "텔레포타리움",
+  "Purifier Squad": "퓨리파이어 분대",
+  "Acolyte Marksmen": "애콜라이트 저격병",
+  "Grey Knight Terminators": "그레이 나이트 터미네이터",
+  "Grey Knight Barracks": "그레이 나이트 병영",
+  "Machine Shrine": "기계 성소",
+  "Hall of Champions": "챔피언의 전당",
+  "Heavy Bolter Turret": "헤비 볼터 터렛",
+  "Inquisitorial Bunker": "이단심문소 벙커",
+  "Titan's Charge": "타이탄의 돌격",
+  "Inquisitorial Storm Troopers": "이단심문소 스톰 트루퍼",
+  "Incinerator Squad": "인시너레이터 분대",
+  "Land Speeder Tempests": "랜드 스피더 템페스트",
+  "Dreadknight": "드레드나이트",
+  "Power Node": "전력 노드",
+  "Justicars": "저스티카",
+  "Purgation Squad": "퍼게이션 분대",
+  "Inquisitorial Stronghold": "이단심문소 요새",
+  "Lodge Destructio": "로지 데스트룩티오",
+  "Lodge Investigatio": "로지 인베스티가티오",
+  "Lodge Invocatio": "로지 인보카티오",
+  "Lodge Magister": "로지 마기스테르",
+  "Lodge Pactis": "로지 팍티스",
+  "Lodge Purificatio": "로지 푸리피카티오",
+  "Lodge Sanctitia": "로지 상크티티아",
+  "Lodge Sapiens": "로지 사피엔스",
+  "Storm Trooper": "스톰 트루퍼",
+  "Storm Sergeant": "스톰 서전트",
+  "Grey Knight": "그레이 나이트",
+  "Justicar": "저스티카",
+  "Interceptor": "인터셉터",
+  "Purgation": "퍼게이션",
+  "Death Cultist": "데스 컬티스트",
+  "Purifier": "퓨리파이어",
+  "Marksman": "저격병",
+  "Terminator": "터미네이터",
+  "Terminator Psycannon": "터미네이터 사이캐논",
+  "Terminator Incinerator": "터미네이터 인시너레이터",
+  "Terminator Justicar": "터미네이터 저스티카",
+  "Dreadnought": "드레드노트",
+  "Land Speeder": "랜드 스피더",
+  "Grandmaster": "그랜드 마스터",
+  "Inquisitor": "인퀴지터",
+  "Librarian": "라이브러리안",
+  "Chaplain": "채플린",
+  "Headquarters": "본부",
+  "Barracks": "병영",
+  "Hall": "전당",
+  "Teleporter": "순간이동기",
+  "Generator": "발전기",
+  "Powernode": "전력 노드",
+  "Turret": "터렛",
+  "Bunker": "벙커",
+  "Grey Knight Psycannon": "그레이 나이트 사이캐논",
+  "Justicar Hammer": "저스티카 해머",
+  "Interceptor Hammer": "인터셉터 해머",
+  "Dreadnought Plasma": "드레드노트 플라스마",
+  "Dreadknight Incinerator": "드레드나이트 인시너레이터",
+  "Inquisitor Plasma": "인퀴지터 플라스마",
+  "Grandmaster Greatsword": "그랜드 마스터 그레이트소드",
+  "Turret Missile": "터렛 미사일"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "이단심문소 요새"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 헤비 볼터로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>징발 자원을 제공함</indent>\n• <indent=3%>적 점령을 방지함</indent>\n• <indent=3%>트윈 라스캐논으로 무장함</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "그레이 나이트 병영"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "그레이 나이트 병영"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "기계 성소"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "기계 성소"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "챔피언의 전당"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "챔피언의 전당"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "텔레포타리움"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "라이브러리움"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "이단심문소 벙커"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "이단심문소 벙커"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "헤비 볼터 터렛"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "헤비 볼터 터렛"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "업그레이드된 건물 필요: 챔피언의 전당"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "그레이 나이트 병영 건설"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "기계 성소 건설"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "챔피언의 전당 건설"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "건설 시 그레이 나이트 정예병을 생산할 수 있습니다"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "텔레포타리움 건설"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "라이브러리움 건설"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "연구 가능: 그레이 나이트 병영"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "연구 가능: 그레이 나이트 병영"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "연구 가능: 기계 성소"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "연구 가능: 기계 성소"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "연구 가능: 챔피언의 전당"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "연구 가능: 챔피언의 전당"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "연구 가능: 라이브러리움"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "업그레이드 가능: 그레이 나이트 병영"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "업그레이드 가능: 기계 성소"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "업그레이드 가능: 챔피언의 전당"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "챔피언의 전당에서 생산되는 유닛이 주는 피해량이 증가합니다."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "랜드 스피더 템페스트가 주는 근접 피해량이 증가합니다."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "그레이 나이트 터미네이터의 생산 시간과 예비대 생산 시간이 대폭 감소합니다."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "챔피언의 전당에서 생산되는 유닛의 경험치 획득량이 증가합니다."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "그레이 나이트 병영에서 생산되는 유닛의 생산 시간이 감소합니다."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "텔레포타리움의 최대 수용 인원이 증가합니다."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "예비대와 텔레포타리움에서 나오는 유닛의 배치 시간이 감소합니다.\n\n이단심문소 요새의 범위 밖에 있는 구조물의 추가 배치 시간이 사라집니다."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "다음 유닛의 장갑이 증가합니다.\n• <indent=3%>이단심문소 스톰 트루퍼</indent>\n• <indent=3%>그레이 나이트 분대</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "다음 유닛의 불침 방호가 증가합니다.\n• <indent=3%>그레이 나이트 드레드노트</indent>\n• <indent=3%>레이저백과 프레데터</indent>\n• <indent=3%>랜드 레이더</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>이단심문소 스톰 트루퍼</indent>\n• <indent=3%>애콜라이트 저격병</indent>\n• <indent=3%>드레드나이트</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "청음 초소와 차량의 최대 체력이 증가합니다."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "그레이 나이트 병영과 챔피언의 전당에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다.\n\n다음 유닛에는 적용되지 않습니다.\n• <indent=3%>그레이 나이트 드레드노트</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "기계 성소에서 생산되는 모든 유닛이 숙련도 레벨 1로 시작합니다."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "다음 유닛의 최대 체력이 증가합니다.\n• <indent=3%>드레드나이트</indent>\n• <indent=3%>그레이 나이트 드레드노트</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "개인 순간이동기"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "정화의 화염"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "파편 발사기"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "재가 획득량이 증가합니다."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "이단심문소 스톰 트루퍼 통신기"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "작열 사격"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "파편 발사기"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "모든 그레이 나이트 유닛이 주는 피해량이 증가하고 받는 피해량이 감소합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "재가 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "플라스마 피스톨: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "플라스마 피스톨: 과충전"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "처형 사격"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "파편 발사기"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "스톰레이븐이 대상 지점을 폭격하여 범위 내에 있는 모든 대상에게 피해를 줍니다."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "대상 지점에 그레이 나이트 터미네이터를 배치합니다."
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "유닛이 전투를 통해 경험치를 획득합니다. 경험치가 일정 수치에 도달하면 숙련도를 얻습니다.\n\n숙련도 레벨이 오를 때마다 유닛의 최대 체력이 증가합니다.\n\n그레이 나이트 유닛은 숙련도 레벨이 오를 때마다 주는 피해량도 증가합니다."
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "그레이 나이트 숙련도"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "데스 컬트 어쌔신"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "데스 컬트 어쌔신"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "퓨리파이어 분대"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "브라더 캡틴"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "그레이 나이트 라이브러리안"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "그레이 나이트 드레드노트"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "그레이 나이트 드레드노트"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "애콜라이트 저격병"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "애콜라이트 저격병"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "퍼게이션 분대"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "레이저백"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "프레데터"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "이단심문소 스톰 트루퍼"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "그레이 나이트 분대"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "그레이 나이트 분대"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "드레드나이트"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "드레드나이트"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "랜드 스피더 템페스트"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "인퀴지터 로드"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "랜드 레이더"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "랜드 레이더"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "그랜드 마스터"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "그랜드 마스터"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "그랜드 마스터"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "그레이 나이트 터미네이터"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>해당 유닛의 장비를 업그레이드함</indent>\n• <indent=3%>최대 체력이 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>개인 순간이동기</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "정화의 화염"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "<b>정화의 화염</b> 능력을 <b>정화의 화염: 워프 번개</b>로 업그레이드합니다. 효과 범위가 증가합니다."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "파편 발사기"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>엄폐물과 주둔지를 무시함</indent>\n\n능력 부여:\n• <indent=3%><b>파편 발사기</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>중장갑을 상대로 좋음</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 과충전</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "재가 획득량이 증가합니다."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "이단심문소 스톰 트루퍼 통신기"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>분대원 하나의 무장을 교체함</indent>\n• <indent=3%>중장갑을 상대로 좋음</indent>\n\n능력 부여:\n• <indent=3%><b>작열 사격</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "파편 발사기"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "청음 초소 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "청음 초소 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "청음 초소 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "재가 획득량과 모든 유닛이 주는 모든 피해량이 증가합니다."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>긴 사정거리</indent>\n\n능력 부여:\n• <indent=3%><b>처형 사격</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>이동 속도가 증가함</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 피스톨: 과충전</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "플라스마 발전기"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "애콜라이트 저격병, 드레드나이트 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "레이저백, 랜드 레이더 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "그레이 나이트 터미네이터, 그레이 나이트 드레드노트 및 추가 연구를 잠금 해제합니다."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "파편 발사기"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>장갑을 상대로 좋음</indent>\n• <indent=3%>광역 피해를 줌</indent>\n\n능력 부여:\n• <indent=3%><b>플라스마 과충전</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "플라스마 과충전"
+  ]
+ }
+}

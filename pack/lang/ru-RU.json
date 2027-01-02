@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into ru-RU, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "Инквизиция",
+  "Grand Master": "Великий магистр",
+  "Terminator-armoured lord of the Grey Knights.": "Повелитель Серых Рыцарей в терминаторских доспехах.",
+  "Inquisitor Lord": "Лорд-инквизитор",
+  "Daemonhunter with a retinue.": "Охотник на демонов со свитой.",
+  "Grey Knight Librarian": "Библиарий Серых Рыцарей",
+  "Battle psyker.": "Боевой псайкер.",
+  "Brother-Captain": "Брат-капитан",
+  "Leads the strike force from the front.": "Ведет ударную группу, сражаясь в первых рядах.",
+  "Supreme Grand Master": "Верховный великий магистр",
+  "First among the Grey Knights, called from Titan at need.": "Первый среди Серых Рыцарей, призываемый с Титана в час нужды.",
+  "Sanction": "Санкция",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "Дается за уничтожение героев, техники и монстров, а также за труды либрариума.",
+  "Purging Heat": "Очищающий жар",
+  "Deals more damage and pierces armour better for a duration.": "На время увеличивает наносимый урон и бронебойность.",
+  "Flamer Infantry": "Огнемётная пехота",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Хорошо показывают себя на близкой дистанции.</indent>\n• <indent=3%>Сжигает целые отделения.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>",
+  "Psyk-out Grenades": "Антипсайкерские гранаты",
+  "Marked as Heretic": "Отмечен как еретик",
+  "Redeployment Time": "Время повторного развертывания",
+  "Commander": "Командир",
+  "Hot-shot Volley": "Усиленный лазерный залп",
+  "Psybolt Volley": "Залп псиболтов",
+  "Perfect Stroke": "Идеальный удар",
+  "Purifying Fire": "Очищающий огонь",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Враги поблизости постоянно теряют здоровье и броню. Эффект нескольких таких боевых единиц не складывается.",
+  "Steady Aim": "Твердая рука",
+  "Braced Fire": "Огонь с упора",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "На время увеличивает скорострельность и бронебойность. При этом сильно замедляет передвижение.",
+  "Teleport Strike": "Телепортационный удар",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Исчезает и появляется в указанном месте в пределах области действия. Прикрепленный командир остается на месте.",
+  "Psychic Shockwave": "Психическая ударная волна",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Высвобождает волну психической силы, нанося урон по области вокруг шагохода и на время выводя из строя вражескую технику.",
+  "Smoke Launchers": "Дымовые гранатометы",
+  "Takes less damage for a duration.": "На время снижает получаемый урон.",
+  "Aegis of Titan": "Эгида Титана",
+  "Inquisition units nearby deal more damage and take less damage.": "Боевые единицы Инквизиции поблизости наносят больше урона и получают меньше урона.",
+  "Personal Teleporter": "Личный телепортер",
+  "Crushing Stride": "Сокрушительная поступь",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Совершает рывок в указанное место, нанося урон врагам на пути и сбивая их с ног.",
+  "Increases damage dealt by units in range for a duration.": "На время увеличивает урон, наносимый боевыми единицами в области действия.",
+  "Increases damage dealt by the Commander.": "Увеличивает наносимый командиром урон.",
+  "Reports to the Ordo": "Доклады Ордо",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Превращает боевую единицу в отделение перехватчиков.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Личный телепортер</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Невидимость на расстоянии.</indent>\n• <indent=3%>Могут стать перехватчиками.</indent>",
+  "Teleport Infantry": "Телепортирующаяся пехота",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Хорошо показывает себя в ближнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Может телепортироваться.</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Очень эффективны в ближнем бою.</indent>\n• <indent=3%>Эффективен против всех целей.</indent>\n• <indent=3%>Сжигает врагов поблизости.</indent>",
+  "Fast Skimmers": "Быстрые скиммеры",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Хорошо показывает себя в дальнем бою.</indent>\n• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Очень высокая мобильность.</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Неудержим в ближнем бою.</indent>\n• <indent=3%>Усиливает боевые единицы поблизости.</indent>\n• <indent=3%>Очень высокая прочность.</indent>",
+  "Frag Launchers": "Осколочные гранатометы",
+  "Swift Terminator Muster": "Быстрый сбор терминаторов",
+  "Plasma Overcharge": "Перегрузка плазмы",
+  "Master Strategist": "Мастер стратегии",
+  "Searing Shot": "Опаляющий выстрел",
+  "Inquisitor's Retinue": "Свита инквизитора",
+  "Skyfire Missile Pod": "Ракетный блок «Небесный огонь»",
+  "Grand Master's Guard": "Гвардия великого магистра",
+  "Retinue: Covert": "Свита: Под прикрытием",
+  "Guard: Warded": "Стража: Под оберегом",
+  "Psyk-out Charge": "Антипсайкерский заряд",
+  "Executioner Shot": "Выстрел палача",
+  "Psybolt Storm Bolter": "Псиболтный штормовой болтер",
+  "Cult Leader: Blade and Plasma Pistol": "Лидер культа: Клинок и плазменный пистолет",
+  "Justicar: Falchion and Plasma Pistol": "Юстикар: Фальшион и плазменный пистолет",
+  "Leader: Hot-shot Carbine": "Предводитель: Усиленный лазкарабин",
+  "Improved Executioner Shot": "Улучшенный выстрел палача",
+  "Plasma Pistol: Overcharge": "Плазменный пистолет: Перегрузка",
+  "Justicar: Force Sword": "Юстикар: Психосиловой меч",
+  "Refuse to Fall": "Отказ от смерти",
+  "Librarian's Force Sword": "Психосиловой меч библиария",
+  "Sanctuary: Hammerhand": "Убежище: Рука-молот",
+  "Brother-Captain's Squad": "Отделение брата-капитана",
+  "Aura of Sanctity": "Аура святости",
+  "Marksman Storm Bolters": "Штормовые болтеры меткого стрелка",
+  "Master-crafted Bolt Pistol": "Мастерский болт-пистолет",
+  "Emergency Teleport Reserve": "Резерв экстренной телепортации",
+  "Sanctuary": "Убежище",
+  "Field Medicae": "Полевой медикэ",
+  "Justicar: Daemon Hammer": "Юстикар: Молот демоноборца",
+  "Nemesis Daemon Hammer": "Молот демоноборца «Немезида»",
+  "Purging Flame: Warp Lightning": "Очищающее пламя: Варп-молния",
+  "Inquisitorial Plasma Pistol": "Плазменный пистолет Инквизиции",
+  "Inquisitorial Bolt Pistol": "Болт-пистолет Инквизиции",
+  "Unyielding Resolve": "Непреклонная решимость",
+  "Rites of Battle": "Обряды битвы",
+  "Aegis": "Эгида",
+  "Cult Leader: Digital Laser": "Лидер культа: Дигитальный лазер",
+  "Justicar: Daemon Hammer and Psybolts": "Юстикар: Молот демоноборца и псиболты",
+  "Justicar: Force Sword and Plasma Pistol": "Юстикар: Психосиловой меч и плазменный пистолет",
+  "Brotherhood Banner": "Знамя братства",
+  "Nemesis Force Sword": "Психосиловой меч «Немезида»",
+  "Blessed Promethium": "Благословенный прометий",
+  "Terror of the Unclean": "Ужас нечистых",
+  "Cult Leader: Digital Flamer": "Лидер культа: Дигитальный огнемёт",
+  "Justicar: Force Sword and Incinerator": "Юстикар: Психосиловой меч и испепелитель",
+  "Swift Charge": "Стремительный рывок",
+  "Purging Flame": "Очищающее пламя",
+  "Assault Cannon": "Штурмовая пушка",
+  "Heavy Plasma Cannon": "Тяжелая плазменная пушка",
+  "Rapid-fire Storm Bolters": "Скорострельные штормовые болтеры",
+  "Twin Lascannons": "Спаренные лазпушки",
+  "Rites of Warding": "Обряды защиты",
+  "Rites of Wrath": "Обряды гнева",
+  "Nemesis Greatsword": "Двуручный меч «Немезида»",
+  "Sanctified Fury": "Освященная ярость",
+  "Hammerhand": "Рука-молот",
+  "Cult Leader: Hammer and Bolt Pistol": "Лидер культа: Молот и болт-пистолет",
+  "Cult Leader: Power Blade and Bolt Pistol": "Лидер культа: Силовой клинок и болт-пистолет",
+  "Justicar: Daemon Hammer and Storm Bolter": "Юстикар: Молот демоноборца и штормовой болтер",
+  "Justicar: Force Sword and Storm Bolter": "Юстикар: Психосиловой меч и штормовой болтер",
+  "Psycannon": "Псипушка",
+  "Missile Launcher": "Ракетная установка",
+  "Warded Plate": "Доспехи с оберегами",
+  "Wrath of the Wounded": "Гнев раненого",
+  "Incinerators": "Испепелители",
+  "Gatling Psilencer": "Роторный псайленсер",
+  "Listening Post Reinforcement": "Укрепление поста прослушивания",
+  "Heavy Flamer Mount": "Установка тяжелого огнемёта",
+  "Fortified Emplacements I": "Укрепленные огневые точки I",
+  "Fortified Emplacements II": "Укрепленные огневые точки II",
+  "Hardened Listening Posts I": "Укрепленные посты прослушивания I",
+  "Hardened Listening Posts II": "Укрепленные посты прослушивания II",
+  "Hardened Listening Posts III": "Укрепленные посты прослушивания III",
+  "Veteran Crews": "Экипажи-ветераны",
+  "Holocaust": "Всесожжение",
+  "Acolyte Marksmen Reinforcements": "Подкрепление: аколиты-стрелки",
+  "Terminators from Titan": "Терминаторы с Титана",
+  "Call the Interceptors": "Призвать перехватчиков",
+  "Purging Flame: Stunning Blast": "Очищающее пламя: Оглушающий взрыв",
+  "Heavy Psycannon": "Тяжелая псипушка",
+  "Listening Post Upgrade I": "Улучшение поста прослушивания I",
+  "Listening Post Upgrade II": "Улучшение поста прослушивания II",
+  "Reinforced Bastions": "Усиленные бастионы",
+  "Blessed Armour I": "Благословенная броня I",
+  "Blessed Armour II": "Благословенная броня II",
+  "Blessed Armour III": "Благословенная броня III",
+  "Strafing Runs": "Атаки на бреющем полете",
+  "Word of the Emperor": "Слово Императора",
+  "Covert Operatives": "Тайные оперативники",
+  "Consecrated Armaments": "Освященное вооружение",
+  "Consecrated Armaments II": "Освященное вооружение II",
+  "Consecrated Armaments III": "Освященное вооружение III",
+  "Trials of the Champions": "Испытания чемпионов",
+  "Strike Force Armour": "Броня ударной группы",
+  "Rapid Muster": "Быстрый сбор",
+  "Brotherhood Unbroken": "Несокрушимое братство",
+  "Orbital Bombardment": "Орбитальная бомбардировка",
+  "Auspex Scan": "Сканирование ауспексом",
+  "Land Speeder Tempests Reinforcements": "Подкрепление: лэндспидеры «Темпест»",
+  "Grey Knight Barracks Upgrade": "Улучшение казармы Серых Рыцарей",
+  "Machine Shrine Upgrade": "Улучшение святилища машин",
+  "Hall of Champions Upgrade": "Улучшение зала чемпионов",
+  "Incinerator": "Испепелитель",
+  "Expanded Teleportarium": "Расширенный телепортариум",
+  "Stormraven Strike": "Удар «Штормового ворона»",
+  "Psychic Scrying": "Психическое прозрение",
+  "Righteous Charge": "Праведный натиск",
+  "Hot-shot Long-las": "Усиленный лонг-лаз",
+  "Teleport Reserve": "Резерв телепортации",
+  "Predator": "«Хищник»",
+  "Psychic Ward": "Психический оберег",
+  "Medicae Kit": "Набор медикэ",
+  "Heavy Incinerator": "Тяжелый испепелитель",
+  "Reinforced Drop Pods": "Укрепленные десантные капсулы",
+  "Improved Concealment": "Улучшенная маскировка",
+  "Rites of Veterancy": "Обряды ветеранства",
+  "Walker Fortitude": "Стойкость шагоходов",
+  "Razorback": "«Рейзорбэк»",
+  "Quicksilver": "Ртуть",
+  "Armed Drop Pods": "Вооруженные десантные капсулы",
+  "Blessed Hull Plating I": "Благословенная обшивка корпуса I",
+  "Blessed Hull Plating II": "Благословенная обшивка корпуса II",
+  "Rites of Purity": "Обряды чистоты",
+  "Fire on the Advance": "Огонь в наступлении",
+  "Warding Fields": "Защитные поля",
+  "Reinforced Wargear": "Усиленное снаряжение",
+  "Reinforced Wargear II": "Усиленное снаряжение II",
+  "Blessed Sarcophagus I": "Благословенный саркофаг I",
+  "Blessed Sarcophagus II": "Благословенный саркофаг II",
+  "Grey Knight Dreadnought": "Дредноут Серых Рыцарей",
+  "Generator Output I": "Мощность генератора I",
+  "Generator Output II": "Мощность генератора II",
+  "Generator Output III": "Мощность генератора III",
+  "Expanded Reserves": "Расширенные резервы",
+  "Death Cult Assassins": "Ассасины культа Смерти",
+  "Interceptor Squad": "Отделение перехватчиков",
+  "Librarium": "Либрариум",
+  "Plasma Generator": "Плазменный генератор",
+  "Prognostication": "Прорицание",
+  "Swift Capture": "Быстрый захват",
+  "Swift Capture II": "Быстрый захват II",
+  "Plasma Conduits I": "Плазменные каналы I",
+  "Plasma Conduits II": "Плазменные каналы II",
+  "Plasma Conduits III": "Плазменные каналы III",
+  "Rapid Reserves": "Ускоренные резервы",
+  "Land Raider": "«Лэнд рейдер»",
+  "Listening Post": "Пост прослушивания",
+  "Grey Knight Squad": "Отделение Серых Рыцарей",
+  "Teleportarium": "Телепортариум",
+  "Purifier Squad": "Отделение очистителей",
+  "Acolyte Marksmen": "Аколиты-стрелки",
+  "Grey Knight Terminators": "Терминаторы Серых Рыцарей",
+  "Grey Knight Barracks": "Казарма Серых Рыцарей",
+  "Machine Shrine": "Святилище машин",
+  "Hall of Champions": "Зал чемпионов",
+  "Heavy Bolter Turret": "Турель с тяжелым болтером",
+  "Inquisitorial Bunker": "Бункер Инквизиции",
+  "Titan's Charge": "Натиск Титана",
+  "Inquisitorial Storm Troopers": "Штурмовики Инквизиции",
+  "Incinerator Squad": "Отделение испепелителей",
+  "Land Speeder Tempests": "Лэндспидеры «Темпест»",
+  "Dreadknight": "Дредрыцарь",
+  "Power Node": "Энергетический узел",
+  "Justicars": "Юстикары",
+  "Purgation Squad": "Отделение карателей",
+  "Inquisitorial Stronghold": "Твердыня Инквизиции",
+  "Lodge Destructio": "Ложа Деструктио",
+  "Lodge Investigatio": "Ложа Инвестигатио",
+  "Lodge Invocatio": "Ложа Инвокатио",
+  "Lodge Magister": "Ложа Магистер",
+  "Lodge Pactis": "Ложа Пактис",
+  "Lodge Purificatio": "Ложа Пурификатио",
+  "Lodge Sanctitia": "Ложа Санктития",
+  "Lodge Sapiens": "Ложа Сапиенс",
+  "Storm Trooper": "Штурмовик",
+  "Storm Sergeant": "Сержант штурмовиков",
+  "Grey Knight": "Серый Рыцарь",
+  "Justicar": "Юстикар",
+  "Interceptor": "Перехватчик",
+  "Purgation": "Каратель",
+  "Death Cultist": "Ассасин культа Смерти",
+  "Purifier": "Очиститель",
+  "Marksman": "Меткий стрелок",
+  "Terminator": "Терминатор",
+  "Terminator Psycannon": "Терминатор с псипушкой",
+  "Terminator Incinerator": "Терминатор с испепелителем",
+  "Terminator Justicar": "Юстикар терминаторов",
+  "Dreadnought": "Дредноут",
+  "Land Speeder": "Лэндспидер",
+  "Grandmaster": "Великий магистр",
+  "Inquisitor": "Инквизитор",
+  "Librarian": "Библиарий",
+  "Chaplain": "Капеллан",
+  "Headquarters": "Штаб",
+  "Barracks": "Казарма",
+  "Hall": "Зал",
+  "Teleporter": "Телепортер",
+  "Generator": "Генератор",
+  "Powernode": "Энергетический узел",
+  "Turret": "Турель",
+  "Bunker": "Бункер",
+  "Grey Knight Psycannon": "Серый Рыцарь с псипушкой",
+  "Justicar Hammer": "Юстикар с молотом",
+  "Interceptor Hammer": "Перехватчик с молотом",
+  "Dreadnought Plasma": "Дредноут с плазменной пушкой",
+  "Dreadknight Incinerator": "Дредрыцарь с испепелителем",
+  "Inquisitor Plasma": "Инквизитор с плазменным пистолетом",
+  "Grandmaster Greatsword": "Великий магистр с двуручным мечом",
+  "Turret Missile": "Турель с ракетами"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "Твердыня Инквизиции"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренный тяжелый болтер.</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>Производит снабжение.</indent>\n• <indent=3%>Защищает от захвата врагом.</indent>\n• <indent=3%>Имеет спаренную лазпушку.</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "Казарма Серых Рыцарей"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "Казарма Серых Рыцарей"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "Святилище машин"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "Святилище машин"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "Зал чемпионов"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "Зал чемпионов"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Телепортариум"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "Либрариум"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "Бункер Инквизиции"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "Бункер Инквизиции"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Турель с тяжелым болтером"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Турель с тяжелым болтером"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "Требуется улучшенное строение: Зал чемпионов"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "Постройте казарму Серых Рыцарей"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "Постройте святилище машин"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "Постройте зал чемпионов"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "Здесь можно производить элиту Серых Рыцарей"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Постройте телепортариум"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "Постройте либрариум"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "Доступно исследование: Казарма Серых Рыцарей"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "Доступно исследование: Казарма Серых Рыцарей"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "Доступно исследование: Святилище машин"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "Доступно исследование: Святилище машин"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "Доступно исследование: Зал чемпионов"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "Доступно исследование: Зал чемпионов"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "Доступно исследование: Либрариум"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "Доступно улучшение: Казарма Серых Рыцарей"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "Доступно улучшение: Святилище машин"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "Доступно улучшение: Зал чемпионов"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "Увеличивает урон, наносимый боевыми единицами из залов чемпионов."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "Увеличивает урон, наносимый лэндспидерами «Темпест» в ближнем бою."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "Значительно сокращает время производства терминаторов Серых Рыцарей, в том числе в резерве."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "Увеличивает количество опыта, получаемого боевыми единицами из залов чемпионов."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "Сокращает время производства боевых единиц из казармы Серых Рыцарей."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Увеличивает максимальную вместимость телепортариумов."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "Сокращает время развертывания боевых единиц из резерва и телепортариума.\n\nОтменяет дополнительное время развертывания строений за пределами области действия твердыни Инквизиции."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "Увеличивает броню боевых единиц:\n• <indent=3%>Штурмовики Инквизиции</indent>\n• <indent=3%>Отделение Серых Рыцарей</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "Увеличивает «Спасительную неуязвимость» боевых единиц:\n• <indent=3%>Дредноут Серых Рыцарей</indent>\n• <indent=3%>«Рейзорбэк» и «Хищник»</indent>\n• <indent=3%>«Лэнд рейдер»</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Штурмовики Инквизиции</indent>\n• <indent=3%>Аколиты-стрелки</indent>\n• <indent=3%>Дредрыцарь</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Увеличивает максимальное здоровье постов прослушивания и техники."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "Все боевые единицы из казармы Серых Рыцарей и залов чемпионов начинают с 1 уровнем ветеранства.\n\nНе распространяется на:\n• <indent=3%>Дредноут Серых Рыцарей</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "Все боевые единицы из святилищ машин начинают с 1 уровнем ветеранства."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "Увеличивает максимальное здоровье боевых единиц:\n• <indent=3%>Дредрыцарь</indent>\n• <indent=3%>Дредноут Серых Рыцарей</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "Личный телепортер"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "Очищающее пламя"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Осколочные гранатометы"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "Увеличивает поступление санкции."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "Комплекс связи штурмовиков Инквизиции"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Опаляющий выстрел"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Осколочные гранатометы"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "Увеличивает наносимый и снижает получаемый урон всех боевых единиц Серых Рыцарей."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "Увеличивает поступление санкции и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Плазменный пистолет: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Плазменный пистолет: Перегрузка"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Выстрел палача"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Осколочные гранатометы"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "«Штормовой ворон» бомбит указанное место, нанося урон всем целям в области поражения."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "Телепортирует в указанное место терминаторов Серых Рыцарей."
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "Боевые единицы получают опыт в бою. Ветеранство присваивается при достижении определенного количества опыта.\n\nКаждый уровень ветеранства увеличивает максимальное здоровье боевой единицы.\n\nКаждый уровень ветеранства также увеличивает урон, наносимый боевыми единицами Серых Рыцарей."
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "Ветеранство Серых Рыцарей"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "Ассасины культа Смерти"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "Ассасины культа Смерти"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "Отделение очистителей"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "Брат-капитан"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "Библиарий Серых Рыцарей"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "Дредноут Серых Рыцарей"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "Дредноут Серых Рыцарей"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "Аколиты-стрелки"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "Аколиты-стрелки"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "Отделение карателей"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "«Рейзорбэк»"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "«Хищник»"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "Штурмовики Инквизиции"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "Отделение Серых Рыцарей"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "Отделение Серых Рыцарей"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "Дредрыцарь"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "Дредрыцарь"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "Лэндспидеры «Темпест»"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "Лорд-инквизитор"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "«Лэнд рейдер»"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "«Лэнд рейдер»"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "Великий магистр"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "Великий магистр"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "Великий магистр"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "Терминаторы Серых Рыцарей"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>Улучшает экипировку боевой единицы.</indent>\n• <indent=3%>Увеличивает максимальную прочность.</indent>\n\nДает способность:\n• <indent=3%><b>Личный телепортер</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "Очищающее пламя"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "Улучшает способность <b>«Очищающее пламя»</b> до <b>«Очищающее пламя: Варп-молния»</b>. Увеличивает область действия."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Осколочные гранатометы"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Игнорирует укрытия и гарнизоны.</indent>\n\nДает способность:\n• <indent=3%><b>Осколочные гранатометы</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Эффективен против тяжелой брони.</indent>\n• <indent=3%>Эффективен против техники.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "Увеличивает поступление санкции."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "Комплекс связи штурмовиков Инквизиции"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Заменяет оружие бойца.</indent>\n• <indent=3%>Эффективен против тяжелой брони.</indent>\n\nДает способность:\n• <indent=3%><b>Опаляющий выстрел</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Осколочные гранатометы"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Пост прослушивания I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Пост прослушивания II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Пост прослушивания III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "Увеличивает поступление санкции и весь урон, наносимый всеми боевыми единицами."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Эффективны против пехоты.</indent>\n• <indent=3%>Высокая дальность.</indent>\n\nДает способность:\n• <indent=3%><b>Выстрел палача</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Эффективен против техники.</indent>\n• <indent=3%>Увеличивает скорость передвижения.</indent>\n\nДает способность:\n• <indent=3%><b>Плазменный пистолет: Перегрузка</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Плазменный генератор"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "Открывает аколитов-стрелков, дредрыцарей и дополнительные исследования."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "Открывает «Рейзорбэки», «Лэнд рейдеры» и дополнительные исследования."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "Открывает терминаторов Серых Рыцарей, дредноуты Серых Рыцарей и дополнительные исследования."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Осколочные гранатометы"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Эффективен против брони.</indent>\n• <indent=3%>Наносит урон по области.</indent>\n\nДает способность:\n• <indent=3%><b>Перегрузка плазмы</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Перегрузка плазмы"
+  ]
+ }
+}

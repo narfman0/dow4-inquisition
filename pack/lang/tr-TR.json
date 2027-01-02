@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into tr-TR, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "Engizisyon",
+  "Grand Master": "Büyük Üstat",
+  "Terminator-armoured lord of the Grey Knights.": "Gri Şövalyelerin Terminatör zırhlı efendisi.",
+  "Inquisitor Lord": "Engizitör Lort",
+  "Daemonhunter with a retinue.": "Maiyetiyle gelen iblis avcısı.",
+  "Grey Knight Librarian": "Gri Şövalye Kütüphaneci",
+  "Battle psyker.": "Savaş ruhsezeri.",
+  "Brother-Captain": "Birader Yüzbaşı",
+  "Leads the strike force from the front.": "Vurucu kuvveti ön saftan yönetir.",
+  "Supreme Grand Master": "Yüce Büyük Üstat",
+  "First among the Grey Knights, called from Titan at need.": "Gri Şövalyelerin birincisi, gerektiğinde Titan'dan çağrılır.",
+  "Sanction": "Yetki",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "Arındırmalar için verilir: yok edilen kahramanlar, araçlar, canavarlar ve Kütüphane'nin çalışmaları.",
+  "Purging Heat": "Arındıran Hararet",
+  "Deals more damage and pierces armour better for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha iyi deler.",
+  "Flamer Infantry": "Alevsaçanlı Piyade",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>",
+  "Psyk-out Grenades": "Ruhkesen El Bombaları",
+  "Marked as Heretic": "Sapkın Damgası",
+  "Redeployment Time": "Yeniden Konuşlandırma Süresi",
+  "Commander": "Komutan",
+  "Hot-shot Volley": "Yüksek Atımlı Salvo",
+  "Psybolt Volley": "Ruhsezi Bulonu Salvosu",
+  "Perfect Stroke": "Kusursuz Vuruş",
+  "Purifying Fire": "Arındırıcı Ateş",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "Yakındaki düşmanlar sürekli can ve zırh kaybeder. Bu kabiliyete sahip birden fazla birim bir kez sayılır.",
+  "Steady Aim": "Sabit Nişan",
+  "Braced Fire": "Destekli Ateş",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "Bir süreliğine daha hızlı ateş eder ve zırhı daha iyi deler. Bu sırada çok daha yavaş hareket eder.",
+  "Teleport Strike": "Işınlanma Saldırısı",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "Gözden kaybolur ve menzildeki hedef konumda belirir. Bağlı Komutan geride kalır.",
+  "Psychic Shockwave": "Ruhsezi Şok Dalgası",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "Yürüyücünün çevresine alan hasarı veren bir ruhsezi kuvveti dalgası salar ve düşman araçlarını bir süreliğine devre dışı bırakır.",
+  "Smoke Launchers": "Sis Bombası Atarlar",
+  "Takes less damage for a duration.": "Bir süreliğine daha az hasar alır.",
+  "Aegis of Titan": "Titan'ın Sayesi",
+  "Inquisition units nearby deal more damage and take less damage.": "Yakındaki Engizisyon birimleri daha fazla hasar verir ve daha az hasar alır.",
+  "Personal Teleporter": "Kişisel Işınlayıcı",
+  "Crushing Stride": "Ezen Adımlar",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "Hedef konuma hücum eder, çarptığı düşmanlara hasar verir ve onları yere serer.",
+  "Increases damage dealt by units in range for a duration.": "Menzildeki birimlerin verdiği hasarı bir süreliğine artırır.",
+  "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
+  "Reports to the Ordo": "Ordo'ya Raporlar",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Birimi Önleyici Mangasına dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kişisel Işınlayıcı</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Önleyicilere dönüşebilir</indent>",
+  "Teleport Infantry": "Işınlanan Piyade",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Işınlanabilir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki düşmanları yakar</indent>",
+  "Fast Skimmers": "Hızlı Süzülücüler",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi çok yüksektir</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte durdurulamaz</indent>\n• <indent=3%>Yakındaki birimleri güçlendirir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "Frag Launchers": "Parça Tesirli Bomba Atarlar",
+  "Swift Terminator Muster": "Süratli Terminatör İçtiması",
+  "Plasma Overcharge": "Plazma Aşırı Yüklemesi",
+  "Master Strategist": "Usta Stratejist",
+  "Searing Shot": "Kavuran Atış",
+  "Inquisitor's Retinue": "Engizitörün Maiyeti",
+  "Skyfire Missile Pod": "Gök Ateşi Füze Kapsülü",
+  "Grand Master's Guard": "Büyük Üstadın Muhafızları",
+  "Retinue: Covert": "Maiyet: Gizli",
+  "Guard: Warded": "Muhafızlar: Tılsımlı",
+  "Psyk-out Charge": "Ruhkesen Patlayıcı",
+  "Executioner Shot": "Cellat Atışı",
+  "Psybolt Storm Bolter": "Ruhsezi Bulonlu Yel Bulonatarı",
+  "Cult Leader: Blade and Plasma Pistol": "Tarikat Lideri: Kılıç ve Plazma Tabancası",
+  "Justicar: Falchion and Plasma Pistol": "Jüstikar: Pala ve Plazma Tabancası",
+  "Leader: Hot-shot Carbine": "Lider: Yüksek Atımlı Karabina",
+  "Improved Executioner Shot": "Geliştirilmiş Cellat Atışı",
+  "Plasma Pistol: Overcharge": "Plazma Tabancası: Aşırı Yükleme",
+  "Justicar: Force Sword": "Jüstikar: Kuvvet Kılıcı",
+  "Refuse to Fall": "Düşmeyi Reddet",
+  "Librarian's Force Sword": "Kütüphanecinin Kuvvet Kılıcı",
+  "Sanctuary: Hammerhand": "Kutsal Sığınak: Çekiç Eli",
+  "Brother-Captain's Squad": "Birader Yüzbaşının Mangası",
+  "Aura of Sanctity": "Kutsallık Aurası",
+  "Marksman Storm Bolters": "Nişancı Yel Bulonatarları",
+  "Master-crafted Bolt Pistol": "Usta İşi Bulon Tabancası",
+  "Emergency Teleport Reserve": "Acil Işınlanma İhtiyatı",
+  "Sanctuary": "Kutsal Sığınak",
+  "Field Medicae": "Saha Sıhhiyesi",
+  "Justicar: Daemon Hammer": "Jüstikar: İblis Çekici",
+  "Nemesis Daemon Hammer": "Nemesis İblis Çekici",
+  "Purging Flame: Warp Lightning": "Arındıran Alev: Warp Yıldırımı",
+  "Inquisitorial Plasma Pistol": "Engizisyon Plazma Tabancası",
+  "Inquisitorial Bolt Pistol": "Engizisyon Bulon Tabancası",
+  "Unyielding Resolve": "Boyun Eğmez Kararlılık",
+  "Rites of Battle": "Savaş Ritüeli",
+  "Aegis": "Saye",
+  "Cult Leader: Digital Laser": "Tarikat Lideri: Parmak Lazeri",
+  "Justicar: Daemon Hammer and Psybolts": "Jüstikar: İblis Çekici ve Ruhsezi Bulonları",
+  "Justicar: Force Sword and Plasma Pistol": "Jüstikar: Kuvvet Kılıcı ve Plazma Tabancası",
+  "Brotherhood Banner": "Kardeşlik Sancağı",
+  "Nemesis Force Sword": "Nemesis Kuvvet Kılıcı",
+  "Blessed Promethium": "Kutsanmış Prometyum",
+  "Terror of the Unclean": "Murdarların Korkusu",
+  "Cult Leader: Digital Flamer": "Tarikat Lideri: Parmak Alevsaçanı",
+  "Justicar: Force Sword and Incinerator": "Jüstikar: Kuvvet Kılıcı ve Yakıcı",
+  "Swift Charge": "Süratli Hücum",
+  "Purging Flame": "Arındıran Alev",
+  "Assault Cannon": "Taarruz Topu",
+  "Heavy Plasma Cannon": "Ağır Plazma Topu",
+  "Rapid-fire Storm Bolters": "Seri Atışlı Yel Bulonatarları",
+  "Twin Lascannons": "İkiz Laztoplar",
+  "Rites of Warding": "Koruma Ritüelleri",
+  "Rites of Wrath": "Gazap Ritüelleri",
+  "Nemesis Greatsword": "Nemesis Büyük Kılıcı",
+  "Sanctified Fury": "Kutsanmış Öfke",
+  "Hammerhand": "Çekiç Eli",
+  "Cult Leader: Hammer and Bolt Pistol": "Tarikat Lideri: Çekiç ve Bulon Tabancası",
+  "Cult Leader: Power Blade and Bolt Pistol": "Tarikat Lideri: Güç Kılıcı ve Bulon Tabancası",
+  "Justicar: Daemon Hammer and Storm Bolter": "Jüstikar: İblis Çekici ve Yel Bulonatarı",
+  "Justicar: Force Sword and Storm Bolter": "Jüstikar: Kuvvet Kılıcı ve Yel Bulonatarı",
+  "Psycannon": "Ruhsezi Topu",
+  "Missile Launcher": "Füzeatar",
+  "Warded Plate": "Tılsımlı Zırh",
+  "Wrath of the Wounded": "Yaralıların Gazabı",
+  "Incinerators": "Yakıcılar",
+  "Gatling Psilencer": "Gatling Ruhsusturan",
+  "Listening Post Reinforcement": "Dinleme Karakolu Takviyesi",
+  "Heavy Flamer Mount": "Ağır Alevsaçan Montajı",
+  "Fortified Emplacements I": "Tahkim Edilmiş Mevziler I",
+  "Fortified Emplacements II": "Tahkim Edilmiş Mevziler II",
+  "Hardened Listening Posts I": "Sağlamlaştırılmış Dinleme Karakolları I",
+  "Hardened Listening Posts II": "Sağlamlaştırılmış Dinleme Karakolları II",
+  "Hardened Listening Posts III": "Sağlamlaştırılmış Dinleme Karakolları III",
+  "Veteran Crews": "Kıdemli Mürettebat",
+  "Holocaust": "Yakıp Kül Etme",
+  "Acolyte Marksmen Reinforcements": "Mürit Nişancı Takviyeleri",
+  "Terminators from Titan": "Titan'dan Gelen Terminatörler",
+  "Call the Interceptors": "Önleyicileri Çağır",
+  "Purging Flame: Stunning Blast": "Arındıran Alev: Sersemletici Patlama",
+  "Heavy Psycannon": "Ağır Ruhsezi Topu",
+  "Listening Post Upgrade I": "Dinleme Karakolu Geliştirmesi I",
+  "Listening Post Upgrade II": "Dinleme Karakolu Geliştirmesi II",
+  "Reinforced Bastions": "Güçlendirilmiş Burçlar",
+  "Blessed Armour I": "Kutsanmış Zırh I",
+  "Blessed Armour II": "Kutsanmış Zırh II",
+  "Blessed Armour III": "Kutsanmış Zırh III",
+  "Strafing Runs": "Alçak Uçuş Taramaları",
+  "Word of the Emperor": "İmparator'un Sözü",
+  "Covert Operatives": "Gizli Ajanlar",
+  "Consecrated Armaments": "Takdis Edilmiş Silahlar",
+  "Consecrated Armaments II": "Takdis Edilmiş Silahlar II",
+  "Consecrated Armaments III": "Takdis Edilmiş Silahlar III",
+  "Trials of the Champions": "Şampiyonların Sınavları",
+  "Strike Force Armour": "Vurucu Kuvvet Zırhı",
+  "Rapid Muster": "Seri İçtima",
+  "Brotherhood Unbroken": "Bozulmaz Kardeşlik",
+  "Orbital Bombardment": "Yörünge Bombardımanı",
+  "Auspex Scan": "Uzgören Taraması",
+  "Land Speeder Tempests Reinforcements": "Tempest Kara Hız Aracı Takviyeleri",
+  "Grey Knight Barracks Upgrade": "Gri Şövalye Kışlası Geliştirmesi",
+  "Machine Shrine Upgrade": "Makine Mabedi Geliştirmesi",
+  "Hall of Champions Upgrade": "Şampiyonlar Salonu Geliştirmesi",
+  "Incinerator": "Yakıcı",
+  "Expanded Teleportarium": "Genişletilmiş Işınlanma Odası",
+  "Stormraven Strike": "Fırtınakuzgunu Saldırısı",
+  "Psychic Scrying": "Ruhsezi Gözlemi",
+  "Righteous Charge": "Haklı Hücum",
+  "Hot-shot Long-las": "Yüksek Atımlı Uzun Laztüfek",
+  "Teleport Reserve": "Işınlanma İhtiyatı",
+  "Predator": "Predatör",
+  "Psychic Ward": "Ruhsezi Tılsımı",
+  "Medicae Kit": "Sıhhiye Çantası",
+  "Heavy Incinerator": "Ağır Yakıcı",
+  "Reinforced Drop Pods": "Güçlendirilmiş İndirme Kapsülleri",
+  "Improved Concealment": "Geliştirilmiş Gizlenme",
+  "Rites of Veterancy": "Kıdem Ritüelleri",
+  "Walker Fortitude": "Yürüyücü Metaneti",
+  "Razorback": "Usturasırt",
+  "Quicksilver": "Cıva",
+  "Armed Drop Pods": "Silahlı İndirme Kapsülleri",
+  "Blessed Hull Plating I": "Kutsanmış Gövde Kaplaması I",
+  "Blessed Hull Plating II": "Kutsanmış Gövde Kaplaması II",
+  "Rites of Purity": "Arınma Ritüelleri",
+  "Fire on the Advance": "İlerlerken Ateş",
+  "Warding Fields": "Koruma Alanları",
+  "Reinforced Wargear": "Güçlendirilmiş Savaş Giysisi",
+  "Reinforced Wargear II": "Güçlendirilmiş Savaş Giysisi II",
+  "Blessed Sarcophagus I": "Kutsanmış Lahit I",
+  "Blessed Sarcophagus II": "Kutsanmış Lahit II",
+  "Grey Knight Dreadnought": "Gri Şövalye Dretnotu",
+  "Generator Output I": "Jeneratör Verimi I",
+  "Generator Output II": "Jeneratör Verimi II",
+  "Generator Output III": "Jeneratör Verimi III",
+  "Expanded Reserves": "Genişletilmiş İhtiyat Kuvvetleri",
+  "Death Cult Assassins": "Ölüm Tarikatı Suikastçıları",
+  "Interceptor Squad": "Önleyici Mangası",
+  "Librarium": "Kütüphane",
+  "Plasma Generator": "Plazma Jeneratörü",
+  "Prognostication": "Öndeyi",
+  "Swift Capture": "Süratli Ele Geçirme",
+  "Swift Capture II": "Süratli Ele Geçirme II",
+  "Plasma Conduits I": "Plazma Kanalları I",
+  "Plasma Conduits II": "Plazma Kanalları II",
+  "Plasma Conduits III": "Plazma Kanalları III",
+  "Rapid Reserves": "Seri İhtiyat Kuvvetleri",
+  "Land Raider": "Kara Akıncısı",
+  "Listening Post": "Dinleme Karakolu",
+  "Grey Knight Squad": "Gri Şövalye Mangası",
+  "Teleportarium": "Işınlanma Odası",
+  "Purifier Squad": "Arındırıcı Mangası",
+  "Acolyte Marksmen": "Mürit Nişancılar",
+  "Grey Knight Terminators": "Gri Şövalye Terminatörleri",
+  "Grey Knight Barracks": "Gri Şövalye Kışlası",
+  "Machine Shrine": "Makine Mabedi",
+  "Hall of Champions": "Şampiyonlar Salonu",
+  "Heavy Bolter Turret": "Ağır Bulonatar Tareti",
+  "Inquisitorial Bunker": "Engizisyon Sığınağı",
+  "Titan's Charge": "Titan'ın Hücumu",
+  "Inquisitorial Storm Troopers": "Engizisyon Fırtına Birlikleri",
+  "Incinerator Squad": "Yakıcı Mangası",
+  "Land Speeder Tempests": "Tempest Kara Hız Araçları",
+  "Dreadknight": "Dehşet Şövalyesi",
+  "Power Node": "Güç Nodu",
+  "Justicars": "Jüstikarlar",
+  "Purgation Squad": "Tasfiye Mangası",
+  "Inquisitorial Stronghold": "Engizisyon Kalesi",
+  "Lodge Destructio": "Destructio Locası",
+  "Lodge Investigatio": "Investigatio Locası",
+  "Lodge Invocatio": "Invocatio Locası",
+  "Lodge Magister": "Magister Locası",
+  "Lodge Pactis": "Pactis Locası",
+  "Lodge Purificatio": "Purificatio Locası",
+  "Lodge Sanctitia": "Sanctitia Locası",
+  "Lodge Sapiens": "Sapiens Locası",
+  "Storm Trooper": "Fırtına Eri",
+  "Storm Sergeant": "Fırtına Çavuşu",
+  "Grey Knight": "Gri Şövalye",
+  "Justicar": "Jüstikar",
+  "Interceptor": "Önleyici",
+  "Purgation": "Tasfiyeci",
+  "Death Cultist": "Ölüm Tarikatçısı",
+  "Purifier": "Arındırıcı",
+  "Marksman": "Nişancı",
+  "Terminator": "Terminatör",
+  "Terminator Psycannon": "Ruhsezi Toplu Terminatör",
+  "Terminator Incinerator": "Yakıcılı Terminatör",
+  "Terminator Justicar": "Terminatör Jüstikar",
+  "Dreadnought": "Dretnot",
+  "Land Speeder": "Kara Hız Aracı",
+  "Grandmaster": "Büyük Üstat",
+  "Inquisitor": "Engizitör",
+  "Librarian": "Kütüphaneci",
+  "Chaplain": "Vaiz",
+  "Headquarters": "Karargâh",
+  "Barracks": "Kışla",
+  "Hall": "Salon",
+  "Teleporter": "Işınlayıcı",
+  "Generator": "Jeneratör",
+  "Powernode": "Güç Nodu",
+  "Turret": "Taret",
+  "Bunker": "Sığınak",
+  "Grey Knight Psycannon": "Ruhsezi Toplu Gri Şövalye",
+  "Justicar Hammer": "Çekiçli Jüstikar",
+  "Interceptor Hammer": "Çekiçli Önleyici",
+  "Dreadnought Plasma": "Plazmalı Dretnot",
+  "Dreadknight Incinerator": "Yakıcılı Dehşet Şövalyesi",
+  "Inquisitor Plasma": "Plazmalı Engizitör",
+  "Grandmaster Greatsword": "Büyük Kılıçlı Büyük Üstat",
+  "Turret Missile": "Füze Tareti"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "Engizisyon Kalesi"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz Ağır Bulonatar kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>İkmal sağlar</indent>\n• <indent=3%>Düşmanın ele geçirmesini önler</indent>\n• <indent=3%>İkiz Laztop kullanır</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "Gri Şövalye Kışlası"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "Gri Şövalye Kışlası"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "Makine Mabedi"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "Makine Mabedi"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "Şampiyonlar Salonu"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "Şampiyonlar Salonu"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "Işınlanma Odası"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "Kütüphane"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "Engizisyon Sığınağı"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "Engizisyon Sığınağı"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "Ağır Bulonatar Tareti"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "Ağır Bulonatar Tareti"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "Geliştirilmiş yapı gerektirir: Şampiyonlar Salonu"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "Gri Şövalye Kışlası İnşa Et"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "Makine Mabedi İnşa Et"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "Şampiyonlar Salonu İnşa Et"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "Gri Şövalye seçkinlerini üretmek için inşa et"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "Işınlanma Odası İnşa Et"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "Kütüphane İnşa Et"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "Araştırma Mevcut: Gri Şövalye Kışlası"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "Araştırma Mevcut: Gri Şövalye Kışlası"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "Araştırma Mevcut: Makine Mabedi"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "Araştırma Mevcut: Makine Mabedi"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "Araştırma Mevcut: Şampiyonlar Salonu"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "Araştırma Mevcut: Şampiyonlar Salonu"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "Araştırma Mevcut: Kütüphane"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "Geliştirme Mevcut: Gri Şövalye Kışlası"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "Geliştirme Mevcut: Makine Mabedi"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "Geliştirme Mevcut: Şampiyonlar Salonu"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "Şampiyonlar Salonlarında üretilen birimlerin verdiği hasarı artırır."
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "Tempest Kara Hız Araçlarının verdiği yakın dövüş hasarını artırır."
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "Gri Şövalye Terminatörlerinin üretim süresini ve İhtiyat Kuvvetleri üretim süresini önemli ölçüde kısaltır."
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "Şampiyonlar Salonlarında üretilen birimlerin tecrübe kazancını artırır."
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "Gri Şövalye Kışlasında üretilen birimlerin üretim süresini kısaltır."
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "Işınlanma Odalarının maksimum kapasitesini artırır."
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "İhtiyat Kuvvetleri'nden ve Işınlanma Odasından gelen birimlerin konuşlandırma süresini kısaltır.\n\nEngizisyon Kalesi menzili dışındaki yapıların ek konuşlandırma süresini kaldırır."
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "Şu birimlerin zırhını artırır:\n• <indent=3%>Engizisyon Fırtına Birlikleri</indent>\n• <indent=3%>Gri Şövalye Mangası</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "Şu birimlerin Korunmasız Kurtarışını artırır:\n• <indent=3%>Gri Şövalye Dretnotu</indent>\n• <indent=3%>Usturasırt ve Predatör</indent>\n• <indent=3%>Kara Akıncısı</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Engizisyon Fırtına Birlikleri</indent>\n• <indent=3%>Mürit Nişancılar</indent>\n• <indent=3%>Dehşet Şövalyesi</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "Dinleme Karakollarının ve araçların maksimum canını artırır."
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "Gri Şövalye Kışlasında ve Şampiyonlar Salonlarında üretilen tüm birimler 1. seviye Kıdemle başlar.\n\nAşağıdakiler için geçersizdir:\n• <indent=3%>Gri Şövalye Dretnotu</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "Makine Mabetlerinde üretilen tüm birimler 1. seviye Kıdemle başlar."
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "Şu birimlerin maksimum canını artırır:\n• <indent=3%>Dehşet Şövalyesi</indent>\n• <indent=3%>Gri Şövalye Dretnotu</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "Kişisel Işınlayıcı"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "Arındıran Alev"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Parça Tesirli Bomba Atarlar"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "Yetki kazancını artırır."
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "Engizisyon Fırtına Birliği İletişim Ağı"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "Kavuran Atış"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Parça Tesirli Bomba Atarlar"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "Tüm Gri Şövalye birimlerinin verdiği hasarı artırır ve aldığı hasarı azaltır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "Yetki kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "Plazma Tabancası: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "Plazma Tabancası: Aşırı Yükleme"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "Cellat Atışı"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "Parça Tesirli Bomba Atarlar"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "Bir Fırtınakuzgunu, hedef konumu bombalar ve menzildeki her şeye hasar verir."
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "Hedef konuma Gri Şövalye Terminatörleri konuşlandır."
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "Birimler çatışmadan tecrübe kazanır. Belirli tecrübe eşiklerinde Kıdem elde edilir.\n\nHer Kıdem seviyesi, birimin maksimum canını artırır.\n\nGri Şövalye birimlerinin verdiği hasar da her Kıdem seviyesiyle artar."
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "Gri Şövalye Kıdemi"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "Ölüm Tarikatı Suikastçıları"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "Ölüm Tarikatı Suikastçıları"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "Arındırıcı Mangası"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "Birader Yüzbaşı"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "Gri Şövalye Kütüphaneci"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "Gri Şövalye Dretnotu"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "Gri Şövalye Dretnotu"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "Mürit Nişancılar"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "Mürit Nişancılar"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "Tasfiye Mangası"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "Usturasırt"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "Predatör"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "Engizisyon Fırtına Birlikleri"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "Gri Şövalye Mangası"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "Gri Şövalye Mangası"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "Dehşet Şövalyesi"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "Dehşet Şövalyesi"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "Tempest Kara Hız Araçları"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "Engizitör Lort"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "Kara Akıncısı"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "Kara Akıncısı"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "Büyük Üstat"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "Büyük Üstat"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "Büyük Üstat"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "Gri Şövalye Terminatörleri"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>Birimin ekipmanını geliştirir</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kişisel Işınlayıcı</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "Arındıran Alev"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "<b>Arındıran Alev</b> kabiliyetini <b>Arındıran Alev: Warp Yıldırımı</b> olarak geliştirir. Etki alanını genişletir."
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Parça Tesirli Bomba Atarlar"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Parça Tesirli Bomba Atarlar</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "Yetki kazancını artırır."
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "Engizisyon Fırtına Birliği İletişim Ağı"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Parça Tesirli Bomba Atarlar"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "Dinleme Karakolu I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "Dinleme Karakolu II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "Dinleme Karakolu III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "Yetki kazancını ve tüm birimlerin verdiği tüm hasarı artırır."
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Cellat Atışı</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Tabancası: Aşırı Yükleme</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "Plazma Jeneratörü"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "Mürit Nişancıları, Dehşet Şövalyelerini ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "Usturasırtları, Kara Akıncılarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "Gri Şövalye Terminatörlerini, Gri Şövalye Dretnotlarını ve daha fazla araştırmayı açar."
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "Parça Tesirli Bomba Atarlar"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>Zırhlara karşı etkilidir</indent>\n• <indent=3%>Alan hasarı verir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "Plazma Aşırı Yüklemesi"
+  ]
+ }
+}

@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into zh-TW, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "審判庭",
+  "Grand Master": "大導師",
+  "Terminator-armoured lord of the Grey Knights.": "身披終結者護甲的灰騎士領主。",
+  "Inquisitor Lord": "審判官領主",
+  "Daemonhunter with a retinue.": "帶領親衛隊的惡魔獵人。",
+  "Grey Knight Librarian": "灰騎士智庫",
+  "Battle psyker.": "戰鬥靈能者。",
+  "Brother-Captain": "兄弟連長",
+  "Leads the strike force from the front.": "身先士卒，率領打擊部隊。",
+  "Supreme Grand Master": "至高大導師",
+  "First among the Grey Knights, called from Titan at need.": "灰騎士第一人，於危急時自泰坦召來。",
+  "Sanction": "授權",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "因肅清有功而授予：擊殺英雄、摧毀載具與怪物，以及智庫館的成果皆可獲得。",
+  "Purging Heat": "淨化熱浪",
+  "Deals more damage and pierces armour better for a duration.": "一段時間內提升造成的傷害與穿甲。",
+  "Flamer Infantry": "噴火步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚燒整個小隊</indent>\n• <indent=3%>對步兵效果佳</indent>",
+  "Psyk-out Grenades": "反靈能手榴彈",
+  "Marked as Heretic": "異端標記",
+  "Redeployment Time": "重新部署時間",
+  "Commander": "指揮官",
+  "Hot-shot Volley": "熱射齊射",
+  "Psybolt Volley": "靈能爆彈齊射",
+  "Perfect Stroke": "完美一擊",
+  "Purifying Fire": "淨化之火",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "附近的敵人會持續失去生命值與護甲。多個單位擁有此效果時僅計算一次。",
+  "Steady Aim": "穩定瞄準",
+  "Braced Fire": "穩固射擊",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一段時間內提升射速與穿甲，但移動速度會大幅減慢。",
+  "Teleport Strike": "傳送打擊",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "消失並出現在範圍內的目標位置。附編的指揮官會留在原地。",
+  "Psychic Shockwave": "靈能震波",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "釋放一波靈能，對行者周圍造成範圍傷害，並使敵方載具癱瘓一段時間。",
+  "Smoke Launchers": "煙霧發射器",
+  "Takes less damage for a duration.": "一段時間內降低受到的傷害。",
+  "Aegis of Titan": "泰坦庇護",
+  "Inquisition units nearby deal more damage and take less damage.": "附近的審判庭單位造成的傷害提升，受到的傷害降低。",
+  "Personal Teleporter": "個人傳送器",
+  "Crushing Stride": "碾壓步伐",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目標位置衝鋒，對擊中的敵人造成傷害並將其擊倒。",
+  "Increases damage dealt by units in range for a duration.": "一段時間內提升範圍內單位造成的傷害。",
+  "Increases damage dealt by the Commander.": "提升指揮官造成的傷害。",
+  "Reports to the Ordo": "向修會報告",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>將此單位轉變為攔截者小隊</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>個人傳送器</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>遠距離無法被偵測</indent>\n• <indent=3%>可轉變為攔截者小隊</indent>",
+  "Teleport Infantry": "傳送步兵",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>近戰效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>可以傳送</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>近戰效果極佳</indent>\n• <indent=3%>對所有目標效果佳</indent>\n• <indent=3%>可焚燒附近敵人</indent>",
+  "Fast Skimmers": "高速反重力載具",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>遠程效果佳</indent>\n• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>機動性極高</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近戰中銳不可當</indent>\n• <indent=3%>強化附近單位</indent>\n• <indent=3%>耐力極高</indent>",
+  "Frag Launchers": "爆裂榴彈發射器",
+  "Swift Terminator Muster": "終結者迅捷集結",
+  "Plasma Overcharge": "電漿超載",
+  "Master Strategist": "戰略大師",
+  "Searing Shot": "灼熱射擊",
+  "Inquisitor's Retinue": "審判官親衛隊",
+  "Skyfire Missile Pod": "天火飛彈莢艙",
+  "Grand Master's Guard": "大導師近衛",
+  "Retinue: Covert": "親衛隊：隱密",
+  "Guard: Warded": "近衛：結界",
+  "Psyk-out Charge": "反靈能炸藥",
+  "Executioner Shot": "處決射擊",
+  "Psybolt Storm Bolter": "靈能爆彈風暴爆彈槍",
+  "Cult Leader: Blade and Plasma Pistol": "教派首領：刀刃與電漿手槍",
+  "Justicar: Falchion and Plasma Pistol": "裁決官：彎刀與電漿手槍",
+  "Leader: Hot-shot Carbine": "隊長：熱射卡賓槍",
+  "Improved Executioner Shot": "強化處決射擊",
+  "Plasma Pistol: Overcharge": "電漿手槍：超載",
+  "Justicar: Force Sword": "裁決官：力場劍",
+  "Refuse to Fall": "拒絕倒下",
+  "Librarian's Force Sword": "智庫力場劍",
+  "Sanctuary: Hammerhand": "庇護聖所：鐵錘之手",
+  "Brother-Captain's Squad": "兄弟連長小隊",
+  "Aura of Sanctity": "聖潔氣場",
+  "Marksman Storm Bolters": "神射手風暴爆彈槍",
+  "Master-crafted Bolt Pistol": "大師級爆彈手槍",
+  "Emergency Teleport Reserve": "緊急傳送後備軍",
+  "Sanctuary": "庇護聖所",
+  "Field Medicae": "野戰醫療",
+  "Justicar: Daemon Hammer": "裁決官：惡魔戰錘",
+  "Nemesis Daemon Hammer": "復仇惡魔戰錘",
+  "Purging Flame: Warp Lightning": "淨化烈焰：亞空間閃電",
+  "Inquisitorial Plasma Pistol": "審判庭電漿手槍",
+  "Inquisitorial Bolt Pistol": "審判庭爆彈手槍",
+  "Unyielding Resolve": "不屈決心",
+  "Rites of Battle": "戰鬥儀式",
+  "Aegis": "庇護",
+  "Cult Leader: Digital Laser": "教派首領：指環雷射",
+  "Justicar: Daemon Hammer and Psybolts": "裁決官：惡魔戰錘與靈能爆彈",
+  "Justicar: Force Sword and Plasma Pistol": "裁決官：力場劍與電漿手槍",
+  "Brotherhood Banner": "兄弟會戰旗",
+  "Nemesis Force Sword": "復仇力場劍",
+  "Blessed Promethium": "祝福鉕素",
+  "Terror of the Unclean": "不潔者的恐懼",
+  "Cult Leader: Digital Flamer": "教派首領：指環噴火器",
+  "Justicar: Force Sword and Incinerator": "裁決官：力場劍與焚化器",
+  "Swift Charge": "迅捷衝鋒",
+  "Purging Flame": "淨化烈焰",
+  "Assault Cannon": "突擊砲",
+  "Heavy Plasma Cannon": "重型電漿砲",
+  "Rapid-fire Storm Bolters": "速射風暴爆彈槍",
+  "Twin Lascannons": "雙聯雷射砲",
+  "Rites of Warding": "守護儀式",
+  "Rites of Wrath": "憤怒儀式",
+  "Nemesis Greatsword": "復仇巨劍",
+  "Sanctified Fury": "神聖怒火",
+  "Hammerhand": "鐵錘之手",
+  "Cult Leader: Hammer and Bolt Pistol": "教派首領：戰錘與爆彈手槍",
+  "Cult Leader: Power Blade and Bolt Pistol": "教派首領：動力刃與爆彈手槍",
+  "Justicar: Daemon Hammer and Storm Bolter": "裁決官：惡魔戰錘與風暴爆彈槍",
+  "Justicar: Force Sword and Storm Bolter": "裁決官：力場劍與風暴爆彈槍",
+  "Psycannon": "靈能砲",
+  "Missile Launcher": "飛彈發射器",
+  "Warded Plate": "結界護甲",
+  "Wrath of the Wounded": "傷者之怒",
+  "Incinerators": "焚化器",
+  "Gatling Psilencer": "格林式靈能寂滅砲",
+  "Listening Post Reinforcement": "監聽站強化",
+  "Heavy Flamer Mount": "重型噴火器砲架",
+  "Fortified Emplacements I": "加固砲台 I",
+  "Fortified Emplacements II": "加固砲台 II",
+  "Hardened Listening Posts I": "強化監聽站 I",
+  "Hardened Listening Posts II": "強化監聽站 II",
+  "Hardened Listening Posts III": "強化監聽站 III",
+  "Veteran Crews": "老兵車組",
+  "Holocaust": "焚滅",
+  "Acolyte Marksmen Reinforcements": "侍從神射手援軍",
+  "Terminators from Titan": "來自泰坦的終結者",
+  "Call the Interceptors": "召喚攔截者小隊",
+  "Purging Flame: Stunning Blast": "淨化烈焰：震懾爆破",
+  "Heavy Psycannon": "重型靈能砲",
+  "Listening Post Upgrade I": "監聽站升級 I",
+  "Listening Post Upgrade II": "監聽站升級 II",
+  "Reinforced Bastions": "強化堡壘",
+  "Blessed Armour I": "祝福護甲 I",
+  "Blessed Armour II": "祝福護甲 II",
+  "Blessed Armour III": "祝福護甲 III",
+  "Strafing Runs": "低空掃射",
+  "Word of the Emperor": "帝皇聖言",
+  "Covert Operatives": "隱密特工",
+  "Consecrated Armaments": "封聖武裝",
+  "Consecrated Armaments II": "封聖武裝 II",
+  "Consecrated Armaments III": "封聖武裝 III",
+  "Trials of the Champions": "冠軍試煉",
+  "Strike Force Armour": "打擊部隊護甲",
+  "Rapid Muster": "快速集結",
+  "Brotherhood Unbroken": "不破兄弟會",
+  "Orbital Bombardment": "軌道轟炸",
+  "Auspex Scan": "偵蒐儀掃描",
+  "Land Speeder Tempests Reinforcements": "暴風型蘭德速攻艇援軍",
+  "Grey Knight Barracks Upgrade": "灰騎士兵營升級",
+  "Machine Shrine Upgrade": "機械神龕升級",
+  "Hall of Champions Upgrade": "冠軍大廳升級",
+  "Incinerator": "焚化器",
+  "Expanded Teleportarium": "擴建傳送室",
+  "Stormraven Strike": "風暴渡鴉空襲",
+  "Psychic Scrying": "靈能占卜",
+  "Righteous Charge": "正義衝鋒",
+  "Hot-shot Long-las": "熱射長程雷射槍",
+  "Teleport Reserve": "傳送後備軍",
+  "Predator": "掠食者戰車",
+  "Psychic Ward": "靈能結界",
+  "Medicae Kit": "醫療套件",
+  "Heavy Incinerator": "重型焚化器",
+  "Reinforced Drop Pods": "強化空投艙",
+  "Improved Concealment": "強化隱蔽",
+  "Rites of Veterancy": "老兵儀式",
+  "Walker Fortitude": "行者剛毅",
+  "Razorback": "剃刀背運兵車",
+  "Quicksilver": "疾如水銀",
+  "Armed Drop Pods": "武裝空投艙",
+  "Blessed Hull Plating I": "祝福車體裝甲 I",
+  "Blessed Hull Plating II": "祝福車體裝甲 II",
+  "Rites of Purity": "純潔儀式",
+  "Fire on the Advance": "推進射擊",
+  "Warding Fields": "守護力場",
+  "Reinforced Wargear": "強化戰甲",
+  "Reinforced Wargear II": "強化戰甲 II",
+  "Blessed Sarcophagus I": "祝福石棺 I",
+  "Blessed Sarcophagus II": "祝福石棺 II",
+  "Grey Knight Dreadnought": "灰騎士無畏機兵",
+  "Generator Output I": "發電機輸出 I",
+  "Generator Output II": "發電機輸出 II",
+  "Generator Output III": "發電機輸出 III",
+  "Expanded Reserves": "擴充後備軍",
+  "Death Cult Assassins": "死亡教派刺客",
+  "Interceptor Squad": "攔截者小隊",
+  "Librarium": "智庫館",
+  "Plasma Generator": "電漿發電機",
+  "Prognostication": "預示",
+  "Swift Capture": "迅捷佔領",
+  "Swift Capture II": "迅捷佔領 II",
+  "Plasma Conduits I": "電漿導管 I",
+  "Plasma Conduits II": "電漿導管 II",
+  "Plasma Conduits III": "電漿導管 III",
+  "Rapid Reserves": "快速後備軍",
+  "Land Raider": "蘭德掠襲者",
+  "Listening Post": "監聽站",
+  "Grey Knight Squad": "灰騎士小隊",
+  "Teleportarium": "傳送室",
+  "Purifier Squad": "淨化者小隊",
+  "Acolyte Marksmen": "侍從神射手",
+  "Grey Knight Terminators": "灰騎士終結者",
+  "Grey Knight Barracks": "灰騎士兵營",
+  "Machine Shrine": "機械神龕",
+  "Hall of Champions": "冠軍大廳",
+  "Heavy Bolter Turret": "重型爆彈槍砲塔",
+  "Inquisitorial Bunker": "審判庭地堡",
+  "Titan's Charge": "泰坦衝鋒",
+  "Inquisitorial Storm Troopers": "審判庭風暴兵",
+  "Incinerator Squad": "焚化器小隊",
+  "Land Speeder Tempests": "暴風型蘭德速攻艇",
+  "Dreadknight": "恐懼騎士",
+  "Power Node": "電力節點",
+  "Justicars": "裁決官",
+  "Purgation Squad": "滌罪小隊",
+  "Inquisitorial Stronghold": "審判庭要塞",
+  "Lodge Destructio": "毀滅會所",
+  "Lodge Investigatio": "調查會所",
+  "Lodge Invocatio": "召喚會所",
+  "Lodge Magister": "導師會所",
+  "Lodge Pactis": "契約會所",
+  "Lodge Purificatio": "淨化會所",
+  "Lodge Sanctitia": "聖潔會所",
+  "Lodge Sapiens": "智者會所",
+  "Storm Trooper": "風暴兵",
+  "Storm Sergeant": "風暴兵士官",
+  "Grey Knight": "灰騎士",
+  "Justicar": "裁決官",
+  "Interceptor": "攔截者",
+  "Purgation": "滌罪者",
+  "Death Cultist": "死亡教派刺客",
+  "Purifier": "淨化者",
+  "Marksman": "神射手",
+  "Terminator": "終結者",
+  "Terminator Psycannon": "終結者靈能砲",
+  "Terminator Incinerator": "終結者焚化器",
+  "Terminator Justicar": "終結者裁決官",
+  "Dreadnought": "無畏機兵",
+  "Land Speeder": "蘭德速攻艇",
+  "Grandmaster": "大導師",
+  "Inquisitor": "審判官",
+  "Librarian": "智庫",
+  "Chaplain": "牧師",
+  "Headquarters": "總部",
+  "Barracks": "兵營",
+  "Hall": "大廳",
+  "Teleporter": "傳送器",
+  "Generator": "發電機",
+  "Powernode": "電力節點",
+  "Turret": "砲塔",
+  "Bunker": "地堡",
+  "Grey Knight Psycannon": "灰騎士靈能砲",
+  "Justicar Hammer": "裁決官戰錘",
+  "Interceptor Hammer": "攔截者戰錘",
+  "Dreadnought Plasma": "無畏機兵電漿砲",
+  "Dreadknight Incinerator": "恐懼騎士焚化器",
+  "Inquisitor Plasma": "審判官電漿手槍",
+  "Grandmaster Greatsword": "大導師巨劍",
+  "Turret Missile": "飛彈砲塔"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "審判庭要塞"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備雙聯重型爆彈槍</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>提供軍備</indent>\n• <indent=3%>防止敵人佔領</indent>\n• <indent=3%>裝備雙聯雷射砲</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "灰騎士兵營"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "灰騎士兵營"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "機械神龕"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "機械神龕"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "冠軍大廳"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "冠軍大廳"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "傳送室"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "智庫館"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "審判庭地堡"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "審判庭地堡"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "重型爆彈槍砲塔"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "重型爆彈槍砲塔"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "需要升級建築：冠軍大廳"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "建造灰騎士兵營"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "建造機械神龕"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "建造冠軍大廳"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "建造以生產灰騎士精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "建造傳送室"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "建造智庫館"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "可進行研究：灰騎士兵營"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "可進行研究：灰騎士兵營"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "可進行研究：機械神龕"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "可進行研究：機械神龕"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "可進行研究：冠軍大廳"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "可進行研究：冠軍大廳"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "可進行研究：智庫館"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "可升級：灰騎士兵營"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "可升級：機械神龕"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "可升級：冠軍大廳"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "提升冠軍大廳單位造成的傷害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "提升暴風型蘭德速攻艇造成的近戰傷害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "大幅縮短灰騎士終結者的生產時間與後備軍生產時間。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "提升冠軍大廳單位的經驗值獲得量。"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "縮短灰騎士兵營單位的生產時間。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "提升傳送室的最大儲備量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "縮短後備軍與傳送室單位的部署時間。\n\n移除審判庭要塞範圍外建築的額外部署時間。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "提升下列單位的護甲：\n• <indent=3%>審判庭風暴兵</indent>\n• <indent=3%>灰騎士小隊</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "提升下列單位的無敵豁免效果：\n• <indent=3%>灰騎士無畏機兵</indent>\n• <indent=3%>剃刀背運兵車與掠食者戰車</indent>\n• <indent=3%>蘭德掠襲者</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "提升下列單位的最大生命值：\n• <indent=3%>審判庭風暴兵</indent>\n• <indent=3%>侍從神射手</indent>\n• <indent=3%>恐懼騎士</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加監聽站與載具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "灰騎士兵營與冠軍大廳生產的所有單位初始即為老兵等級 1。\n\n不適用於：\n• <indent=3%>灰騎士無畏機兵</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "機械神龕生產的所有單位初始即為老兵等級 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "提升下列單位的最大生命值：\n• <indent=3%>恐懼騎士</indent>\n• <indent=3%>灰騎士無畏機兵</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "個人傳送器"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱射擊"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼熱射擊"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "淨化烈焰"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "電漿超載"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "提升授權獲得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "審判庭風暴兵通訊陣列"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼熱射擊"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "提升所有灰騎士單位造成的傷害，並降低其受到的傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "提升授權獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "電漿手槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "電漿手槍：超載"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "處決射擊"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "爆裂榴彈發射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "電漿超載"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "風暴渡鴉對目標位置進行轟炸，對範圍內的一切事物造成傷害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "將灰騎士終結者部署至目標位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "單位可透過戰鬥獲得經驗值。達到特定經驗值門檻時會提升老兵等級。\n\n每提升一個老兵等級，單位的最大生命值都會增加。\n\n灰騎士單位每提升一個老兵等級，造成的傷害也會提升。"
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "灰騎士老兵等級"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "死亡教派刺客"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "死亡教派刺客"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "淨化者小隊"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "兄弟連長"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "灰騎士智庫"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "灰騎士無畏機兵"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "灰騎士無畏機兵"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "侍從神射手"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "侍從神射手"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "滌罪小隊"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "剃刀背運兵車"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "掠食者戰車"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "審判庭風暴兵"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "灰騎士小隊"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "灰騎士小隊"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "恐懼騎士"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "恐懼騎士"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "暴風型蘭德速攻艇"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "審判官領主"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "蘭德掠襲者"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "蘭德掠襲者"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "大導師"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "大導師"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "大導師"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "灰騎士終結者"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>灼熱射擊</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>升級單位裝備</indent>\n• <indent=3%>提升最大生命值</indent>\n\n賦予能力：\n• <indent=3%><b>個人傳送器</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>灼熱射擊</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "淨化烈焰"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "將<b>淨化烈焰</b>能力升級為<b>淨化烈焰：亞空間閃電</b>。增加效果範圍。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>無視掩體和駐防地</indent>\n\n賦予能力：\n• <indent=3%><b>爆裂榴彈發射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>對重裝甲單位效果佳</indent>\n• <indent=3%>對載具效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>電漿超載</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "提升授權獲得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "審判庭風暴兵通訊陣列"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替換一個成員的武器</indent>\n• <indent=3%>對重裝甲單位效果佳</indent>\n\n賦予能力：\n• <indent=3%><b>灼熱射擊</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "監聽站 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "監聽站 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "監聽站 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "提升授權獲得量，以及所有單位造成的所有傷害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>對步兵效果佳</indent>\n• <indent=3%>射程長</indent>\n\n賦予能力：\n• <indent=3%><b>處決射擊</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>對載具效果佳</indent>\n• <indent=3%>提升移動速度</indent>\n\n賦予能力：\n• <indent=3%><b>電漿手槍：超載</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "電漿發電機"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "解鎖侍從神射手、恐懼騎士和額外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "解鎖剃刀背運兵車、蘭德掠襲者和額外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "解鎖灰騎士終結者、灰騎士無畏機兵和額外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "爆裂榴彈發射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>對裝甲單位效果佳</indent>\n• <indent=3%>造成範圍傷害</indent>\n\n賦予能力：\n• <indent=3%><b>電漿超載</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "電漿超載"
+  ]
+ }
+}

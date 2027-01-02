@@ -1,0 +1,760 @@
+{
+ "_comment": "Translation into zh-CN, made by machine; corrections are welcome. See docs/pack-authoring.md of dow4-factions, \"Other languages\".",
+ "own": {
+  "Inquisition": "审判庭",
+  "Grand Master": "大导师",
+  "Terminator-armoured lord of the Grey Knights.": "身披终结者护甲的灰骑士领主。",
+  "Inquisitor Lord": "审判官领主",
+  "Daemonhunter with a retinue.": "带有扈从的恶魔猎手。",
+  "Grey Knight Librarian": "灰骑士智库",
+  "Battle psyker.": "战斗灵能者。",
+  "Brother-Captain": "兄弟会连长",
+  "Leads the strike force from the front.": "身先士卒，率领打击部队。",
+  "Supreme Grand Master": "至高大导师",
+  "First among the Grey Knights, called from Titan at need.": "灰骑士之首，危急时刻自泰坦星应召而来。",
+  "Sanction": "授权",
+  "Granted for purges: heroes, vehicles and monsters destroyed, and the Librarium's work.": "因肃清之功而授予：摧毁英雄、载具与怪物，以及智库馆的工作。",
+  "Purging Heat": "净化热浪",
+  "Deals more damage and pierces armour better for a duration.": "一段时间内提升造成的伤害与穿甲。",
+  "Flamer Infantry": "喷火步兵",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>短射程效果佳</indent>\n• <indent=3%>可焚烧整支小队</indent>\n• <indent=3%>对步兵效果佳</indent>",
+  "Psyk-out Grenades": "灵能抑制手雷",
+  "Marked as Heretic": "异端标记",
+  "Redeployment Time": "重新部署时间",
+  "Commander": "指挥官",
+  "Hot-shot Volley": "热射齐射",
+  "Psybolt Volley": "灵能爆矢齐射",
+  "Perfect Stroke": "完美一击",
+  "Purifying Fire": "净化之火",
+  "Enemies nearby keep losing HP and Armour. Several units with it count once.": "附近的敌人持续损失生命值与护甲。多个单位拥有此能力时效果不叠加。",
+  "Steady Aim": "稳定瞄准",
+  "Braced Fire": "稳固射击",
+  "Fires faster and pierces armour better for a duration. Moves much slower meanwhile.": "一段时间内提升射速与穿甲，但移动速度大幅降低。",
+  "Teleport Strike": "传送突袭",
+  "Vanish and appear at target location in range. An attached Commander stays behind.": "消失并出现在范围内的目标位置。附编的指挥官会留在原地。",
+  "Psychic Shockwave": "灵能冲击波",
+  "Release a wave of psychic force, dealing area damage around the walker and disabling enemy vehicles for a duration.": "释放一波灵能，对行者周围造成范围伤害，并使敌方载具瘫痪一段时间。",
+  "Smoke Launchers": "烟雾发射器",
+  "Takes less damage for a duration.": "一段时间内降低受到的伤害。",
+  "Aegis of Titan": "泰坦神盾",
+  "Inquisition units nearby deal more damage and take less damage.": "附近的审判庭单位造成的伤害提升，受到的伤害降低。",
+  "Personal Teleporter": "个人传送器",
+  "Crushing Stride": "碾压阔步",
+  "Charge towards target location, dealing damage to enemies hit and knocking them down.": "朝目标位置冲锋，对击中的敌人造成伤害并将其击倒。",
+  "Increases damage dealt by units in range for a duration.": "一段时间内提升范围内单位造成的伤害。",
+  "Increases damage dealt by the Commander.": "提升指挥官造成的伤害。",
+  "Reports to the Ordo": "呈报修会",
+  "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>将单位转为拦截者小队</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>个人传送器</b></indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>远距离无法被检测</indent>\n• <indent=3%>可转为拦截者小队</indent>",
+  "Teleport Infantry": "传送步兵",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>近战效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>可以传送</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>近战效果极佳</indent>\n• <indent=3%>对所有目标效果佳</indent>\n• <indent=3%>可灼烧附近的敌人</indent>",
+  "Fast Skimmers": "快速反重力艇",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>远程效果佳</indent>\n• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>机动性极高</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近战中锐不可当</indent>\n• <indent=3%>可强化附近的单位</indent>\n• <indent=3%>耐力极高</indent>",
+  "Frag Launchers": "爆裂榴弹发射器",
+  "Swift Terminator Muster": "终结者迅捷集结",
+  "Plasma Overcharge": "等离子过充",
+  "Master Strategist": "战略大师",
+  "Searing Shot": "灼热射击",
+  "Inquisitor's Retinue": "审判官扈从",
+  "Skyfire Missile Pod": "天火导弹舱",
+  "Grand Master's Guard": "大导师护卫",
+  "Retinue: Covert": "扈从：潜行",
+  "Guard: Warded": "护卫：护体",
+  "Psyk-out Charge": "灵能抑制炸药",
+  "Executioner Shot": "处决射击",
+  "Psybolt Storm Bolter": "灵能风暴爆矢枪",
+  "Cult Leader: Blade and Plasma Pistol": "教派领袖：利刃与等离子手枪",
+  "Justicar: Falchion and Plasma Pistol": "正义官：弯刃剑与等离子手枪",
+  "Leader: Hot-shot Carbine": "领队：热射卡宾枪",
+  "Improved Executioner Shot": "强化处决射击",
+  "Plasma Pistol: Overcharge": "等离子手枪：过充",
+  "Justicar: Force Sword": "正义官：力场剑",
+  "Refuse to Fall": "拒不倒下",
+  "Librarian's Force Sword": "智库力场剑",
+  "Sanctuary: Hammerhand": "圣所：锤手",
+  "Brother-Captain's Squad": "兄弟会连长小队",
+  "Aura of Sanctity": "圣洁气场",
+  "Marksman Storm Bolters": "神射风暴爆矢枪",
+  "Master-crafted Bolt Pistol": "大师级爆矢手枪",
+  "Emergency Teleport Reserve": "紧急传送预备",
+  "Sanctuary": "圣所",
+  "Field Medicae": "战地医疗",
+  "Justicar: Daemon Hammer": "正义官：恶魔锤",
+  "Nemesis Daemon Hammer": "天罚恶魔锤",
+  "Purging Flame: Warp Lightning": "涤净之焰：亚空间闪电",
+  "Inquisitorial Plasma Pistol": "审判庭等离子手枪",
+  "Inquisitorial Bolt Pistol": "审判庭爆矢手枪",
+  "Unyielding Resolve": "不屈决心",
+  "Rites of Battle": "奋战仪式",
+  "Aegis": "神盾",
+  "Cult Leader: Digital Laser": "教派领袖：指环激光",
+  "Justicar: Daemon Hammer and Psybolts": "正义官：恶魔锤与灵能爆矢",
+  "Justicar: Force Sword and Plasma Pistol": "正义官：力场剑与等离子手枪",
+  "Brotherhood Banner": "兄弟会战旗",
+  "Nemesis Force Sword": "天罚力场剑",
+  "Blessed Promethium": "受祝钷素",
+  "Terror of the Unclean": "不洁者之惧",
+  "Cult Leader: Digital Flamer": "教派领袖：指环喷火器",
+  "Justicar: Force Sword and Incinerator": "正义官：力场剑与焚化枪",
+  "Swift Charge": "迅捷冲锋",
+  "Purging Flame": "涤净之焰",
+  "Assault Cannon": "突击炮",
+  "Heavy Plasma Cannon": "重型等离子炮",
+  "Rapid-fire Storm Bolters": "速射风暴爆矢枪",
+  "Twin Lascannons": "双联激光炮",
+  "Rites of Warding": "守护仪式",
+  "Rites of Wrath": "愤怒仪式",
+  "Nemesis Greatsword": "天罚巨剑",
+  "Sanctified Fury": "圣洁之怒",
+  "Hammerhand": "锤手",
+  "Cult Leader: Hammer and Bolt Pistol": "教派领袖：战锤与爆矢手枪",
+  "Cult Leader: Power Blade and Bolt Pistol": "教派领袖：能量刃与爆矢手枪",
+  "Justicar: Daemon Hammer and Storm Bolter": "正义官：恶魔锤与风暴爆矢枪",
+  "Justicar: Force Sword and Storm Bolter": "正义官：力场剑与风暴爆矢枪",
+  "Psycannon": "灵能炮",
+  "Missile Launcher": "导弹发射器",
+  "Warded Plate": "符印战甲",
+  "Wrath of the Wounded": "负伤者之怒",
+  "Incinerators": "焚化枪",
+  "Gatling Psilencer": "加特林灵能静默炮",
+  "Listening Post Reinforcement": "加固监听哨",
+  "Heavy Flamer Mount": "重型火焰喷射器炮座",
+  "Fortified Emplacements I": "加固炮位 I",
+  "Fortified Emplacements II": "加固炮位 II",
+  "Hardened Listening Posts I": "坚固监听哨 I",
+  "Hardened Listening Posts II": "坚固监听哨 II",
+  "Hardened Listening Posts III": "坚固监听哨 III",
+  "Veteran Crews": "老兵乘员",
+  "Holocaust": "焚世烈焰",
+  "Acolyte Marksmen Reinforcements": "侍僧射手援军",
+  "Terminators from Titan": "泰坦星终结者",
+  "Call the Interceptors": "召唤拦截者小队",
+  "Purging Flame: Stunning Blast": "涤净之焰：眩晕冲击",
+  "Heavy Psycannon": "重型灵能炮",
+  "Listening Post Upgrade I": "升级监听哨 I",
+  "Listening Post Upgrade II": "升级监听哨 II",
+  "Reinforced Bastions": "强化堡垒",
+  "Blessed Armour I": "受祝护甲 I",
+  "Blessed Armour II": "受祝护甲 II",
+  "Blessed Armour III": "受祝护甲 III",
+  "Strafing Runs": "低空扫射",
+  "Word of the Emperor": "帝皇之言",
+  "Covert Operatives": "潜行特工",
+  "Consecrated Armaments": "祝圣武装",
+  "Consecrated Armaments II": "祝圣武装 II",
+  "Consecrated Armaments III": "祝圣武装 III",
+  "Trials of the Champions": "勇者试炼",
+  "Strike Force Armour": "打击部队护甲",
+  "Rapid Muster": "快速集结",
+  "Brotherhood Unbroken": "兄弟同心",
+  "Orbital Bombardment": "轨道轰炸",
+  "Auspex Scan": "占卜仪扫描",
+  "Land Speeder Tempests Reinforcements": "暴风型兰德速攻艇援军",
+  "Grey Knight Barracks Upgrade": "升级灰骑士兵营",
+  "Machine Shrine Upgrade": "升级机械神龛",
+  "Hall of Champions Upgrade": "升级勇者大厅",
+  "Incinerator": "焚化枪",
+  "Expanded Teleportarium": "扩建传送间",
+  "Stormraven Strike": "风暴鸦空袭",
+  "Psychic Scrying": "灵能占视",
+  "Righteous Charge": "正义冲锋",
+  "Hot-shot Long-las": "热射长程激光枪",
+  "Teleport Reserve": "传送预备",
+  "Predator": "掠食者坦克",
+  "Psychic Ward": "灵能结界",
+  "Medicae Kit": "医疗包",
+  "Heavy Incinerator": "重型焚化枪",
+  "Reinforced Drop Pods": "强化空降舱",
+  "Improved Concealment": "强化隐蔽",
+  "Rites of Veterancy": "老兵仪式",
+  "Walker Fortitude": "行者坚韧",
+  "Razorback": "剃刀背战车",
+  "Quicksilver": "迅如水银",
+  "Armed Drop Pods": "武装空降舱",
+  "Blessed Hull Plating I": "受祝车体装甲 I",
+  "Blessed Hull Plating II": "受祝车体装甲 II",
+  "Rites of Purity": "纯洁仪式",
+  "Fire on the Advance": "行进间射击",
+  "Warding Fields": "守护力场",
+  "Reinforced Wargear": "强化战甲",
+  "Reinforced Wargear II": "强化战甲 II",
+  "Blessed Sarcophagus I": "受祝石棺 I",
+  "Blessed Sarcophagus II": "受祝石棺 II",
+  "Grey Knight Dreadnought": "灰骑士无畏机甲",
+  "Generator Output I": "发电机产能 I",
+  "Generator Output II": "发电机产能 II",
+  "Generator Output III": "发电机产能 III",
+  "Expanded Reserves": "扩充预备军",
+  "Death Cult Assassins": "死亡教派刺客",
+  "Interceptor Squad": "拦截者小队",
+  "Librarium": "智库馆",
+  "Plasma Generator": "等离子发电机",
+  "Prognostication": "预兆占卜",
+  "Swift Capture": "迅捷占领",
+  "Swift Capture II": "迅捷占领 II",
+  "Plasma Conduits I": "等离子导管 I",
+  "Plasma Conduits II": "等离子导管 II",
+  "Plasma Conduits III": "等离子导管 III",
+  "Rapid Reserves": "快速预备军",
+  "Land Raider": "兰德掠袭者",
+  "Listening Post": "监听哨",
+  "Grey Knight Squad": "灰骑士小队",
+  "Teleportarium": "传送间",
+  "Purifier Squad": "净化者小队",
+  "Acolyte Marksmen": "侍僧射手",
+  "Grey Knight Terminators": "灰骑士终结者",
+  "Grey Knight Barracks": "灰骑士兵营",
+  "Machine Shrine": "机械神龛",
+  "Hall of Champions": "勇者大厅",
+  "Heavy Bolter Turret": "重型爆矢枪炮台",
+  "Inquisitorial Bunker": "审判庭碉堡",
+  "Titan's Charge": "泰坦冲锋",
+  "Inquisitorial Storm Troopers": "审判庭风暴兵",
+  "Incinerator Squad": "焚化枪小队",
+  "Land Speeder Tempests": "暴风型兰德速攻艇",
+  "Dreadknight": "无畏骑士",
+  "Power Node": "电力节点",
+  "Justicars": "正义官",
+  "Purgation Squad": "涤罪小队",
+  "Inquisitorial Stronghold": "审判庭要塞",
+  "Lodge Destructio": "毁灭结社",
+  "Lodge Investigatio": "调查结社",
+  "Lodge Invocatio": "祈唤结社",
+  "Lodge Magister": "导师结社",
+  "Lodge Pactis": "契约结社",
+  "Lodge Purificatio": "净化结社",
+  "Lodge Sanctitia": "圣洁结社",
+  "Lodge Sapiens": "睿智结社",
+  "Storm Trooper": "风暴兵",
+  "Storm Sergeant": "风暴兵军士",
+  "Grey Knight": "灰骑士",
+  "Justicar": "正义官",
+  "Interceptor": "拦截者",
+  "Purgation": "涤罪者",
+  "Death Cultist": "死亡教派刺客",
+  "Purifier": "净化者",
+  "Marksman": "射手",
+  "Terminator": "终结者",
+  "Terminator Psycannon": "终结者(灵能炮)",
+  "Terminator Incinerator": "终结者(焚化枪)",
+  "Terminator Justicar": "终结者正义官",
+  "Dreadnought": "无畏机甲",
+  "Land Speeder": "兰德速攻艇",
+  "Grandmaster": "大导师",
+  "Inquisitor": "审判官",
+  "Librarian": "智库",
+  "Chaplain": "教士",
+  "Headquarters": "总部",
+  "Barracks": "兵营",
+  "Hall": "大厅",
+  "Teleporter": "传送器",
+  "Generator": "发电机",
+  "Powernode": "电力节点",
+  "Turret": "炮台",
+  "Bunker": "碉堡",
+  "Grey Knight Psycannon": "灰骑士(灵能炮)",
+  "Justicar Hammer": "正义官(战锤)",
+  "Interceptor Hammer": "拦截者(战锤)",
+  "Dreadnought Plasma": "无畏机甲(等离子)",
+  "Dreadknight Incinerator": "无畏骑士(焚化枪)",
+  "Inquisitor Plasma": "审判官(等离子)",
+  "Grandmaster Greatsword": "大导师(巨剑)",
+  "Turret Missile": "导弹炮台"
+ },
+ "borrowed": {
+  "bdg_spm_hq_s1_name": [
+   "3461b688",
+   "审判庭要塞"
+  ],
+  "bdg_spm_listeningpost_s1_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "bdg_spm_listeningpost_s2_description": [
+   "1792a03e",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联重型爆矢枪</indent>"
+  ],
+  "bdg_spm_listeningpost_s2_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "bdg_spm_listeningpost_s3_description": [
+   "5ca24ab7",
+   "• <indent=3%>提供军备</indent>\n• <indent=3%>防止敌人占领</indent>\n• <indent=3%>装备双联激光炮</indent>"
+  ],
+  "bdg_spm_listeningpost_s3_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "bdg_spm_powergenerator_s1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "bdg_spm_production1_s1_name": [
+   "025c461f",
+   "灰骑士兵营"
+  ],
+  "bdg_spm_production1_s2_name": [
+   "025c461f",
+   "灰骑士兵营"
+  ],
+  "bdg_spm_production2_s1_name": [
+   "d286be13",
+   "机械神龛"
+  ],
+  "bdg_spm_production2_s2_name": [
+   "d286be13",
+   "机械神龛"
+  ],
+  "bdg_spm_production3_s1_name": [
+   "165bc035",
+   "勇者大厅"
+  ],
+  "bdg_spm_production3_s2_name": [
+   "165bc035",
+   "勇者大厅"
+  ],
+  "bdg_spm_redeployment_s1_name": [
+   "9babf0ee",
+   "传送间"
+  ],
+  "bdg_spm_researchcenter_s1_name": [
+   "012ebdc2",
+   "智库馆"
+  ],
+  "bdg_spm_turretlarge_base_s1_name": [
+   "a360313b",
+   "审判庭碉堡"
+  ],
+  "bdg_spm_turretlarge_heavyflamer_s1_name": [
+   "a360313b",
+   "审判庭碉堡"
+  ],
+  "bdg_spm_turretsmall_base_s1_name": [
+   "71216204",
+   "重型爆矢枪炮台"
+  ],
+  "bdg_spm_turretsmall_twinlastalon_s1_name": [
+   "71216204",
+   "重型爆矢枪炮台"
+  ],
+  "condition_override_spm_has_advanced_production3_description": [
+   "18823842",
+   "需要已升级的建筑：勇者大厅"
+  ],
+  "rec_spm_build_production1": [
+   "45df4079",
+   "建造灰骑士兵营"
+  ],
+  "rec_spm_build_production2": [
+   "1dce879c",
+   "建造机械神龛"
+  ],
+  "rec_spm_build_production3": [
+   "1650e5f4",
+   "建造勇者大厅"
+  ],
+  "rec_spm_build_production3_plain": [
+   "fc46d642",
+   "建造以生产灰骑士精英"
+  ],
+  "rec_spm_build_redeployment": [
+   "b1382e61",
+   "建造传送间"
+  ],
+  "rec_spm_build_researchcenter": [
+   "6889e806",
+   "建造智库馆"
+  ],
+  "rec_spm_research_production1_s1": [
+   "61e13842",
+   "可进行研究：灰骑士兵营"
+  ],
+  "rec_spm_research_production1_s2": [
+   "61e13842",
+   "可进行研究：灰骑士兵营"
+  ],
+  "rec_spm_research_production2_s1": [
+   "a23d1b17",
+   "可进行研究：机械神龛"
+  ],
+  "rec_spm_research_production2_s2": [
+   "a23d1b17",
+   "可进行研究：机械神龛"
+  ],
+  "rec_spm_research_production3_s1": [
+   "208cba43",
+   "可进行研究：勇者大厅"
+  ],
+  "rec_spm_research_production3_s2": [
+   "208cba43",
+   "可进行研究：勇者大厅"
+  ],
+  "rec_spm_research_researchcenter": [
+   "63c6fa8b",
+   "可进行研究：智库馆"
+  ],
+  "rec_spm_upgrade_production1": [
+   "0b4590ac",
+   "可升级：灰骑士兵营"
+  ],
+  "rec_spm_upgrade_production2": [
+   "d4239359",
+   "可升级：机械神龛"
+  ],
+  "rec_spm_upgrade_production3": [
+   "68f01a3b",
+   "可升级：勇者大厅"
+  ],
+  "res_spm_advancedprod_damage_1_description": [
+   "80fe8f17",
+   "提升勇者大厅单位造成的伤害。"
+  ],
+  "res_spm_outrider_meleedamage_1_description": [
+   "bb7e6aa5",
+   "提升暴风型兰德速攻艇造成的近战伤害。"
+  ],
+  "res_spm_production2_productionspeed_terminator_description": [
+   "e2e9092d",
+   "大幅缩短灰骑士终结者的生产时间与预备军生产时间。"
+  ],
+  "res_spm_production3_xp_buff_1_description": [
+   "8e41fc75",
+   "提升勇者大厅单位的经验值获得量。"
+  ],
+  "res_spm_productionspeed_prod1_description": [
+   "efa982df",
+   "缩短灰骑士兵营单位的生产时间。"
+  ],
+  "res_spm_redeployment_slots_1_description": [
+   "ed86ade7",
+   "提升传送间的最大储备量。"
+  ],
+  "res_spm_reservespeed_skipmarker_1_description": [
+   "02254261",
+   "缩短预备军与传送间单位的部署时间。\n\n移除审判庭要塞范围外建筑的额外部署时间。"
+  ],
+  "res_spm_startingunits_armor_1_description": [
+   "2de888ce",
+   "提升下列单位的护甲：\n• <indent=3%>审判庭风暴兵</indent>\n• <indent=3%>灰骑士小队</indent>"
+  ],
+  "res_spm_tank_invulsave_1_description": [
+   "29911788",
+   "提升下列单位的无敌豁免效果：\n• <indent=3%>灰骑士无畏机甲</indent>\n• <indent=3%>剃刀背战车与掠食者坦克</indent>\n• <indent=3%>兰德掠袭者</indent>"
+  ],
+  "res_spm_vanguard_armor_1_description": [
+   "9733ef5e",
+   "提升下列单位的最大生命值：\n• <indent=3%>审判庭风暴兵</indent>\n• <indent=3%>侍僧射手</indent>\n• <indent=3%>无畏骑士</indent>"
+  ],
+  "res_spm_vehicle_listeningpost_toughness_1_description": [
+   "62056dad",
+   "增加监听哨与载具的最大生命值。"
+  ],
+  "res_spm_veterancy_common_1_description": [
+   "875f097e",
+   "灰骑士兵营与勇者大厅生产的所有单位初始老兵等级为 1。\n\n不适用于：\n• <indent=3%>灰骑士无畏机甲</indent>"
+  ],
+  "res_spm_veterancy_production2_1_description": [
+   "47f638f8",
+   "机械神龛生产的所有单位初始老兵等级为 1。"
+  ],
+  "res_spm_walker_toughness_1_description": [
+   "5e2470fc",
+   "提升下列单位的最大生命值：\n• <indent=3%>无畏骑士</indent>\n• <indent=3%>灰骑士无畏机甲</indent>"
+  ],
+  "tooltip_abi_spm_asintercessor_rocketjump_title": [
+   "2eafcc4c",
+   "个人传送器"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_asintercessorsgt_plasma_supercharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_chflibruniq_smite_title": [
+   "becb392d",
+   "涤净之焰"
+  ],
+  "tooltip_abi_spm_dreadnought_fragstorm_attack_title": [
+   "41bd6fcc",
+   "爆裂榴弹发射器"
+  ],
+  "tooltip_abi_spm_dreadnoughtrdm_macroplasma_overcharge_title": [
+   "bd4ab165",
+   "等离子过充"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_content": [
+   "6e7df430",
+   "提升授权获得量。"
+  ],
+  "tooltip_abi_spm_infiltrat_cp_buff_title": [
+   "1d27ab6b",
+   "审判庭风暴兵通讯网络"
+  ],
+  "tooltip_abi_spm_intercessorsgt_plasma_overcharge_title": [
+   "765ef986",
+   "灼热射击"
+  ],
+  "tooltip_abi_spm_invictor_fragstorm_attack_title": [
+   "41bd6fcc",
+   "爆裂榴弹发射器"
+  ],
+  "tooltip_abi_spm_lion_passive_content": [
+   "bf6083c5",
+   "提升所有灰骑士单位造成的伤害，并降低其受到的伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_global_offense_cp_buff_content": [
+   "2a05dd27",
+   "提升授权获得量和所有单位造成的所有伤害。"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_test_title": [
+   "d3ba389d",
+   "等离子手枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_shot_plasma_title": [
+   "d3ba389d",
+   "等离子手枪：过充"
+  ],
+  "tooltip_abi_spm_phoboscptuniq_snipershot_title": [
+   "421916dd",
+   "处决射击"
+  ],
+  "tooltip_abi_spm_repulsorexec_fragstorm_attack_title": [
+   "41bd6fcc",
+   "爆裂榴弹发射器"
+  ],
+  "tooltip_abi_spm_repulsorexec_plasmainci_overcharge_title": [
+   "bd4ab165",
+   "等离子过充"
+  ],
+  "tooltip_strat_spm_attack_bombingrun_content": [
+   "36248550",
+   "一架风暴鸦轰炸目标位置，对范围内的一切事物造成伤害。"
+  ],
+  "tooltip_strat_spm_reinforce_terminator_content": [
+   "4bbffcd6",
+   "将灰骑士终结者部署至目标位置。"
+  ],
+  "tooltip_vet_spm_content": [
+   "e9136fb1",
+   "单位可从战斗中获得经验值。达到特定经验值门槛即可提升老兵等级。\n\n每个老兵等级都会提升单位的最大生命值。\n\n每个老兵等级还会提升灰骑士单位造成的伤害。"
+  ],
+  "tooltip_vet_spm_title": [
+   "a7a8b762",
+   "灰骑士老兵等级"
+  ],
+  "unit_spm_asintercessor_chainswd_default_name": [
+   "299e31b7",
+   "死亡教派刺客"
+  ],
+  "unit_spm_asintjumppack_jump_name": [
+   "299e31b7",
+   "死亡教派刺客"
+  ],
+  "unit_spm_bladeguard_default_name": [
+   "d676c744",
+   "净化者小队"
+  ],
+  "unit_spm_chaplainuniq_default_name": [
+   "e3c193ae",
+   "兄弟会连长"
+  ],
+  "unit_spm_chflibruniq_default_name": [
+   "68600591",
+   "灰骑士智库"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
+   "6b8bc074",
+   "灰骑士无畏机甲"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_name": [
+   "6b8bc074",
+   "灰骑士无畏机甲"
+  ],
+  "unit_spm_eliminator_boltsniper_default_name": [
+   "60114bf0",
+   "侍僧射手"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_name": [
+   "60114bf0",
+   "侍僧射手"
+  ],
+  "unit_spm_eradic_meltarifle_default_name": [
+   "242f985b",
+   "涤罪小队"
+  ],
+  "unit_spm_gladiator_reaper_default_name": [
+   "6a3f156a",
+   "剃刀背战车"
+  ],
+  "unit_spm_gladiator_valiant_name": [
+   "c5b3b9f5",
+   "掠食者坦克"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_name": [
+   "b4361365",
+   "审判庭风暴兵"
+  ],
+  "unit_spm_intercessor_auxgrenade_name": [
+   "a654116a",
+   "灰骑士小队"
+  ],
+  "unit_spm_intercessor_boltrifle_default_name": [
+   "a654116a",
+   "灰骑士小队"
+  ],
+  "unit_spm_invictor_incendium_default_name": [
+   "a6094aa4",
+   "无畏骑士"
+  ],
+  "unit_spm_invictor_twinautocannon_name": [
+   "a6094aa4",
+   "无畏骑士"
+  ],
+  "unit_spm_outrider_standard_default_name": [
+   "67f9cb58",
+   "暴风型兰德速攻艇"
+  ],
+  "unit_spm_phoboscptuniq_default_name": [
+   "be2cd916",
+   "审判官领主"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_name": [
+   "0103cc81",
+   "兰德掠袭者"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_name": [
+   "0103cc81",
+   "兰德掠袭者"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_name": [
+   "0de1a3e2",
+   "大导师"
+  ],
+  "unit_spm_termcptuniq_default_name": [
+   "0de1a3e2",
+   "大导师"
+  ],
+  "unit_spm_termcptuniq_hammer_name": [
+   "0de1a3e2",
+   "大导师"
+  ],
+  "unit_spm_terminator_stormbolter_default_name": [
+   "537c7e8e",
+   "灰骑士终结者"
+  ],
+  "upg_spm_asintercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_asintjumppack_chainswd_description": [
+   "bc687e0f",
+   "• <indent=3%>升级单位装备</indent>\n• <indent=3%>提升最大生命值</indent>\n\n获得能力：\n• <indent=3%><b>个人传送器</b></indent>"
+  ],
+  "upg_spm_asintjumppacksgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_chflibruniq_smite_ability_name": [
+   "becb392d",
+   "涤净之焰"
+  ],
+  "upg_spm_chflibruniq_smite_lightning_swap_description": [
+   "8e9664aa",
+   "将<b>涤净之焰</b>能力升级为<b>涤净之焰：亚空间闪电</b>。扩大效果范围。"
+  ],
+  "upg_spm_dreadnoughtrdm_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "爆裂榴弹发射器"
+  ],
+  "upg_spm_dreadnoughtrdm_onsgatling_description": [
+   "b7d7be0a",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>无视掩体和驻防地</indent>\n\n获得能力：\n• <indent=3%><b>爆裂榴弹发射器</b></indent>"
+  ],
+  "upg_spm_dreadnoughtrdm_plasmainci_description": [
+   "7d37bf08",
+   "• <indent=3%>对重装甲单位效果佳</indent>\n• <indent=3%>对载具效果佳</indent>\n\n获得能力：\n• <indent=3%><b>等离子过充</b></indent>"
+  ],
+  "upg_spm_infiltrat_cp_description": [
+   "6e7df430",
+   "提升授权获得量。"
+  ],
+  "upg_spm_infiltrat_cp_name": [
+   "1d27ab6b",
+   "审判庭风暴兵通讯网络"
+  ],
+  "upg_spm_intercessorsgt_hmrplasma_description": [
+   "fbf5d781",
+   "• <indent=3%>替换一个成员的武器</indent>\n• <indent=3%>对重装甲单位效果佳</indent>\n\n获得能力：\n• <indent=3%><b>灼热射击</b></indent>"
+  ],
+  "upg_spm_invictor_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "爆裂榴弹发射器"
+  ],
+  "upg_spm_listeningpost_name": [
+   "b9b88332",
+   "监听哨 I"
+  ],
+  "upg_spm_listeningpost_upgrade1_name": [
+   "3c6d5290",
+   "监听哨 II"
+  ],
+  "upg_spm_listeningpost_upgrade2_name": [
+   "ebc99ea5",
+   "监听哨 III"
+  ],
+  "upg_spm_phoboscptuniq_strategist_description": [
+   "2a05dd27",
+   "提升授权获得量和所有单位造成的所有伤害。"
+  ],
+  "upg_spm_phoboscptuniq_weapon_default_description": [
+   "fb1008f7",
+   "• <indent=3%>对步兵效果佳</indent>\n• <indent=3%>射程长</indent>\n\n获得能力：\n• <indent=3%><b>处决射击</b></indent>"
+  ],
+  "upg_spm_phoboscptuniq_weapon_plasma_description": [
+   "62c8e780",
+   "• <indent=3%>对载具效果佳</indent>\n• <indent=3%>提升移动速度</indent>\n\n获得能力：\n• <indent=3%><b>等离子手枪：过充</b></indent>"
+  ],
+  "upg_spm_powergenerator1_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator2_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_powergenerator3_name": [
+   "817f4f12",
+   "等离子发电机"
+  ],
+  "upg_spm_production1_upgrade1_description": [
+   "248b0f1f",
+   "解锁侍僧射手、无畏骑士和额外研究。"
+  ],
+  "upg_spm_production2_upgrade1_description": [
+   "b380dfe4",
+   "解锁剃刀背战车、兰德掠袭者和额外研究。"
+  ],
+  "upg_spm_production3_upgrade1_description": [
+   "29cd944f",
+   "解锁灰骑士终结者、灰骑士无畏机甲和额外研究。"
+  ],
+  "upg_spm_repulsorexec_fragstormgrenadelauncher_name": [
+   "41bd6fcc",
+   "爆裂榴弹发射器"
+  ],
+  "upg_spm_repulsorexec_plasmainci_description": [
+   "cb5dd87c",
+   "• <indent=3%>对装甲单位效果佳</indent>\n• <indent=3%>造成范围伤害</indent>\n\n获得能力：\n• <indent=3%><b>等离子过充</b></indent>"
+  ],
+  "upg_spm_repulsorexec_plasmainci_overcharge_name": [
+   "bd4ab165",
+   "等离子过充"
+  ]
+ }
+}
