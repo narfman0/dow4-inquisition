@@ -1,7 +1,7 @@
-"""What the Inquisition's buildings do (dow4-factions tools/remake/staged.py, docs/building-doors.md). The Custodes take the same models in their own colours.
+"""What the Inquisition's buildings do (dow4-factions tools/remake/addstages.py, docs/building-doors.md). The Custodes take the same models in their own colours.
 
 Metres of the game, the front where units walk out is -y. The gates were on the side that faced away from the exit: those buildings are turned round."""
-from staged import *
+from addstages import *
 
 GLASS = ("violet", "glassred", "glass")
 ROUND = rz(180)
