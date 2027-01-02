@@ -51,7 +51,8 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Мастер ближнего боя.</indent>\n• <indent=3%>Против любых целей.</indent>\n• <indent=3%>Жжет врагов рядом.</indent>",
   "Fast Skimmers": "Быстрые скиммеры",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Против пехоты.</indent>\n• <indent=3%>Огромная скорость.</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Не остановить вблизи.</indent>\n• <indent=3%>Усиливает отряды.</indent>\n• <indent=3%>Огромная прочность.</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Bolsters units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Не остановить вблизи.</indent>\n• <indent=3%>Усиливает отряды.</indent>\n• <indent=3%>Огромная прочность.</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>",
   "Frag Launchers": "Осколочные гранатометы",
   "Swift Terminator Muster": "Быстрый сбор терминаторов",
   "Plasma Overcharge": "Перегрузка плазмы",
@@ -627,10 +628,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Аколиты-стрелки"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Дальний бой.</indent>\n• <indent=3%>Гроза тяжелой брони.</indent>\n• <indent=3%>Против техники.</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",

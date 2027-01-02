@@ -51,7 +51,8 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Brûle les ennemis proches</indent>",
   "Fast Skimmers": "Antigravs rapides",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Renforce les alliés</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Bolsters units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Renforce les alliés</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>",
   "Frag Launchers": "Lanceurs frag",
   "Swift Terminator Muster": "Mobilisation rapide de Terminators",
   "Plasma Overcharge": "Surcharge de plasma",
@@ -619,10 +620,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Acolytes Tireurs d'Élite"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",

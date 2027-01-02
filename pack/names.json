@@ -77,7 +77,8 @@
     "unit_inq_outrider_standard_default_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>",
     "unit_inq_supreme_grand_master_name": "Supreme Grand Master",
     "unit_inq_supreme_grand_master_role": "Commander",
-    "unit_inq_supreme_grand_master_description": "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>"
+    "unit_inq_supreme_grand_master_description": "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Bolsters units nearby</indent>\n• <indent=3%>Very high durability</indent>",
+    "unit_inq_eradic_meltarifle_default_description": "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>"
   },
   "prefixes": {
     "unit_inq_infiltrat": "Inquisitorial Storm Troopers",

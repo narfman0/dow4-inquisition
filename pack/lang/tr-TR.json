@@ -51,7 +51,8 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakın düşmanı yakar</indent>",
   "Fast Skimmers": "Hızlı Süzülücüler",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Birimleri güçlendirir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Bolsters units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Birimleri güçlendirir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Araçlara etkili</indent>",
   "Frag Launchers": "Parça Tesirli Bomba Atarlar",
   "Swift Terminator Muster": "Süratli Terminatör İçtiması",
   "Plasma Overcharge": "Plazma Aşırı Yüklemesi",
@@ -619,10 +620,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Mürit Nişancılar"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Araçlara etkili</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",

@@ -51,7 +51,8 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Eccellente in mischia</indent>\n• <indent=3%>Efficace contro tutto</indent>\n• <indent=3%>Brucia i nemici vicini</indent>",
   "Fast Skimmers": "Skimmer veloci",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Buono contro fanteria</indent>\n• <indent=3%>Mobilità molto elevata</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Rafforza gli alleati</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Bolsters units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Inarrestabile in mischia</indent>\n• <indent=3%>Rafforza gli alleati</indent>\n• <indent=3%>Durevolezza massima</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>",
   "Frag Launchers": "Lanciatori a frammentazione",
   "Swift Terminator Muster": "Adunata rapida dei Terminator",
   "Plasma Overcharge": "Sovraccarico al plasma",
@@ -619,10 +620,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Accoliti Tiratori"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>Efficace a distanza</indent>\n• <indent=3%>Eccelle contro corazze</indent>\n• <indent=3%>Buono contro veicoli</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",

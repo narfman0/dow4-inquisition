@@ -51,7 +51,8 @@
   "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>주변의 적을 불태움</indent>",
   "Fast Skimmers": "고속 스키머",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>주변 유닛을 강화함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Bolsters units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>주변 유닛을 강화함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Destroys heavy armour</indent>\n• <indent=3%>Good versus vehicles</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>",
   "Frag Launchers": "파편 발사기",
   "Swift Terminator Muster": "신속한 터미네이터 소집",
   "Plasma Overcharge": "플라스마 과충전",
@@ -599,10 +600,6 @@
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "애콜라이트 저격병"
-  ],
-  "unit_spm_eradic_meltarifle_default_description": [
-   "6295b891",
-   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
   ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",
