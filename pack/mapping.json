@@ -756,89 +756,140 @@
     },
     "bld_hq": {
       "source": "bld_hq",
-      "idle": [
-        "idle"
-      ],
-      "height": 23.8
+      "idle": ["idle"],
+      "height": 23.8,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.6
+      }
     },
     "bld_barracks": {
       "source": "bld_barracks",
-      "idle": [
-        "idle"
-      ],
-      "height": 6.85
+      "idle": ["idle"],
+      "height": 6.85,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.8
+      }
     },
     "bld_machine_shrine": {
       "source": "bld_machine_shrine",
-      "idle": [
-        "idle"
-      ],
-      "height": 20.75
+      "idle": ["idle"],
+      "height": 20.77,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.9
+      }
     },
     "bld_hall": {
       "source": "bld_hall",
-      "idle": [
-        "idle"
-      ],
-      "height": 14.0
+      "idle": ["idle"],
+      "height": 14.0,
+      "stages": {
+        "build": "build",
+        "door": "door",
+        "make": "make",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 0.5],
+        "early": 0.4
+      }
     },
     "bld_librarium": {
       "source": "bld_librarium",
-      "idle": [
-        "idle"
-      ],
-      "height": 20.5
+      "idle": ["idle"],
+      "height": 20.5,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study",
+        "pace": [2, 2]
+      }
     },
     "bld_teleporter": {
       "source": "bld_teleporter",
-      "idle": [
-        "idle"
-      ],
-      "height": 16.4
+      "idle": ["idle"],
+      "height": 16.4,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study",
+        "pace": [3, 1.5]
+      }
     },
     "bld_listening_post": {
       "source": "bld_listening_post",
-      "idle": [
-        "idle"
-      ],
-      "height": 6.5
+      "idle": ["idle"],
+      "height": 6.5,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study"
+      }
     },
     "bld_generator": {
       "source": "bld_generator",
-      "idle": [
-        "idle"
-      ],
-      "height": 8.35
+      "idle": ["idle"],
+      "height": 8.35,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study",
+        "pace": [2, 0.4]
+      }
     },
     "bld_powernode": {
       "source": "bld_powernode",
-      "idle": [
-        "idle"
-      ],
-      "height": 11.55
+      "idle": ["idle"],
+      "height": 11.55,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study",
+        "pace": [2, 0.4]
+      }
     },
     "bld_turret": {
       "source": "bld_turret",
-      "idle": [
-        "idle_1"
-      ],
+      "idle": ["idle_1"],
       "height": 2.9,
       "aim": [
         {
           "yaw": "bone_aim_horiz",
           "front": 180,
-          "pitch": [
-            "bone_aim_vert"
-          ]
+          "pitch": ["bone_aim_vert"]
         }
-      ]
+      ],
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study"
+      }
     },
     "bld_bunker": {
       "source": "bld_bunker",
-      "idle": [
-        "idle"
-      ],
-      "height": 10.3
+      "idle": ["idle"],
+      "height": 10.3,
+      "stages": {
+        "build": "build",
+        "work": "work",
+        "study": "study"
+      }
     },
     "grey_knight_psycannon": {
       "source": "grey_knight_psycannon",
