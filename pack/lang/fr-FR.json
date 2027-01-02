@@ -17,7 +17,7 @@
   "Purging Heat": "Chaleur purificatrice",
   "Deals more damage and pierces armour better for a duration.": "Augmente temporairement les dégâts infligés et la pénétration d'armure.",
   "Flamer Infantry": "Infanterie lance-flammes",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Efficace à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Bon à courte portée</indent>\n• <indent=3%>Brûle des escouades entières</indent>\n• <indent=3%>Bon contre l'infanterie</indent>",
   "Psyk-out Grenades": "Grenades anti-psy",
   "Marked as Heretic": "Marqué comme hérétique",
   "Redeployment Time": "Temps de redéploiement",
@@ -45,13 +45,13 @@
   "Increases damage dealt by the Commander.": "Augmente les dégâts infligés par le commandant.",
   "Reports to the Ordo": "Rapports à l'Ordo",
   "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Transforme l'unité en Escouade d'Intercepteurs</indent>\n• <indent=3%>Augmente les PV maximums</indent>\n\nConfère la capacité :\n• <indent=3%><b>Téléporteur personnel</b></indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Peut se transformer en Intercepteurs</indent>",
-  "Teleport Infantry": "Infanterie à téléportation",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Efficace au corps-à-corps</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Peut se téléporter</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Excelle au corps-à-corps</indent>\n• <indent=3%>Efficace contre toutes les cibles</indent>\n• <indent=3%>Brûle les ennemis proches</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Devient Intercepteurs</indent>",
+  "Teleport Infantry": "Téléportation",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut se téléporter</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Excellent en mêlée</indent>\n• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Brûle les ennemis proches</indent>",
   "Fast Skimmers": "Antigravs rapides",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable au corps-à-corps</indent>\n• <indent=3%>Renforce les unités proches</indent>\n• <indent=3%>Durabilité très élevée</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Très grande mobilité</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Renforce les alliés</indent>\n• <indent=3%>Durabilité très élevée</indent>",
   "Frag Launchers": "Lanceurs frag",
   "Swift Terminator Muster": "Mobilisation rapide de Terminators",
   "Plasma Overcharge": "Surcharge de plasma",
@@ -552,6 +552,10 @@
    "299e31b7",
    "Assassins du Culte de la Mort"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "299e31b7",
    "Assassins du Culte de la Mort"
@@ -560,37 +564,85 @@
    "d676c744",
    "Escouade de Purificateurs"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Infanterie de mêlée"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Chef très mobile</indent>\n• <indent=3%>Bon au corps-à-corps</indent>\n• <indent=3%>Renforce les alliés</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "e3c193ae",
    "Frère-Capitaine"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Puissant psyker</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Renforce les alliés</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "68600591",
    "Archiviste des Chevaliers Gris"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Lance des grenades</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "6b8bc074",
    "Dreadnought des Chevaliers Gris"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Bon à toute portée</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Surcharge son arme</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "6b8bc074",
    "Dreadnought des Chevaliers Gris"
   ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Possède un bolter Storm</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Faible durabilité</indent>"
+  ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "60114bf0",
    "Acolytes Tireurs d'Élite"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Efficace à longue portée</indent>\n• <indent=3%>Invisible à distance</indent>\n• <indent=3%>Ne tire qu'à l'arrêt</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Acolytes Tireurs d'Élite"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle contre blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",
    "Escouade de Purgation"
   ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Infanterie anti-char"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Durabilité élevée</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "6a3f156a",
    "Razorback"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Excelle : véhicules</indent>\n• <indent=3%>Durabilité élevée</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "c5b3b9f5",
@@ -600,17 +652,37 @@
    "b4361365",
    "Troupes de Choc Inquisitoriales"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des grenades</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "a654116a",
    "Escouade de Chevaliers Gris"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Peut lancer des grenades</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "a654116a",
    "Escouade de Chevaliers Gris"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Excelle : infanterie</indent>\n• <indent=3%>Dégâts de zone</indent>\n• <indent=3%>Grande mobilité</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "a6094aa4",
    "Cuirassier Némésis"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-infanterie"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Grande mobilité</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "a6094aa4",
@@ -620,13 +692,29 @@
    "67f9cb58",
    "Land Speeders Tempest"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Tireur d'élite redoutable</indent>\n• <indent=3%>Efficace à distance</indent>\n• <indent=3%>Invisible à distance</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "be2cd916",
    "Seigneur Inquisiteur"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparable en mêlée</indent>\n• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "0103cc81",
    "Land Raider"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Excelle contre tout</indent>\n• <indent=3%>Lance des grenades</indent>\n• <indent=3%>Durabilité très élevée</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "0103cc81",
@@ -644,13 +732,17 @@
    "0de1a3e2",
    "Grand Maître"
   ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Efficace contre tout</indent>\n• <indent=3%>Durabilité très élevée</indent>\n• <indent=3%>Faible mobilité</indent>"
+  ],
   "unit_spm_terminator_stormbolter_default_name": [
    "537c7e8e",
    "Terminators des Chevaliers Gris"
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "bc687e0f",
@@ -658,7 +750,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "becb392d",
@@ -674,11 +766,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "b7d7be0a",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lanceurs frag</b></indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Annule la couverture et les garnisons</indent>\n\nConfère la capacité :\n• <indent=3%><b>Lanceurs frag</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Efficace contre les armures lourdes</indent>\n• <indent=3%>Efficace contre les véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
+   "• <indent=3%>Bon contre le blindage</indent>\n• <indent=3%>Bon contre véhicules</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "6e7df430",
@@ -690,7 +782,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Efficace contre les armures lourdes</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
+   "• <indent=3%>Change les armes d'un membre</indent>\n• <indent=3%>Bon contre le blindage</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir incandescent</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "41bd6fcc",
@@ -714,11 +806,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "fb1008f7",
-   "• <indent=3%>Efficace contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir du Bourreau</b></indent>"
+   "• <indent=3%>Bon contre l'infanterie</indent>\n• <indent=3%>Longue portée</indent>\n\nConfère la capacité :\n• <indent=3%><b>Tir du Bourreau</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Efficace contre les véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pistolet à plasma : Surcharge</b></indent>"
+   "• <indent=3%>Bon contre véhicules</indent>\n• <indent=3%>Augmente la vitesse de déplacement</indent>\n\nConfère la capacité :\n• <indent=3%><b>Pistolet à plasma : Surcharge</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",
@@ -750,7 +842,7 @@
   ],
   "upg_spm_repulsorexec_plasmainci_description": [
    "cb5dd87c",
-   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Inflige des dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
+   "• <indent=3%>Efficace contre les armures</indent>\n• <indent=3%>Dégâts de zone</indent>\n\nConfère la capacité :\n• <indent=3%><b>Surcharge de plasma</b></indent>"
   ],
   "upg_spm_repulsorexec_plasmainci_overcharge_name": [
    "bd4ab165",

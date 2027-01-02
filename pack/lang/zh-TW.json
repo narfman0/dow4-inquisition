@@ -560,9 +560,17 @@
    "d676c744",
    "淨化者小隊"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近戰步兵"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "e3c193ae",
    "兄弟連長"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強大靈能者</indent>\n• <indent=3%>遠程效果佳</indent>\n• <indent=3%>增強友方單位</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "68600591",

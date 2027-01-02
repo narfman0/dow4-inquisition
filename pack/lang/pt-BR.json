@@ -17,7 +17,7 @@
   "Purging Heat": "Calor Purgador",
   "Deals more damage and pierces armour better for a duration.": "Causa mais dano e perfura melhor a armadura por um tempo.",
   "Flamer Infantry": "Infantaria com Lança-chamas",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Eficaz contra infantaria</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Eficaz à curta distância</indent>\n• <indent=3%>Queima esquadrões inteiros</indent>\n• <indent=3%>Bom contra infantaria</indent>",
   "Psyk-out Grenades": "Granadas Antipsíquicas",
   "Marked as Heretic": "Marcado como Herege",
   "Redeployment Time": "Tempo de Remobilização",
@@ -45,13 +45,13 @@
   "Increases damage dealt by the Commander.": "Aumenta o dano causado pelo Comandante.",
   "Reports to the Ordo": "Relatórios à Ordo",
   "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Transforma a unidade em um Esquadrão de Interceptadores</indent>\n• <indent=3%>Aumenta os PV máximos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Teletransportador Pessoal</b></indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Invisível a certa distância</indent>\n• <indent=3%>Podem se tornar Interceptadores</indent>",
-  "Teleport Infantry": "Infantaria de Teletransporte",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Pode se teletransportar</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Muito eficaz em combate corpo a corpo</indent>\n• <indent=3%>Eficaz contra todos os alvos</indent>\n• <indent=3%>Queima inimigos próximos</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Invisível de longe</indent>\n• <indent=3%>Viram Interceptadores</indent>",
+  "Teleport Infantry": "Teletransporte",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Pode se teletransportar</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Excelente de perto</indent>\n• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Queima inimigos próximos</indent>",
   "Fast Skimmers": "Planadores Velozes",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparável em combate corpo a corpo</indent>\n• <indent=3%>Fortalece unidades próximas</indent>\n• <indent=3%>Durabilidade muito alta</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Mobilidade muito alta</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Imparável de perto</indent>\n• <indent=3%>Reforça aliados</indent>\n• <indent=3%>Durabilidade máxima</indent>",
   "Frag Launchers": "Lançadores Frag",
   "Swift Terminator Muster": "Convocação Veloz de Exterminadores",
   "Plasma Overcharge": "Sobrecarga de Plasma",
@@ -552,6 +552,10 @@
    "299e31b7",
    "Assassinas do Culto da Morte"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "299e31b7",
    "Assassinas do Culto da Morte"
@@ -560,77 +564,197 @@
    "d676c744",
    "Esquadrão de Purificadores"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Tropa de Choque"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Líder muito móvel</indent>\n• <indent=3%>Eficaz de perto</indent>\n• <indent=3%>Fortalece aliados</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "e3c193ae",
    "Irmão-capitão"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Psicário poderoso</indent>\n• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Fortalece aliados</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "68600591",
    "Bibliotecário dos Cavaleiros Cinzentos"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Lança granadas</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "6b8bc074",
    "Sepulcouraçado dos Cavaleiros Cinzentos"
+  ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Eficaz a toda faixa</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Sobrecarrega a arma</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "6b8bc074",
    "Sepulcouraçado dos Cavaleiros Cinzentos"
   ],
+  "unit_spm_dreadnoughtrdm_plasmainci_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Armado com um Baloteador-tempesta</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Baixa durabilidade</indent>"
+  ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Invisível de longe</indent>\n• <indent=3%>Só atira parado</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "60114bf0",
    "Acólitos Atiradores"
+  ],
+  "unit_spm_eliminator_boltsniper_default_role": [
+   "553c03b1",
+   "Franco-atiradores"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Eficaz à longa distância</indent>\n• <indent=3%>Invisível de longe</indent>\n• <indent=3%>Só atira parado</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Acólitos Atiradores"
   ],
+  "unit_spm_eliminator_boltsniper_one_shot_role": [
+   "553c03b1",
+   "Franco-atiradores"
+  ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra blindagem</indent>\n• <indent=3%>Eficaz contra veículos</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",
    "Esquadrão de Purgação"
+  ],
+  "unit_spm_eradic_meltarifle_default_role": [
+   "f7c288c1",
+   "Tropa Antiarmadura"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra tropas</indent>\n• <indent=3%>Alta durabilidade</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "6a3f156a",
    "Razorback"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Ótimo contra veículos</indent>\n• <indent=3%>Alta durabilidade</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "c5b3b9f5",
    "Predador"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Alta mobilidade</indent>\n• <indent=3%>Invisível de longe</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "b4361365",
    "Tropas Tempesta Inquisitoriais"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Capaz de lançar granadas</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "a654116a",
    "Esquadrão de Cavaleiros Cinzentos"
+  ],
+  "unit_spm_intercessor_auxgrenade_role": [
+   "19e0a977",
+   "Linha de Frente"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Capaz de lançar granadas</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "a654116a",
    "Esquadrão de Cavaleiros Cinzentos"
   ],
+  "unit_spm_intercessor_boltrifle_default_role": [
+   "19e0a977",
+   "Linha de Frente"
+  ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Ótimo contra tropas</indent>\n• <indent=3%>Causa dano em área</indent>\n• <indent=3%>Alta mobilidade</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "a6094aa4",
    "Cavaleiro do Terror"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Anti-infantaria"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n• <indent=3%>Alta mobilidade</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "a6094aa4",
    "Cavaleiro do Terror"
   ],
+  "unit_spm_invictor_twinautocannon_role": [
+   "838bc293",
+   "Andador Polivalente"
+  ],
   "unit_spm_outrider_standard_default_name": [
    "67f9cb58",
    "Land Speeders Tempest"
+  ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Atirador letal</indent>\n• <indent=3%>Eficaz à distância</indent>\n• <indent=3%>Invisível de longe</indent>"
   ],
   "unit_spm_phoboscptuniq_default_name": [
    "be2cd916",
    "Lorde Inquisidor"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Imparável de perto</indent>\n• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Lança granadas</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "0103cc81",
    "Land Raider"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Ótimo contra tudo</indent>\n• <indent=3%>Lança granadas</indent>\n• <indent=3%>Durabilidade máxima</indent>"
+  ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "0103cc81",
    "Land Raider"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Completo e versátil</indent>\n• <indent=3%>Alta durabilidade</indent>\n• <indent=3%>Baixa mobilidade</indent>"
   ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "0de1a3e2",
@@ -640,9 +764,17 @@
    "0de1a3e2",
    "Grão-mestre"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Completo e versátil</indent>\n• <indent=3%>Alta durabilidade</indent>\n• <indent=3%>Baixa mobilidade</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "0de1a3e2",
    "Grão-mestre"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Bom contra tudo</indent>\n• <indent=3%>Durabilidade máxima</indent>\n• <indent=3%>Baixa mobilidade</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "537c7e8e",
@@ -650,7 +782,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Bom contra blindados</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "bc687e0f",
@@ -658,7 +790,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Bom contra blindados</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "becb392d",
@@ -674,11 +806,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "b7d7be0a",
-   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lançadores Frag</b></indent>"
+   "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Ignora cobertura e guarnições</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Lançadores Frag</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Eficaz contra armadura pesada</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Plasma</b></indent>"
+   "• <indent=3%>Bom contra blindados</indent>\n• <indent=3%>Eficaz contra veículos</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Sobrecarga de Plasma</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "6e7df430",
@@ -690,7 +822,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Eficaz contra armadura pesada</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
+   "• <indent=3%>Substitui o armamento de um integrante</indent>\n• <indent=3%>Bom contra blindados</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro Abrasador</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "41bd6fcc",
@@ -714,7 +846,7 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "fb1008f7",
-   "• <indent=3%>Eficaz contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro do Executor</b></indent>"
+   "• <indent=3%>Bom contra infantaria</indent>\n• <indent=3%>Longo alcance</indent>\n\nConcede a habilidade:\n• <indent=3%><b>Tiro do Executor</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",

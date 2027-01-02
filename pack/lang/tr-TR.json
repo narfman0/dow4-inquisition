@@ -17,7 +17,7 @@
   "Purging Heat": "Arındıran Hararet",
   "Deals more damage and pierces armour better for a duration.": "Bir süreliğine daha fazla hasar verir ve zırhı daha iyi deler.",
   "Flamer Infantry": "Alevsaçanlı Piyade",
-  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede kullanışlıdır</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>",
+  "• <indent=3%>Effective at short range</indent>\n• <indent=3%>Burns whole squads</indent>\n• <indent=3%>Good versus infantry</indent>": "• <indent=3%>Kısa mesafede etkili</indent>\n• <indent=3%>Mangaları topyekûn yakar</indent>\n• <indent=3%>Piyadeye etkili</indent>",
   "Psyk-out Grenades": "Ruhkesen El Bombaları",
   "Marked as Heretic": "Sapkın Damgası",
   "Redeployment Time": "Yeniden Konuşlandırma Süresi",
@@ -45,13 +45,13 @@
   "Increases damage dealt by the Commander.": "Komutan'ın verdiği hasarı artırır.",
   "Reports to the Ordo": "Ordo'ya Raporlar",
   "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>Birimi Önleyici Mangasına dönüştürür</indent>\n• <indent=3%>Maksimum canı artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kişisel Işınlayıcı</b></indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Önleyicilere dönüşebilir</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Önleyicilere dönüşebilir</indent>",
   "Teleport Infantry": "Işınlanan Piyade",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Yakın dövüşte kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Işınlanabilir</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Yakın dövüşte son derece etkilidir</indent>\n• <indent=3%>Tüm hedeflere karşı etkilidir</indent>\n• <indent=3%>Yakındaki düşmanları yakar</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Işınlanabilir</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>Yakın dövüşte çok iyi</indent>\n• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Yakın düşmanı yakar</indent>",
   "Fast Skimmers": "Hızlı Süzülücüler",
-  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Uzak mesafede kullanışlıdır</indent>\n• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Hareket becerisi çok yüksektir</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Yakın dövüşte durdurulamaz</indent>\n• <indent=3%>Yakındaki birimleri güçlendirir</indent>\n• <indent=3%>Çok yüksek dayanıklılığa sahiptir</indent>",
+  "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Çok hareketli</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Birimleri güçlendirir</indent>\n• <indent=3%>Çok dayanıklı</indent>",
   "Frag Launchers": "Parça Tesirli Bomba Atarlar",
   "Swift Terminator Muster": "Süratli Terminatör İçtiması",
   "Plasma Overcharge": "Plazma Aşırı Yüklemesi",
@@ -552,6 +552,10 @@
    "299e31b7",
    "Ölüm Tarikatı Suikastçıları"
   ],
+  "unit_spm_asintercessor_chainswd_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
   "unit_spm_asintjumppack_jump_name": [
    "299e31b7",
    "Ölüm Tarikatı Suikastçıları"
@@ -560,57 +564,125 @@
    "d676c744",
    "Arındırıcı Mangası"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "Yakın Dövüşçüler"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>Çok hareketli lider</indent>\n• <indent=3%>Yakın dövüşte etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "e3c193ae",
    "Birader Yüzbaşı"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>Güçlü bir ruhsezerdir</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Müttefikleri güçlendirir</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "68600591",
    "Gri Şövalye Kütüphaneci"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "6b8bc074",
    "Gri Şövalye Dretnotu"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>Her mesafede etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Silahını aşırı yükler</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "6b8bc074",
    "Gri Şövalye Dretnotu"
   ],
+  "unit_spm_droppod_stormbolter_description": [
+   "2c5ab7f1",
+   "• <indent=3%>Yel Bulonatarı kullanır</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Düşük dayanıklılık</indent>"
+  ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "60114bf0",
    "Mürit Nişancılar"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>Uzun mesafede etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>\n• <indent=3%>Yalnız dururken ateş</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "Mürit Nişancılar"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Ağır zırha çok etkili</indent>\n• <indent=3%>Araçlara etkili</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",
    "Tasfiye Mangası"
+  ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
   ],
   "unit_spm_gladiator_reaper_default_name": [
    "6a3f156a",
    "Usturasırt"
   ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Araçlara çok etkili</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>"
+  ],
   "unit_spm_gladiator_valiant_name": [
    "c5b3b9f5",
    "Predatör"
+  ],
+  "unit_spm_infiltrat_boltcarbine_default_description": [
+   "4a1f450d",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
   ],
   "unit_spm_infiltrat_boltcarbine_default_name": [
    "b4361365",
    "Engizisyon Fırtına Birlikleri"
   ],
+  "unit_spm_intercessor_auxgrenade_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
+  ],
   "unit_spm_intercessor_auxgrenade_name": [
    "a654116a",
    "Gri Şövalye Mangası"
+  ],
+  "unit_spm_intercessor_boltrifle_default_description": [
+   "a10b8689",
+   "• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>"
   ],
   "unit_spm_intercessor_boltrifle_default_name": [
    "a654116a",
    "Gri Şövalye Mangası"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>Piyadeye çok etkili</indent>\n• <indent=3%>Alan hasarı verir</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "a6094aa4",
    "Dehşet Şövalyesi"
+  ],
+  "unit_spm_invictor_incendium_default_role": [
+   "b41da2c0",
+   "Piyade Avcısı"
+  ],
+  "unit_spm_invictor_twinautocannon_description": [
+   "f68976bf",
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Yüksek hareketlilik</indent>"
   ],
   "unit_spm_invictor_twinautocannon_name": [
    "a6094aa4",
@@ -620,29 +692,61 @@
    "67f9cb58",
    "Tempest Kara Hız Araçları"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>Ölümcül nişancı</indent>\n• <indent=3%>Uzaktan etkili</indent>\n• <indent=3%>Uzaktan görülemez</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "be2cd916",
    "Engizitör Lort"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>Dövüşte durdurulamaz</indent>\n• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "0103cc81",
    "Kara Akıncısı"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>Her hedefe çok etkili</indent>\n• <indent=3%>El bombası fırlatabilir</indent>\n• <indent=3%>Çok dayanıklı</indent>"
+  ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "0103cc81",
    "Kara Akıncısı"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
   ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "0de1a3e2",
    "Büyük Üstat"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "0de1a3e2",
    "Büyük Üstat"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>Becerikli, çok yönlü</indent>\n• <indent=3%>Yüksek dayanıklılık</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "0de1a3e2",
    "Büyük Üstat"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>Her hedefe etkili</indent>\n• <indent=3%>Çok dayanıklı</indent>\n• <indent=3%>Düşük hareketlilik</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "537c7e8e",
@@ -650,7 +754,7 @@
   ],
   "upg_spm_asintercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
   ],
   "upg_spm_asintjumppack_chainswd_description": [
    "bc687e0f",
@@ -658,7 +762,7 @@
   ],
   "upg_spm_asintjumppacksgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
   ],
   "upg_spm_chflibruniq_smite_ability_name": [
    "becb392d",
@@ -674,11 +778,11 @@
   ],
   "upg_spm_dreadnoughtrdm_onsgatling_description": [
    "b7d7be0a",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Parça Tesirli Bomba Atarlar</b></indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Siperleri ve garnizonları yadsır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Parça Tesirli Bomba Atarlar</b></indent>"
   ],
   "upg_spm_dreadnoughtrdm_plasmainci_description": [
    "7d37bf08",
-   "• <indent=3%>Ağır zırha karşı etkilidir</indent>\n• <indent=3%>Araçlara karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
+   "• <indent=3%>Ağır zırha etkili</indent>\n• <indent=3%>Araçlara etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Aşırı Yüklemesi</b></indent>"
   ],
   "upg_spm_infiltrat_cp_description": [
    "6e7df430",
@@ -690,7 +794,7 @@
   ],
   "upg_spm_intercessorsgt_hmrplasma_description": [
    "fbf5d781",
-   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha karşı etkilidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
+   "• <indent=3%>Bir üyenin silahını değişir</indent>\n• <indent=3%>Ağır zırha etkili</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Kavuran Atış</b></indent>"
   ],
   "upg_spm_invictor_fragstormgrenadelauncher_name": [
    "41bd6fcc",
@@ -714,11 +818,11 @@
   ],
   "upg_spm_phoboscptuniq_weapon_default_description": [
    "fb1008f7",
-   "• <indent=3%>Piyadelere karşı etkilidir</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Cellat Atışı</b></indent>"
+   "• <indent=3%>Piyadeye etkili</indent>\n• <indent=3%>Uzun mesafelidir</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Cellat Atışı</b></indent>"
   ],
   "upg_spm_phoboscptuniq_weapon_plasma_description": [
    "62c8e780",
-   "• <indent=3%>Araçlara karşı etkilidir</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Tabancası: Aşırı Yükleme</b></indent>"
+   "• <indent=3%>Araçlara etkili</indent>\n• <indent=3%>Hareket hızını artırır</indent>\n\nŞu kabiliyeti kazandırır:\n• <indent=3%><b>Plazma Tabancası: Aşırı Yükleme</b></indent>"
   ],
   "upg_spm_powergenerator1_name": [
    "817f4f12",

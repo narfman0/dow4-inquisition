@@ -48,7 +48,7 @@
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>인터셉터로 전환 가능</indent>",
   "Teleport Infantry": "순간이동 보병",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>근접전에 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>순간이동 가능</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상을 상대로 좋음</indent>\n• <indent=3%>주변의 적을 불태움</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>근접전에 매우 뛰어남</indent>\n• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>주변의 적을 불태움</indent>",
   "Fast Skimmers": "고속 스키머",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>매우 높은 기동성</indent>",
   "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>주변 유닛을 강화함</indent>\n• <indent=3%>내구도 매우 높음</indent>",
@@ -568,29 +568,57 @@
    "68600591",
    "그레이 나이트 라이브러리안"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>보병을 상대로 좋음</indent>\n• <indent=3%>유탄 발사 가능</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "6b8bc074",
    "그레이 나이트 드레드노트"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>모든 거리에 효과적</indent>\n• <indent=3%>차량을 상대로 좋음</indent>\n• <indent=3%>무기 과충전 가능</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "6b8bc074",
    "그레이 나이트 드레드노트"
   ],
+  "unit_spm_eliminator_boltsniper_default_description": [
+   "8b1e5287",
+   "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>이동 중 사격 불가</indent>"
+  ],
   "unit_spm_eliminator_boltsniper_default_name": [
    "60114bf0",
    "애콜라이트 저격병"
+  ],
+  "unit_spm_eliminator_boltsniper_one_shot_description": [
+   "8b1e5287",
+   "• <indent=3%>장거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>\n• <indent=3%>이동 중 사격 불가</indent>"
   ],
   "unit_spm_eliminator_boltsniper_one_shot_name": [
    "60114bf0",
    "애콜라이트 저격병"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>중장갑에 매우 강함</indent>\n• <indent=3%>차량을 상대로 좋음</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",
    "퍼게이션 분대"
   ],
+  "unit_spm_gladiator_reaper_default_description": [
+   "8bca0371",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
+  ],
   "unit_spm_gladiator_reaper_default_name": [
    "6a3f156a",
    "레이저백"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>차량에 매우 강함</indent>\n• <indent=3%>내구도 높음</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "c5b3b9f5",
@@ -608,6 +636,10 @@
    "a654116a",
    "그레이 나이트 분대"
   ],
+  "unit_spm_invictor_incendium_default_description": [
+   "642e2f75",
+   "• <indent=3%>보병에 매우 강함</indent>\n• <indent=3%>광역 피해를 줌</indent>\n• <indent=3%>높은 기동성</indent>"
+  ],
   "unit_spm_invictor_incendium_default_name": [
    "a6094aa4",
    "드레드나이트"
@@ -620,29 +652,61 @@
    "67f9cb58",
    "랜드 스피더 템페스트"
   ],
+  "unit_spm_phoboscptuniq_default_description": [
+   "222beb93",
+   "• <indent=3%>치명적인 저격수</indent>\n• <indent=3%>원거리에서 효과적임</indent>\n• <indent=3%>먼 거리에서 보이지 않음</indent>"
+  ],
   "unit_spm_phoboscptuniq_default_name": [
    "be2cd916",
    "인퀴지터 로드"
+  ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>근접전에 출중함</indent>\n• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
   ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "0103cc81",
    "랜드 레이더"
   ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>모든 대상에 매우 강함</indent>\n• <indent=3%>유탄 발사 가능</indent>\n• <indent=3%>내구도 매우 높음</indent>"
+  ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "0103cc81",
    "랜드 레이더"
+  ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "0de1a3e2",
    "그랜드 마스터"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "0de1a3e2",
    "그랜드 마스터"
   ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>다재다능한 만능 유닛</indent>\n• <indent=3%>내구도 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
+  ],
   "unit_spm_termcptuniq_hammer_name": [
    "0de1a3e2",
    "그랜드 마스터"
+  ],
+  "unit_spm_terminator_stormbolter_default_description": [
+   "8f5c7abb",
+   "• <indent=3%>모든 대상에 강함</indent>\n• <indent=3%>내구도 매우 높음</indent>\n• <indent=3%>낮은 기동성</indent>"
   ],
   "unit_spm_terminator_stormbolter_default_name": [
    "537c7e8e",

@@ -45,13 +45,13 @@
   "Increases damage dealt by the Commander.": "司令官の与ダメージが増加する",
   "Reports to the Ordo": "オルドへの報告",
   "• <indent=3%>Turns the unit into an Interceptor Squad</indent>\n• <indent=3%>Increases maximum HP</indent>\n\nGrants ability:\n• <indent=3%><b>Personal Teleporter</b></indent>": "• <indent=3%>ユニットがインターセプター・スカッドに変わる</indent>\n• <indent=3%>最大HPが増加する</indent>\n\nアビリティを付与：\n• <indent=3%><b>個人用テレポーター</b></indent>",
-  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>遠くからは見えない</indent>\n• <indent=3%>インターセプターに変更可能</indent>",
+  "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Invisible at a distance</indent>\n• <indent=3%>Can become Interceptors</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>遠くからは見えない</indent>\n• <indent=3%>迎撃部隊に変更可能</indent>",
   "Teleport Infantry": "テレポート歩兵",
   "• <indent=3%>Effective in melee</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Can teleport</indent>": "• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>テレポート可能</indent>",
-  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>近接攻撃をきわめて得意とする</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲の敵を焼く</indent>",
+  "• <indent=3%>Excels in melee</indent>\n• <indent=3%>Good versus all targets</indent>\n• <indent=3%>Burns enemies nearby</indent>": "• <indent=3%>近接攻撃が大の得意</indent>\n• <indent=3%>すべての対象に有効</indent>\n• <indent=3%>周囲の敵を焼く</indent>",
   "Fast Skimmers": "高速スキマー",
   "• <indent=3%>Effective at range</indent>\n• <indent=3%>Good versus infantry</indent>\n• <indent=3%>Very high mobility</indent>": "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>機動力が非常に高い</indent>",
-  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲のユニットを強化する</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
+  "• <indent=3%>Unstoppable in melee</indent>\n• <indent=3%>Strengthens units nearby</indent>\n• <indent=3%>Very high durability</indent>": "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>周囲の味方を強化</indent>\n• <indent=3%>耐久力が非常に高い</indent>",
   "Frag Launchers": "フラグランチャー",
   "Swift Terminator Muster": "ターミネイター迅速召集",
   "Plasma Overcharge": "プラズマ・オーバーチャージ",
@@ -560,17 +560,37 @@
    "d676c744",
    "ピュリファイア・スカッド"
   ],
+  "unit_spm_bladeguard_default_role": [
+   "f7486c99",
+   "近接歩兵"
+  ],
+  "unit_spm_chaplainuniq_default_description": [
+   "5c853be3",
+   "• <indent=3%>機動力に優れたリーダー</indent>\n• <indent=3%>近接攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
+  ],
   "unit_spm_chaplainuniq_default_name": [
    "e3c193ae",
    "ブラザーキャプテン"
+  ],
+  "unit_spm_chflibruniq_default_description": [
+   "5053206b",
+   "• <indent=3%>強力な異能者</indent>\n• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>味方を強化する</indent>"
   ],
   "unit_spm_chflibruniq_default_name": [
    "68600591",
    "グレイナイト司書官"
   ],
+  "unit_spm_dreadnoughtrdm_onsgatling_default_description": [
+   "6b22a0c2",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>歩兵に有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>"
+  ],
   "unit_spm_dreadnoughtrdm_onsgatling_default_name": [
    "6b8bc074",
    "グレイナイト・ドレッドノート"
+  ],
+  "unit_spm_dreadnoughtrdm_plasmainci_description": [
+   "622f3fb5",
+   "• <indent=3%>どの距離でも有効</indent>\n• <indent=3%>ビークルに有効</indent>\n• <indent=3%>武器の過充填が可能</indent>"
   ],
   "unit_spm_dreadnoughtrdm_plasmainci_name": [
    "6b8bc074",
@@ -584,6 +604,10 @@
    "60114bf0",
    "アコライト・マークスマン"
   ],
+  "unit_spm_eradic_meltarifle_default_description": [
+   "6295b891",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>重装甲にきわめて有効</indent>\n• <indent=3%>ビークルに有効</indent>"
+  ],
   "unit_spm_eradic_meltarifle_default_name": [
    "242f985b",
    "パーゲーション・スカッド"
@@ -591,6 +615,10 @@
   "unit_spm_gladiator_reaper_default_name": [
    "6a3f156a",
    "レイザーバック"
+  ],
+  "unit_spm_gladiator_valiant_description": [
+   "4f4f1058",
+   "• <indent=3%>遠隔攻撃を得意とする</indent>\n• <indent=3%>車両にきわめて有効</indent>\n• <indent=3%>耐久力が高い</indent>"
   ],
   "unit_spm_gladiator_valiant_name": [
    "c5b3b9f5",
@@ -624,21 +652,45 @@
    "be2cd916",
    "上級異端審問官"
   ],
+  "unit_spm_primarch_lion_description": [
+   "22bb0c54",
+   "• <indent=3%>近接攻撃で無類の強さ</indent>\n• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
+  "unit_spm_repulsorexec_lasdestroyer_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
+  ],
   "unit_spm_repulsorexec_lasdestroyer_name": [
    "0103cc81",
    "ランドレイダー"
+  ],
+  "unit_spm_repulsorexec_plasmainci_default_description": [
+   "ceaf2784",
+   "• <indent=3%>全対象にきわめて有効</indent>\n• <indent=3%>グレネードを投擲可能</indent>\n• <indent=3%>耐久力が非常に高い</indent>"
   ],
   "unit_spm_repulsorexec_plasmainci_default_name": [
    "0103cc81",
    "ランドレイダー"
   ],
+  "unit_spm_termcptuniq_assaultcannon_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_assaultcannon_name": [
    "0de1a3e2",
    "グランドマスター"
   ],
+  "unit_spm_termcptuniq_default_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
+  ],
   "unit_spm_termcptuniq_default_name": [
    "0de1a3e2",
    "グランドマスター"
+  ],
+  "unit_spm_termcptuniq_hammer_description": [
+   "d0fa7c6a",
+   "• <indent=3%>何でもこなす万能型</indent>\n• <indent=3%>耐久力が高い</indent>\n• <indent=3%>機動力が低い</indent>"
   ],
   "unit_spm_termcptuniq_hammer_name": [
    "0de1a3e2",
