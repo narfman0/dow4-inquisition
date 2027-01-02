@@ -30,7 +30,7 @@ def hq(S):
     for s in (-1, 1):
         S.beacon((s * S.m(4.6), S.m(-7.3), S.g + S.m(1.2)), name="bc" + "lr"[s > 0])
     site(S, 10.5, 10.5, 9)
-    for i, (x, y, z) in enumerate(((0, 0, 11.6), (-4.1, -5.0, 0), (4.1, -5.0, 0), (-4.1, 5.0, 0), (4.1, 5.0, 0))):     # art/hq.py of the Custodes
+    for i, (x, y, z) in enumerate(((0, 0, 10.9), (-4.1, -5.0, 0), (4.1, -5.0, 0), (-4.1, 5.0, 0), (4.1, 5.0, 0))):     # art/hq.py of the Custodes
         S.guest(f"statue{i}", (x, y, S.g + .1 if i else z), .80 + .02 * i, .85 + .02 * i)
     S.done()
 
@@ -53,23 +53,23 @@ def shrine(S):
     """Larger than it was: the tanks come up on a lift in the open court and drive out under the tower."""
     K, m = S.K, S.m
     S.move(ROUND); inner(S)
-    S.move(scale(1.45, 1.4, 1.12))
-    foot = S.K.lo.z * 1.12
+    S.move(scale(1.45, 1.4, 1.29))
+    foot = S.K.lo.z * 1.29
     c = [(a, b, F) for F, a, b in S.solids()]
     V = set()
     for a, b, F in c:                                           # the gatehouse alone is made wide enough for a tank, the tower stays round
         q = (a + b) / 2
-        if b.y < m(-4.0) and abs(q.x) < m(6.6) and m(2.3) < q.z - foot < m(10.8) and b.z - foot < m(11.2):
+        if b.y < m(-4.0) and abs(q.x) < m(6.6) and m(2.65) < q.z - foot < m(12.4) and b.z - foot < m(12.9):
             V |= {v for f in F for v in f.verts}
     for v in V:
         v.co.x *= 1.42
-    S.move(T(0, m(1.7), m(2.0)))                                # and the court as high as the floor the tanks stand on: the piers under it show now
+    S.move(T(0, m(1.7), m(1.95)))                                # and the court as high as the floor the tanks stand on: the piers under it show now
     S.panes(GLASS)
-    S.gate(port(12.7, 9.3, 1.8, .02), -14, -14, -6.0, 1.0, floor=2.5, seconds=.8, ramp=(-7.5, -11.2), ground=False, jamb=-7.0, ribs=2)
+    S.gate(port(12.7, 9.15, 1.8, .02), -14, -14, -6.0, 1.0, floor=2.5, seconds=.8, ramp=(-7.5, -11.2), ground=False, jamb=-7.0, ribs=2)
     S.ground(m(12.6), S.g + m(2.52), m(-7.5), m(1.0), m(-11.2), "st_floor")
     desks(S, 8.6, -10.2)
     for s in (-1, 1):
-        S.beacon((s * m(5.6), m(-6.6), S.g + m(9.75)), name="bc" + "lr"[s > 0])
+        S.beacon((s * m(5.6), m(-6.6), S.g + m(10.8)), name="bc" + "lr"[s > 0])
     site(S, 13, 15, 10)
     S.done()
 
